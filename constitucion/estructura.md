@@ -31,7 +31,7 @@ Capítulo IV
 Del Poder Judicial
 Título Cuarto
 Título Quinto
-De los Estados de la Federación
+De los Estados de la Federación y del Distrito Federal
 Título Sexto
 Del Trabajo y de la Previsión Social
 Título Séptimo
