@@ -25,6 +25,8 @@ Sección III
 De las Facultades del Congreso
 Sección IV
 De la Comisión Permanente
+Sección V
+De la Fiscalización Superior de la Federación
 Capítulo III
 Del Poder Ejecutivo
 Capítulo IV
