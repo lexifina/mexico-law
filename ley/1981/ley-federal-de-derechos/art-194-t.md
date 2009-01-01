@@ -8,4 +8,4 @@ VI. Instalación y operación de sistemas de incineración de residuos peligroso
 VII. Instalación y operación de sistemas para el confinamiento o disposición final de residuos peligrosos ... $58,700.00
 VIII. Prestación de servicios de manejo y condiciones particulares de manejo de residuos peligrosos ... $4,195.00
 Por las solicitudes de transferencia, modificación o prórroga de la autorización otorgada, se pagará el 50% de la cuota establecida en el presente artículo.
-Los contribuyentes que utilicen microgeneradores organizados y que presenten las solicitudes a que se refiere la fracción I del presente artículo pagarán el 50% de la cuota establecida en este artículo.
+Los microgeneradores organizados que presenten las solicitudes a que se refiere la fracción I del presente artículo pagarán el 50% de la cuota establecida en este artículo.
