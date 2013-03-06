@@ -1,0 +1,2 @@
+Artículo 56 Bis La ciudadana acreedora al reconocimiento "Elvia Carrillo Puerto" será elegida por el voto de las dos terceras partes de las senadoras y los senadores presentes, de la Cámara de Senadores.
+La Comisión para la Igualdad de Género, de la Cámara de Senadores, previa auscultación de los sectores académicos, sociales y culturales, propondrá la terna de candidatas al reconocimiento al Pleno de la Cámara de Senadores, conforme al reglamento del reconocimiento.
