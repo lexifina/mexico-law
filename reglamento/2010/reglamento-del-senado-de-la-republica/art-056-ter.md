@@ -1,0 +1,2 @@
+Artículo 56 Ter La persona acreedora al Reconocimiento "Dr. Jesús Kumate Rodríguez", será elegida por el voto de las dos terceras partes de las senadoras y los senadores presentes.
+La Comisión de Salud, previa auscultación de los sectores académicos, culturales y de organismos de ciudadanos beneficiarios de los servicios de salud, propondrá la terna con las personas consideradas como merecedoras del reconocimiento al Pleno, conforme al Decreto por el que se crea el Reconocimiento "Dr. Jesús Kumate Rodríguez".
