@@ -1,0 +1,2 @@
+Artículo 56 Quater La persona acreedora al Premio al Mérito Literario "Rosario Castellanos", será elegida por el voto de las dos terceras partes de las senadoras y los senadores presentes.
+La Comisión de Cultura, previa auscultación de las instituciones públicas, los sectores académicos y culturales, propondrá la terna con las personas consideradas como merecedoras del premio al Pleno, conforme al Decreto por el que se crea el Premio al Mérito Literario "Rosario Castellanos".
