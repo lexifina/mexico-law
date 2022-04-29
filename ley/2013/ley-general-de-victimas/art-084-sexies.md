@@ -1,1 +1,1 @@
-Artículo 84 Sexíes. La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente el Presidente de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de los miembros presentes.
+Artículo 84 Sexíes. La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente la persona Titular de la Presidencia de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de sus integrantes presentes.
