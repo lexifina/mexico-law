@@ -1,1 +1,1 @@
-Artículo 194-N. Por la recepción, evaluación y, en su caso, la autorización de plantación forestal comercial en terrenos preferentemente forestales, en superficies mayores a 800 hectáreas, se pagará la cuota de ... $8,080.46
+Artículo 194-N. Por la recepción, evaluación y, en su caso, la autorización de plantación forestal comercial en terrenos preferentemente forestales, en superficies mayores a 800 hectáreas, se pagará la cuota de ... $8,675.99
