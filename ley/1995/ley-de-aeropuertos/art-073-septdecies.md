@@ -1,0 +1,1 @@
+ARTICULO 73 SEPTDECIES. Las personas concesionarias, asignatarias, permisionarias y operadoras aeroportuarias deben contar con infraestructura que permita un tratamiento agilizado de pasajeros, tripulación, equipaje, carga y correo; lo anterior, de conformidad con la normatividad aplicable.
