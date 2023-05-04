@@ -1,0 +1,1 @@
+ARTICULO 73 QUINQUIESDECIES. Las personas concesionarias, asignatarias, operadoras aeroportuarias y permisionarias deben establecer medidas que aseguren la inspección a las personas pasajeras y al equipaje de mano, antes de que éstos se embarquen en una aeronave, en las operaciones de transporte aéreo comercial.
