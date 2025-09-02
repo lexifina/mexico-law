@@ -1,0 +1,1 @@
+CUARTO. Boleta de expediente. Al recibir y registrar una promoción, el sistema generará una boleta con datos clave para identificarlo y un código QR a través del cual se podrá consultar información actualizada de la secuela procesal de su expediente, desde su recepción hasta su resolución. El uso del código QR es responsabilidad de la persona usuaria.

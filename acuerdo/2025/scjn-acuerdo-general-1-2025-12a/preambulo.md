@@ -1,0 +1,10 @@
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+ACUERDO GENERAL NÚMERO 1/2025 (12a.) DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, QUE REGULA LA RECEPCIÓN, REGISTRO Y TURNO DE LOS ASUNTOS DE SU COMPETENCIA.
+RECONOCIMIENTO
+Los nuevos integrantes de la Suprema Corte de Justicia de la Nación (SCJN) tienen el compromiso de adoptar medidas que garanticen una justicia pronta, expedita, imparcial y transparente. Por ello, es necesario implementar un sistema automatizado para el turno de los asuntos, que genere trazabilidad y transparencia, a fin de fortalecer la confianza de la ciudadanía en la SCJN, y aprovechar las ventajas que ofrecen las herramientas tecnológicas.
+CONSIDERANDO
+PRIMERO. Problemática. Es un hecho notorio que la SCJN anteriormente se conformaba por dos salas y un pleno, cuyo turno de asuntos se realizaba de forma manual, sin embargo, con motivo de la reforma constitucional en materia del Poder Judicial, se reconfiguró su funcionamiento y únicamente sesionará en Pleno.
+La SCJN, como órgano de última instancia, debe ser ejemplo de objetividad, eficacia y pulcritud en todos los ámbitos de su competencia por lo que es necesaria la implementación de un sistema electrónico automatizado que garantice el turno con criterios claros, verificables y, en su caso, establecer los supuestos de excepción.
+SEGUNDO. Base Constitucional y legal. Los artículos 94, párrafo noveno, de la Constitución Política de los Estados Unidos Mexicanos; 17, fracción VII, y 20, fracción II, de la Ley Orgánica del Poder Judicial de la Federación, facultan al Pleno de la Suprema Corte de Justicia de la Nación para expedir acuerdos generales, a fin de lograr una adecuada, equitativa y transparente distribución en el turno de los asuntos entre las Ministras y Ministros.
+En virtud de lo expuesto y con fundamento en las disposiciones constitucionales y legales mencionadas, el Pleno de la Suprema Corte de Justicia de la Nación expide el siguiente:
+ACUERDO

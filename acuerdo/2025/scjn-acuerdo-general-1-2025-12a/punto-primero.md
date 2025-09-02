@@ -1,0 +1,2 @@
+PRIMERO. Objeto. El presente Acuerdo General tiene por objeto regular la recepción, el registro y turno de los asuntos competencia de la Suprema Corte de Justicia de la Nación, así como las excepciones aplicables en dicho procedimiento.
+En todos los casos, el turno de los asuntos deberá garantizar una distribución equitativa de las cargas de trabajo entre las ponencias y asegurar que la ciudadanía cuente con información clara, oportuna y transparente sobre la asignación de los asuntos.
