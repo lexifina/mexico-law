@@ -1,0 +1,3 @@
+QUINTO. Registro. La Oficina de Certificación Judicial y de Correspondencia de la Suprema Corte de Justicia de la Nación será responsable de registrar los escritos y promociones, mediante el sistema automatizado, así como de su envío al área que corresponda para que inicie su trámite.
+Una vez realizado lo anterior, las personas titulares de la Secretaría General de Acuerdos, de la Subsecretaría General de Acuerdos y de las demás áreas, según corresponda conforme al tipo de asunto, someterán a consideración de la Presidencia de la SCJN la propuesta de acuerdo suscrito. El turno respectivo se realizará en los términos establecidos en el presente Acuerdo General.
+Los juicios ordinarios federales se turnarán a las ponencias una vez concluida la instrucción correspondiente.
