@@ -1,0 +1,1 @@
+SEGUNDO. La Presidencia podrá convocar a sesiones extraordinarias cuando la urgencia del asunto lo requiera. Asimismo las personas integrantes del Órgano de Administración Judicial podrán solicitar a la persona titular de la Presidencia la celebración de sesiones extraordinarias, quien determinará la fecha y hora en que deberán efectuarse.
