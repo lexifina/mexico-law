@@ -1,0 +1,1 @@
+PRIMERO. La persona titular de la Secretaría Ejecutiva del Pleno del Órgano de Administración Judicial será la encargada de asegurar el cumplimiento de las atribuciones y acuerdos de su adscripción, así como de la ejecución de los programas y continuidad operativa de las áreas a su cargo, de conformidad con lo establecido en las disposiciones aplicables.
