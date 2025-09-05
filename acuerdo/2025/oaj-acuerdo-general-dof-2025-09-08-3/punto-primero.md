@@ -1,0 +1,1 @@
+PRIMERO. Las sesiones ordinarias del Pleno del Órgano de Administración Judicial serán privadas y se celebrarán en su domicilio oficial ubicado en Avenida Revolución 1508, Guadalupe Inn, Alvaro Obregón, C.P. 01020, planta baja, los días miércoles hábiles, tal y como se observa a continuación:
