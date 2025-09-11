@@ -1,0 +1,1 @@
+ÚNICO. Para efectos del cómputo de los plazos procesales en los asuntos de la competencia del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, se considerará como día inhábil el quince de septiembre de dos mil veinticinco.
