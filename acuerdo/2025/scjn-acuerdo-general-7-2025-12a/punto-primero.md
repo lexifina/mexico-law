@@ -1,0 +1,1 @@
+PRIMERO. Objeto. Las disposiciones contenidas en el presente Acuerdo General tienen como finalidad establecer el inicio del tercer período del Semanario Judicial de la Federación y de la Duodécima Época, así como sus bases.

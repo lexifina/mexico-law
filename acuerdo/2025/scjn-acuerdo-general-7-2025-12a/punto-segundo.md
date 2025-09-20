@@ -1,0 +1,1 @@
+SEGUNDO. A partir del primero de septiembre de dos mil veinticinco inicia el TERCER PERIODO del Semanario Judicial de la Federación denominado " DE LA JUSTICIA CON EL PUEBLO ", y su DUODÉCIMA ÉPOCA, con la denominación de " DE LA JUSTICIA PLURICULTURAL, LA IGUALDAD SUSTANTIVA Y LA INCLUSIÓN EN MÉXICO ".
