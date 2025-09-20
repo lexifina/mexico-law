@@ -1,0 +1,1 @@
+PRIMERO. Objeto. El presente Acuerdo General tiene por objeto establecer las reglas para la tramitación del recurso de revisión en amparo directo, en los casos en que se actualice una cuestión propiamente constitucional y el carácter excepcional en materia constitucional y de derechos humanos de los asuntos en que procede, así como garantizar su resolución expedita.
