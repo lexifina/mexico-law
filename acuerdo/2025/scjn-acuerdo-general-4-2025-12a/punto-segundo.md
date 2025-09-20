@@ -1,0 +1,2 @@
+SEGUNDO. Procedimiento general. Toda solicitud de ejercicio de la facultad de atracción o de reasunción de competencia originaria que se presente, será registrada y se le asignará un número de expediente.
+La Secretaría General de Acuerdos realizará las gestiones necesarias para la formación del expediente impreso y electrónico, y para que sean remitidas las constancias indispensables para la resolución del asunto, prioritariamente en formato electrónico.
