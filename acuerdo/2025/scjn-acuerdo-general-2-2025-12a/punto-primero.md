@@ -1,0 +1,1 @@
+PRIMERO. Objeto. El presente Acuerdo General tiene por objeto establecer los asuntos respecto de los cuales el Pleno de la SCJN conservará su competencia originaria. Asimismo, aquéllos en los que delegará el conocimiento a otros órganos jurisdiccionales del Poder Judicial de la Federación y los casos en que podrá reasumir competencia.
