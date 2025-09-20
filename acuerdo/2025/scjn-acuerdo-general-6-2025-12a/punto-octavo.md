@@ -1,0 +1,1 @@
+OCTAVO. De los casos de excepción. Excepcionalmente, a solicitud de alguna persona Ministra por causa debidamente justificada, la persona titular de la Presidencia de la SCJN podrá ampliar, por una sola ocasión y por un máximo del mismo término previsto, los plazos establecidos en el presente Acuerdo General.
