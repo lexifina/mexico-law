@@ -1,0 +1,2 @@
+OCTAVO. Suspensión y reprogramación. Cuando por causas de fuerza mayor o contingencia técnica, no pueda celebrarse o continuar la audiencia pública, la Presidencia podrá suspenderla o reprogramarla, informándolo de inmediato en la misma sesión, a las personas participantes y al público en general. La reanudación de la audiencia podrá realizarse en el mismo lugar, sede alterna o de manera virtual.
+Cuando la audiencia pública se suspenda por alteración del orden público, se reprogramará y realizará de manera virtual.
