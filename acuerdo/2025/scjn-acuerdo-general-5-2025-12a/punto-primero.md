@@ -1,0 +1,1 @@
+PRIMERO. Objeto. Este Acuerdo General tiene por objeto regular las Audiencias Públicas de la SCJN, los supuestos de procedencia y desarrollo; así como las reglas para su convocatoria y participación por las partes, terceros, autoridades interesadas, comunidades y demás personas que aporten elementos para una mejor y justa decisión de los asuntos.

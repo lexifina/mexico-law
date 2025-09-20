@@ -1,0 +1,2 @@
+NOVENO. Disposiciones complementarias. Son aplicables al presente instrumento normativo, los Acuerdos Generales de este órgano y las leyes que rigen los procedimientos de los asuntos. Aquellos aspectos no previstos serán resueltos por el Pleno o las Ministras y Ministros presentes en la audiencia.
+Las áreas de la SCJN implementarán las acciones necesarias para el cumplimiento del presente Acuerdo General que permitan el correcto y eficiente desarrollo de las audiencias públicas.
