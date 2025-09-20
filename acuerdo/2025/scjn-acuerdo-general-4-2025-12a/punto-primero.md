@@ -1,0 +1,1 @@
+PRIMERO. Objeto. Este acuerdo tiene por objeto regular el procedimiento para las solicitudes de ejercicio de la facultad de atracción y de reasunción de competencia originaria del Pleno de la SCJN, así como los supuestos de su procedencia.
