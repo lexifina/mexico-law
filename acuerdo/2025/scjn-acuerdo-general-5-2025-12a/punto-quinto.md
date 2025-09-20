@@ -1,0 +1,2 @@
+QUINTO. Lugar de realización. Las audiencias públicas podrán celebrarse en el edificio sede de la SCJN, en su sede alterna o, cuando así lo acuerde la mayoría de las Ministras y Ministros, en sedes dentro del territorio nacional.
+La celebración de audiencias públicas en el edificio alterno o en sedes dentro del territorio nacional se sujetará, en lo conducente, a las condiciones y fines establecidos en el Reglamento de sesiones de la SCJN y de integración de las listas de asuntos con proyecto de resolución, pudiéndose habilitar días y horas inhábiles.
