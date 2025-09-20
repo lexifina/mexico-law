@@ -1,0 +1,1 @@
+NOVENO. Los Plenos Regionales y los Tribunales Colegiados de Circuito, por conducto de su Presidencia, podrán solicitar que la Coordinación de Compilación y Sistematización de Tesis informe sobre las tesis que hubieren remitido para su publicación si, después de quince días naturales, ello no ha acontecido.
