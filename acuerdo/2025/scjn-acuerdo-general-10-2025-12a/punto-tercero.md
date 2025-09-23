@@ -1,0 +1,1 @@
+TERCERO. Trámite de la remisión. La remisión de los expedientes a los Tribunales Colegiados de Circuito deberá realizarse observando el trámite dispuesto en el punto Quinto del Acuerdo General Número 2/ 2025 (12a.) del Pleno de la SCJN en el que se precisan los asuntos de su competencia y los que se delegan a otros órganos jurisdiccionales federales.
