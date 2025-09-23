@@ -1,0 +1,1 @@
+NOVENO. Vinculatoriedad. Las opiniones o dictámenes de los comités tendrán carácter consultivo y no vinculante para el Pleno. No obstante, serán obligatorias para las instancias inferiores, por lo que se deberán tomar en cuenta para la elaboración de proyectos, acuerdos o lineamientos institucionales.
