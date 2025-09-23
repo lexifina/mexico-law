@@ -1,0 +1,1 @@
+PRIMERO. Objeto. El presente Acuerdo tiene por objeto regular la remisión de asuntos a los Tribunales Colegiados de Circuito que correspondan, una vez que la SCJN establezca jurisprudencia en los asuntos en los que se impugnen normas de carácter general.
