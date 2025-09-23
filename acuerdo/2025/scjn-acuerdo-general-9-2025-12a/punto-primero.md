@@ -1,0 +1,1 @@
+PRIMERO. Objeto. Este Acuerdo tiene por objeto regular el procedimiento que se debe seguir para la emisión de la declaratoria general de inconstitucionalidad en términos de la CPEUM y la LA, con excepción de las normas generales en materia tributaria.

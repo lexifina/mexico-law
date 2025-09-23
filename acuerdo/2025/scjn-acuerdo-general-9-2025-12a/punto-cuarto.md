@@ -1,0 +1,1 @@
+CUARTO. Informe sobre la inconstitucionalidad declarada por la SCJN. La Presidencia de la SCJN, en un plazo no mayor a quince días hábiles a partir de la firma del engrose, informará a la autoridad responsable de emitir la norma general no tributaria que, el Pleno de la SCJN, al resolver un amparo indirecto en revisión determinó su inconstitucionalidad.
