@@ -1,0 +1,1 @@
+CUARTO. R emisión a la SCJN. En todos los casos en que se deba remitir el asunto a la SCJN, el Tribunal Colegiado de Circuito incluirá un oficio en el que exponga las razones por las que considera que deba conocer la SCJN.

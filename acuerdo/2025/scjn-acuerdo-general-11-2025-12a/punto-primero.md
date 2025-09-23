@@ -1,0 +1,1 @@
+PRIMERO. Objeto. Las disposiciones contenidas en el presente Acuerdo General tienen por objeto establecer las reglas que deben observar los Tribunales Colegiados de Circuito para remitir los recursos de revisión en amparo indirecto a la SCJN, conforme a los artículos 107, fracción VIII, de la CPEUM; 81, fracción I, inciso e), de la LA y, 16, fracción III, de la LOPJF.
