@@ -1,0 +1,2 @@
+OCTAVO. Reuniones. Los comités se reunirán de manera ordinaria o extraordinaria conforme con lo que determinen sus integrantes. Las reuniones serán privadas y podrán celebrarse de forma presencial o virtual.
+Por cada reunión, la Secretaría Técnica del Comité levantará el acta en la que se harán constar las opiniones o acuerdos del Comité. Asimismo, se deberá contar con una versión estenográfica. Si el Comité lo estima necesario, elaborará dictámenes u opiniones específicas.

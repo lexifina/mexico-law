@@ -1,0 +1,1 @@
+CUARTO. Creación. El Pleno aprobará, por resolución expresa, la creación de comités permanentes o temporales, señalando las funciones específicas que debe desarrollar en materia jurisdiccional, administrativa o de coordinación institucional.

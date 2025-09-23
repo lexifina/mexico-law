@@ -1,0 +1,1 @@
+PRIMERO. Objeto. El presente Acuerdo General establece las bases para la creación, integración y funcionamiento de los comités de la SCJN, que tendrán carácter técnico, consultivo y de apoyo operativo.

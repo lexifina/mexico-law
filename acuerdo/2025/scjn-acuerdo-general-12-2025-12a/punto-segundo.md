@@ -1,0 +1,1 @@
+SEGUNDO. Ámbito de aplicación e interpretación. Las disposiciones de este Acuerdo General son obligatorias para los órganos, áreas y personas servidoras públicas de la SCJN que participen o colaboren con alguno de los comités que se conformen. Su interpretación corresponde al Pleno de la SCJN.
