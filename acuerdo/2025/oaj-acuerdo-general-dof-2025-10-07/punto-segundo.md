@@ -1,0 +1,1 @@
+SEGUNDO. Se autoriza la transferencia y adscripción definitiva de las plazas que formaban parte de la plantilla de la Unidad de Implementación de la Reforma en Materia de Justicia Laboral a la plantilla de la Secretaría Ejecutiva de la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo a partir del 1 de octubre de 2025.

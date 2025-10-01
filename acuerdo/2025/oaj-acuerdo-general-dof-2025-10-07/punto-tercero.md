@@ -1,0 +1,1 @@
+TERCERO. Se autoriza la conversión de 6 plazas que pertenecían a la Unidad de Implementación de la Reforma en Materia de Justicia Laboral para la creación y adscripción definitiva de 4 plazas en la plantilla de la Secretaría Ejecutiva de la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo, a partir del 1 de octubre de 2025.

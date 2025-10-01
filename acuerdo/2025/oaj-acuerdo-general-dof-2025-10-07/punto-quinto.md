@@ -1,0 +1,1 @@
+QUINTO. Las referencias realizadas a la Unidad de Implementación de la Reforma en materia de Justicia Laboral, se entenderán hechas a la Unidad para la Consolidación del Nuevo Sistema de Justicia Penal.
