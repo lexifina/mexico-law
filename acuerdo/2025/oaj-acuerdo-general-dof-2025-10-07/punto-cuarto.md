@@ -1,0 +1,1 @@
+CUARTO. Se autoriza la plantilla de plazas de la Secretaría Ejecutiva de la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo, la cual se conformará con la cantidad mínima necesaria para su operación y atender sus atribuciones.
