@@ -1,0 +1,1 @@
+SEGUNDO. Se instruye a la Dirección General de Recursos Humanos y a la Dirección General de Programación, Presupuesto y Tesorería a llevar a cabo las acciones necesarias para la materialización del presente Acuerdo.
