@@ -1,0 +1,1 @@
+PRIMERO. Se prorroga del primero al treinta y uno de octubre de dos mil veinticinco la implementación del Plan Integral para mejorar la eficacia operativa del Centro de Justicia Penal Federal en el Estado de México con sede en Nezahualcóyotl.
