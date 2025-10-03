@@ -1,0 +1,1 @@
+ÚNICO. Se reanudan de los plazos y términos procesales en los asuntos competencia del Órgano de Administración Judicial y del Tribunal de Disciplina Judicial, suspendidos en el Acuerdo General del extinto Consejo de la Judicatura Federal publicado en el Diario Oficial de la Federación el uno de julio de dos mil veinticinco.
