@@ -1,0 +1,1 @@
+DÉCIMO. Cuando en un mismo acto u omisión concurran personas que desempeñan funciones jurisdiccionales y personas que realizan labores administrativas, la investigación, substanciación y resolución del procedimiento de responsabilidad administrativa, corresponde al Tribunal de Disciplina Judicial, por lo que deberá remitírsele el asunto.

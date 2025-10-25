@@ -1,0 +1,1 @@
+PRIMERO. El presente Acuerdo tiene como objeto distribuir las funciones de las autoridades investigadora, substanciadora y resolutora, en los procedimientos de responsabilidad administrativa de los servidores públicos con funciones administrativas y de particulares vinculados.

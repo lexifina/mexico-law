@@ -1,0 +1,1 @@
+DÉCIMO PRIMERO. Cuando en un mismo acto u omisión concurran presuntas faltas cometidas por el personal administrativo de tipo grave y no grave, la substanciación y resolución del recurso revisión será competencia del Tribunal de Disciplina Judicial.
