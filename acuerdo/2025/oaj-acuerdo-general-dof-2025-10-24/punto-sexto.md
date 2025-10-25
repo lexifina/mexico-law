@@ -1,0 +1,18 @@
+SEXTO. La Secretaría Ejecutiva de la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo, tendrá las siguientes atribuciones:
+I. Admitir o desechar el Informe de Presunta Responsabilidad Administrativa, o en caso que advierta que la narración de los hechos fuere obscura o imprecisa, prevenir a la Autoridad Investigadora para que lo subsane;
+II. Substanciar los procedimientos de responsabilidad administrativa en contra de las personas servidoras públicas con funciones administrativas, previo Informe de Presunta Responsabilidad Administrativa que emita la autoridad investigadora en los términos de las disposiciones normativas aplicables en la materia;
+III. Imponer medidas de apremio, de conformidad con lo previsto en el artículo 97 de la Ley General de Responsabilidades Administrativas;
+IV. Emitir los acuerdos que conforme a derecho corresponda para la debida substanciación del procedimiento;
+V. Ordenar, realizar, notificar y ejecutar los actos, diligencias, audiencias y actuaciones necesarias para la substanciación de los procedimientos de responsabilidad de su competencia;
+VI. Atender los escritos y oficios que ingresen a su área, dándoles el trámite que corresponda conforme a sus atribuciones;
+VII. Solicitar a la autoridad resolutora, en los procedimientos de responsabilidad administrativa, las medidas cautelares previstas en las disposiciones jurídicas aplicables, así como su continuación, suspensión o modificación;
+VIII. Ejecutar y vigilar las medidas cautelares decretadas o aprobadas por la autoridad resolutora;
+IX. Elaborar el proyecto de resolución del procedimiento de responsabilidad administrativa y turnarlo a la Presidencia de la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo, para que lo someta a aprobación de dicho órgano colegiado en su calidad de autoridad resolutora en primera instancia;
+X. Ejecutar y vigilar el cumplimiento de las sanciones que determine la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo o los órganos competentes;
+XI. Vigilar el cumplimiento de las medidas que dicten el Pleno del Órgano de Administración Judicial o la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo, para el buen servicio y la disciplina en los órganos administrativos;
+XII. Expedir copias certificadas de los documentos materia de su competencia y de la Comisión que obren en sus archivos, de conformidad con las disposiciones aplicables, así como certificar constancias de las actuaciones que realice en el ejercicio de su función.
+La atribución de certificar documentos y constancias relacionadas con la competencia y atribuciones del área a su cargo en términos del párrafo anterior, podrá delegarla en el personal adscrito a la Secretaría sin perjuicio de que la ejerza directamente;
+XIII. Ejecutar las órdenes y decisiones adoptadas por la Comisión de Disciplina y Substanciación de Responsabilidades del Personal Administrativo y vigilar su acatamiento;
+XIV. Habilitar el personal requerido para la práctica de las diligencias, notificaciones, audiencias y actos procesales necesarios para el cumplimiento de sus funciones;
+XV. Recibir los recursos relativos a los procedimientos de responsabilidad administrativa y remitirlos a la autoridad resolutora correspondiente, sin perjuicio de que puedan recibirse directamente por ésta última; y
+XVI. Las demás que establezca la Ley; el Pleno, las Comisiones del Órgano de Administración Judicial y, dentro del ámbito de su competencia, las que determine el Tribunal de Disciplina Judicial.
