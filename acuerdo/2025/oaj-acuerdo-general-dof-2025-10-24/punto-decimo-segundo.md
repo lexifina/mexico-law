@@ -1,0 +1,1 @@
+DÉCIMO SEGUNDO. En todo caso, corresponde al Pleno del Tribunal de Disciplina Judicial resolver los conflictos competenciales que surjan frente a las atribuciones del Órgano de Administración Judicial.
