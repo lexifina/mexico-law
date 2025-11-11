@@ -1,0 +1,12 @@
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Tribunal de Disciplina Judicial.
+ACUERDO GENERAL 7/2025, DEL PLENO DEL TRIBUNAL DE DISCIPLINA JUDICIAL DEL PODER JUDICIAL DE LA FEDERACIÓN POR EL QUE SE ESTABLECEN EL NÚMERO, ESPECIALIDAD, FUNCIONAMIENTO, INTEGRACIÓN Y ATRIBUCIONES DE LAS COMISIONES DEL TRIBUNAL
+PRIMERO. El Tribunal de Disciplina Judicial es un órgano del Poder Judicial de la Federación, dotado de independencia técnica y de gestión para la emisión de sus resoluciones, el cual funciona en Pleno y en Comisiones, de conformidad con lo dispuesto en el artículo 100, párrafo cuarto de la Constitución Política de los Estados Unidos Mexicanos, y el diverso 134 de la Ley Orgánica del Poder Judicial de la Federación.
+SEGUNDO. El Pleno del Tribunal de Disciplina Judicial, de conformidad con lo dispuesto en el artículo 138 de la Ley Orgánica del Poder Judicial de la Federación, tiene la facultad expresa de determinar, mediante Acuerdos Generales, el número y la especialidad de sus Comisiones, lo cual constituye el objeto principal del presente instrumento.
+TERCERO. Los artículos 158 a 160 de la Ley Orgánica del Poder Judicial de la Federación disponen que las Comisiones del Tribunal de Disciplina Judicial se integrarán por tres de sus integrantes, y que podrán sesionar válidamente con la presencia de dos. Asimismo, que dichas Comisiones son legalmente competentes para substanciar y resolver en primera instancia los procedimientos de responsabilidad administrativa seguidos contra quienes desempeñan funciones jurisdiccionales en el Poder Judicial de la Federación, los recursos de inconformidad, las impugnaciones de la evaluación del desempeño de la función judicial y los conflictos laborales, de acuerdo con su especialización, así como los demás asuntos que el Pleno del Tribunal les encomiende mediante acuerdo general. Finalmente, que cada Comisión nombrará a su respectiva Presidencia, cuya duración y funciones se establecerán en los acuerdos generales que emita el Pleno del Tribunal de Disciplina Judicial.
+Por lo anterior, se expide el siguiente:
+ACUERDO GENERAL
+ARTÍCULO PRIMERO. - Se expide el Acuerdo General del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, que establecen el número, especialidad, funcionamiento, integración y atribuciones de las comisiones del tribunal, para quedar como sigue:
+TÍTULO PRIMERO
+DISPOSICIONES GENERALES
+CAPÍTULO ÚNICO
+De la observancia del acuerdo
