@@ -1,0 +1,1 @@
+SEGUNDO. Se instruye a la persona Titular del Órgano de Investigación de Responsabilidades Administrativas para que, atendiendo a la estructura aprobada, elabore y someta a consideración del Pleno la normativa específica que desarrolle el perfil del puesto, las atribuciones, facultades y funcionamiento de cada área.

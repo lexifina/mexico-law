@@ -1,0 +1,1 @@
+CUARTO. Se establece que, en la integración y operación del Órgano de Investigación, deberá observarse en todo momento el principio de igualdad sustantiva, procurando la paridad de género en la designación de sus integrantes, así como el respeto a los principios de legalidad, objetividad, imparcialidad y profesionalismo.
