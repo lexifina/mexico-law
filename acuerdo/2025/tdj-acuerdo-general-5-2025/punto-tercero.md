@@ -1,0 +1,1 @@
+TERCERO. Se vincula a la persona Titular del Órgano de Investigación de Responsabilidades Administrativas para que, en caso de advertir la necesidad de ampliar, reducir o modificar la estructura aprobada, lo haga del conocimiento del Pleno, a fin de que se realicen los ajustes que correspondan a este Acuerdo.
