@@ -1,0 +1,1 @@
+PRIMERO. Se autoriza que la persona titular de la Dirección General de Archivo y Documentación del Órgano de Administración Judicial funja como representante del Poder Judicial de la Federación ante el Consejo Nacional de Archivos, en términos de lo establecido en el artículo 65, fracción VI, de la Ley General de Archivos.
