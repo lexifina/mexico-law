@@ -1,0 +1,1 @@
+SEGUNDO. Se instruye a la Coordinación General de Planeación Institucional para que, a través de la Dirección General de Archivo y Documentación, lleve a cabo las gestiones necesarias para formalizar la representación ante el Consejo Nacional de Archivos.
