@@ -1,0 +1,1 @@
+SEGUNDO. La jurisprudencia y tesis aprobadas por las Salas del Tribunal Electoral del Poder Judicial de la Federación, a partir del inicio de la vigencia del presente Acuerdo General formarán parte de la Octava Época.
