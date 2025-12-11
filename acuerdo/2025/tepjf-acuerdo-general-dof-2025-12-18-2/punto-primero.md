@@ -1,0 +1,1 @@
+PRIMERO. Se determina el inicio de la Octava Época de la publicación de la jurisprudencia y tesis del Tribunal Electoral del Poder Judicial de la Federación, que emanen de las sentencias dictadas por las Salas Superior y Regionales.
