@@ -1,0 +1,1 @@
+CUARTO. Por su parte, el artículo 123 del Reglamento Interno del Tribunal Electoral establece que para la sistematización y publicación de la jurisprudencia y tesis que establezcan las Salas del Tribunal Electoral, deberá estarse a lo ordenado en los acuerdos que emita la Sala Superior para tales efectos.
