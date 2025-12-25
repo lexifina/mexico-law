@@ -1,0 +1,14 @@
+TRANSITORIOS
+PRIMERO. El presente acuerdo general entrará en vigor al día siguiente de su publicación en el DOF.
+SEGUNDO. Se vincula a la Dirección General de Sistemas del TEPJF, para que, a los diez días hábiles de su publicación en el DOF, la plataforma del CAPESS esté en funcionamiento.
+TERCERO. Para su debido conocimiento, publíquese en el DOF, en los estrados de todas las salas del TEPJF, así como en las páginas institucionales de Internet e Intranet de este órgano jurisdiccional y comuníquese al Instituto Nacional Electoral, a los Organismos Públicos Locales Electorales y a los Tribunales Electorales locales del país.
+CUARTO. Se vincula a la Dirección General de Comunicación Social para que, el día siguiente a su publicación en el DOF, comience una campaña de difusión sobre la implementación del CAPESS en radio, televisión y redes sociales para el conocimiento de la ciudadanía.
+NOTIFÍQUESE, como corresponda.
+El dieciséis de diciembre de dos mil veinticinco, las magistraturas que integran la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación, aprobaron por unanimidad de votos el presente acuerdo general, ante el secretario general de acuerdos que autoriza y da fe.
+Este documento es una representación gráfica autorizada mediante firmas electrónicas certificadas, el cual tiene plena validez jurídica de conformidad con los numerales segundo y cuarto del Acuerdo General de la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación 3/2020, por el que se implementa la firma electrónica certificada del Poder Judicial de la Federación en los acuerdos, resoluciones y sentencias que se dicten con motivo del trámite, turno, sustanciación y resolución de los medios de impugnación en materia electoral.
+EL SUSCRITO, SECRETARIO GENERAL DE ACUERDOS DE LA SALA SUPERIOR DEL TRIBUNAL ELECTORAL DEL PODER JUDICIAL DE LA FEDERACIÓN,
+CERTIFICA
+La presente documentación, autorizada mediante firma electrónica certificada, constante de once páginas, debidamente cotejadas y selladas, corresponden al ACUERDO GENERAL 5/2025 DE LA SALA SUPERIOR DEL TRIBUNAL ELECTORAL DEL PODER JUDICIAL DE LA FEDERACIÓN POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA CREACIÓN DEL CATÁLOGO DE SUJETOS SANCIONADOS EN LOS PROCEDIMIENTOS ESPECIALES SANCIONADORES, aprobados el dieciséis de diciembre de dos mil veinticinco.
+Lo que certifico en ejercicio de las facultades previstas en los artículos 269, fracción X de la Ley Orgánica del Poder Judicial de la Federación, y 20, fracción II, del Reglamento Interno de este Tribunal Electoral, para los efectos legales conducentes. DOY FE.
+Ciudad de México, a 17 de diciembre de 2025.- Secretario General de Acuerdos, Carlos Hernández Toledo.- Rúbrica.
+1 Conforme a lo sostenido en la resolución de los expedientes SUP-REP-339/2023, SUP-REP-711/2023 y acumulados y SUP-REP-1116/2024 y acumulados.
