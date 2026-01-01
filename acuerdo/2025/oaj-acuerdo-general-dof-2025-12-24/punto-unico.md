@@ -1,0 +1,6 @@
+ÚNICO. Se derogan las fracciones X y XI del artículo 92 del Acuerdo General del Pleno del Consejo de la Judicatura Federal que establece las disposiciones en materia de actividad administrativa de los órganos jurisdiccionales, para quedar como sigue:
+" Artículo 92....
+I. a IX....
+X. Derogada.
+XI. Derogada.
+XII. a XIV.... "
