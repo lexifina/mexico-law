@@ -1,0 +1,6 @@
+ÚNICO. Se reforma el artículo 6, fracción III, último párrafo, del ACUERDO GENERAL DEL PLENO DEL ÓRGANO DE ADMINISTRACIÓN JUDICIAL POR EL QUE SE CREAN E INTEGRAN SUS COMISIONES Y SE APRUEBAN LOS NOMBRAMIENTOS DE LAS PERSONAS TITULARES DE LAS SECRETARÍAS EJECUTIVAS, para quedar de la siguiente manera:
+" Artículo 6. Las Comisiones Permanentes estarán integradas de la siguiente forma:
+...
+III. Comisión de Carrera Judicial y Especialización
+...
+Se designa como titular de la Secretaría Ejecutiva de la Comisión de Carrera Judicial y Especialización a Lizeth Karina Villeda García. "
