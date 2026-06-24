@@ -1,0 +1,1 @@
+ÚNICO. Se expiden los Lineamientos para la Organización y Administración del Archivo Generado por Órganos Jurisdiccionales del Poder Judicial de la Federación, los cuales forman parte integrante del presente Acuerdo General, como anexo.
