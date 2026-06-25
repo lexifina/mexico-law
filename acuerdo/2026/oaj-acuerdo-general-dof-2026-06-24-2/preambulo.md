@@ -1,0 +1,19 @@
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Órgano de Administración Judicial.- AG-POAJ-008/2026.
+El Pleno del Órgano de Administración Judicial del Poder Judicial de la Federación, con fundamento en los artículos 17, 94, párrafo segundo, 100, párrafos décimo segundo, décimo tercero y décimo octavo, de la Constitución Política de los Estados Unidos Mexicanos, así como 1, fracción VIII, 70, 71, 79, párrafo primero, 80, fracciones II, III y XXXVIII, 91, párrafo tercero, 103 y 132 de la Ley Orgánica del Poder Judicial de la Federación; y,
+CONSIDERANDO
+1. Que el artículo 17 de la Constitución Política de los Estados Unidos Mexicanos, además de garantizar el acceso a los tribunales previamente establecidos, reconoce como derecho humano la posibilidad de que los conflictos también se puedan resolver mediante los mecanismos alternativos de solución de controversias previstos por la ley;
+2. Que conforme a lo dispuesto en el artículo 94 segundo párrafo de la Constitución Política de los Estados Unidos Mexicanos corresponde al Órgano de Administración Judicial la administración de todos los órganos del Poder Judicial de la Federación;
+3. Que en términos de los artículos 100, párrafos décimo segundo, décimo tercero y décimo octavo de la Constitución Política de los Estados Unidos Mexicanos y 80 fracción II de la Ley Orgánica del Poder Judicial de la Federación, el Órgano de Administración Judicial es competente para expedir los acuerdos generales que sean necesarios para el adecuado ejercicio de sus atribuciones;
+4. Que el veintiséis de enero de dos mil veinticuatro se publicó en el Diario Oficial de la Federación el " DECRETO por el que se expide la Ley General de Mecanismos Alternativos de Solución de Controversias y se reforma y adiciona la Ley Orgánica del Poder Judicial de la Federación y la Ley Orgánica del Tribunal Federal de Justicia Administrativa ";
+5. Que la fracción XLVIII del artículo 80 de la Ley Orgánica del Poder Judicial de la Federación establece que es atribución del Órgano de Administración Judicial impulsar, fomentar y difundir el uso de los mecanismos alternativos de solución de controversias como un derecho humano que garantiza el acceso efectivo a la justicia, la solución de conflictos y genera una cultura de paz;
+6. Que de conformidad con el artículo 80, fracción XXXVIII, de la Ley Orgánica del Poder Judicial de la Federación, corresponde al Órgano de Administración Judicial dictar las bases generales de organización y funcionamiento de sus órganos auxiliares, así como coordinar y supervisar su buen funcionamiento; por lo que, resulta procedente establecer las disposiciones generales que regulen su organización, operación y funcionamiento;
+7. Que los artículos 103 y 132 de la Ley Orgánica del Poder Judicial de la Federación establecen que el Centro Público de Mecanismos Alternativos de Solución de Controversias del Poder Judicial de la Federación es un órgano auxiliar del Órgano de Administración Judicial con autonomía técnica, operativa y de gestión, facultado para el ejercicio de los mecanismos alternativos de solución de controversias; y,
+8. Que, en el marco de lo previsto en la Ley General de Mecanismos Alternativos de Solución de Controversias, se determinó la necesidad de emitir un Acuerdo General que comprenda la regulación de los mecanismos alternativos de solución de controversias y el funcionamiento del Centro Público de Mecanismos Alternativos de Solución de Controversias del Poder Judicial de la Federación.
+Por lo anterior, se expide el siguiente:
+ACUERDO GENERAL DEL PLENO DEL ÓRGANO DE ADMINISTRACIÓN JUDICIAL QUE
+REGLAMENTA LA APLICACIÓN DE LOS MECANISMOS ALTERNATIVOS DE SOLUCIÓN DE
+CONTROVERSIAS Y EL FUNCIONAMIENTO DEL CENTRO PÚBLICO DE MECANISMOS
+ALTERNATIVOS DE SOLUCIÓN DE CONTROVERSIAS DEL PODER JUDICIAL DE LA FEDERACIÓN.
+TÍTULO PRIMERO
+DISPOSICIONES GENERALES
+CAPÍTULO ÚNICO
