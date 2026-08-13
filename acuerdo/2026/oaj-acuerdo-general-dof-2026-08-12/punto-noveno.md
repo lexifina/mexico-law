@@ -1,0 +1,1 @@
+NOVENO. Se instruye a la Escuela Nacional de Formación Judicial para que en el marco del Plan Anual de Capacitación Jurisdiccional incorpore los programas de formación necesarios, en aras de fortalecer las líneas de acción de las Medidas.

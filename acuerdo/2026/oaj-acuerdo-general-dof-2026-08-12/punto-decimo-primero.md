@@ -1,0 +1,1 @@
+DÉCIMO PRIMERO. Se instruye a la Dirección General de Asuntos Jurídicos para que realice las gestiones necesarias para realizar los ajustes normativos correspondientes para la ejecución de las Medidas y sus Programas de acción, incluso la emisión de los Acuerdos Generales conducentes.

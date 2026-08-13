@@ -1,0 +1,1 @@
+DÉCIMO TERCERO. En la implementación de lo establecido en el presente Acuerdo y en las Medidas para mejorar el desempeño las áreas administrativas del Órgano de Administración Judicial deberán respetar en todo momento los derechos laborales del personal jurisdiccional.
