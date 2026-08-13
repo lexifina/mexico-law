@@ -1,0 +1,1 @@
+DÉCIMO SEGUNDO. Se faculta a la Coordinación General de Planeación Institucional para que, en el ámbito de sus atribuciones, auxilie al Pleno del Órgano de Administración Judicial en las consultas relativas a los temas aprobados en el presente acuerdo y en las Medidas anexas o, en su defecto, las remita a las instancias competentes para su atención.
