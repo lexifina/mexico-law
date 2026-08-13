@@ -1,0 +1,1 @@
+DÉCIMO. Se instruye a la Secretaría Ejecutiva de Administración para que a través de sus áreas administrativas coadyuve en la pronta ejecución de los requerimientos de infraestructura y demás necesidades materiales derivadas de la implementación de las Medidas y sus Programas de acción.

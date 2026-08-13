@@ -1,0 +1,1 @@
+OCTAVO. Los órganos jurisdiccionales que sean sujetos de apoyo de conformidad con las Medidas y sus Programas de acción específicos para los circuitos judiciales deberán mantener la productividad en el rango y por el tiempo que se establezca en aquellos.
