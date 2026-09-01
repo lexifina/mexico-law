@@ -1,0 +1,1 @@
+CUARTO. La Comisión de Creación y Seguimiento de Órganos Jurisdiccionales resolverá las consultas que deriven de la interpretación de este Acuerdo, a propuesta de la Secretaría Ejecutiva de Creación y Seguimiento de Órganos Jurisdiccionales.
