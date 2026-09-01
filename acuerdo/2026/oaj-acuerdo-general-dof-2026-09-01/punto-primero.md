@@ -1,0 +1,1 @@
+PRIMERO. Se habilita a los Juzgados Primero, Segundo y Tercero de Distrito de Procesos Penales Federales en el Estado de Tamaulipas, con residencia en Matamoros, para que puedan conocer de amparo en materia penal en términos del artículo 53 de la Ley Orgánica del Poder Judicial de la Federación.
