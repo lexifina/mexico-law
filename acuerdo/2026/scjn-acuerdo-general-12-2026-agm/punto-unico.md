@@ -1,0 +1,3 @@
+ÚNICO. Se modifican los puntos primero, segundo, tercero, cuarto, séptimo y noveno, para quedar como sigue:
+" PRIMERO. OBJETO....
+En todos los casos, el turno de asuntos deberá garantizar una distribución equitativa de las cargas de trabajo entre las ponencias, mediante el aprovechamiento de las herramientas tecnológicas disponibles, y asegurar que la ciudadanía disponga de información clara, oportuna y transparente sobre su distribución.
