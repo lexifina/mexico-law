@@ -1,0 +1,1 @@
+Artículo 406 Quinquies.- Lo dispuesto en el presente Capítulo será aplicable a las mercancías introducidas al país que se encuentren bajo control aduanero, incluyendo aquellas en tránsito o transbordo, las ubicadas en una zona de libre comercio o bajo el régimen de depósito fiscal en almacenes generales de depósito.
