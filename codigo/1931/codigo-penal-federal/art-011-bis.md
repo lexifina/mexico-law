@@ -15,7 +15,7 @@ XII. Fraude, previsto en el artículo 388;
 XIII. Encubrimiento, previsto en el artículo 400;
 XIV. Operaciones con recursos de procedencia ilícita, previsto en el artículo 400 Bis;
 XV. Contra el ambiente, previsto en los artículos 414, 415, 416, 418, 419 y 420;
-XVI. En materia de derechos de autor, previsto en el artículo 424 Bis;
+XVI. En materia de derechos de autor, los delitos previstos en los artículos 424 Bis, 424 Ter, segundo párrafo, 424 Quáter, 425, 426, 427 Bis, 427 Ter y 427 Quáter;
 B. De los delitos establecidos en los siguientes ordenamientos:
 I. Acopio y tráfico de armas, previstos en los artículos 83 Bis y 84, de la Ley Federal de Armas de Fuego y Explosivos;
 II. Tráfico de personas, previsto en el artículo 159, de la Ley de Migración;
@@ -26,7 +26,7 @@ VI. De la Ley General para Prevenir y Sancionar los Delitos en Materia de Secues
 VII. Contrabando y su equiparable, previstos en los artículos 102 y 105 del Código Fiscal de la Federación;
 VIII. Defraudación Fiscal y su equiparable, previstos en los artículos 108 y 109, del Código Fiscal de la Federación;
 VIII Bis. Del Código Fiscal de la Federación, el delito previsto en el artículo 113 Bis;
-IX. De la Ley de la Propiedad Industrial, los delitos previstos en el artículo 223;
+IX. De la Ley Federal de Protección a la Propiedad Industrial, los delitos previstos en los artículos 402, 403 Bis y 404, segundo párrafo;
 X. De la Ley de Instituciones de Crédito, los previstos en los artículos 111; 111 Bis; 112; 112 Bis; 112 Ter; 112 Quáter; 112 Quintus; 113 Bis y 113 Bis 3;
 XI. De la Ley General de Títulos y Operaciones de Crédito, los previstos en los artículos 432, 433 y 434;
 XII. De la Ley General de Organizaciones y Actividades Auxiliares del Crédito, los previstos en los artículos 96; 97; 98; 99; 100 y 101;
