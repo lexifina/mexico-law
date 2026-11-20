@@ -1,0 +1,2 @@
+ARTÍCULO 30 QUATER.- La Comisión deberá resolver las solicitudes sometidas a su consideración dentro de un plazo de cuarenta y cinco días hábiles contado a partir de la fecha de presentación de la solicitud respectiva, en los términos establecidos en el Reglamento de la presente Ley y, comunicará a las personas interesadas el sentido de dicha resolución, a través de la Secretaría.
+A falta de disposición expresa en la presente Ley y su Reglamento, para la atención de las solicitudes, la Comisión se estará a lo dispuesto en la Ley Federal de Procedimiento Administrativo.
