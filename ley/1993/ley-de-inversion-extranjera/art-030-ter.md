@@ -1,0 +1,1 @@
+ARTÍCULO 30 TER.- La solicitud de autorización a que se refiere el presente Título, deberá presentarse ante la Secretaría Técnica de la Comisión, de manera conjunta por la sociedad mexicana y el inversionista extranjero, en términos de lo dispuesto en la presente Ley y su Reglamento.
