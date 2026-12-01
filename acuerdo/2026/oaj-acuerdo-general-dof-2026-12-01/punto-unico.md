@@ -1,0 +1,6 @@
+ÚNICO. Se reforma el artículo 6, fracción IV, último párrafo, del ACUERDO GENERAL DEL PLENO DEL ÓRGANO DE ADMINISTRACIÓN JUDICIAL POR EL QUE SE CREAN E INTEGRAN SUS COMISIONES Y SE APRUEBAN LOS NOMBRAMIENTOS DE LAS PERSONAS TITULARES DE LAS SECRETARÍAS EJECUTIVAS, para quedar de la siguiente manera:
+" Artículo 6. Las Comisiones Permanentes estarán integradas de la siguiente forma:
+...
+IV. Comisión de Creación y Seguimiento de Órganos Jurisdiccionales
+...
+Se designa como titular de la Secretaría Ejecutiva de la Comisión de Creación y Seguimiento de Órganos Jurisdiccionales a Juan Manuel Vega Tapia. "
