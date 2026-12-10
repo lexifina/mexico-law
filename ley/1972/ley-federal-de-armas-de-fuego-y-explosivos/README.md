@@ -105,7 +105,7 @@ LFAFE · 7 versions, from 2004-01-24 (latest in force: 2025-05-30) · <https://w
 | Artículo 82 Bis | [art-082-bis.md](art-082-bis.md) | 1 | 2025-05-30 |
 | Artículo 83 | [art-083.md](art-083.md) | 1 | 2025-05-30 |
 | Artículo 83 Bis | [art-083-bis.md](art-083-bis.md) | 1 | 2025-05-30 |
-| Artículo 83 Quáter | [art-083-quater.md](art-083-quater.md) | 1 | 2025-05-30 |
+| Artículo 83 Quat | [art-083-quater.md](art-083-quater.md) | 2 | 2025-05-30 |
 | Artículo 83 Quinquies | [art-083-quinquies.md](art-083-quinquies.md) | 1 | 2025-05-30 |
 | Artículo 83 Septies | [art-083-septies.md](art-083-septies.md) | 1 | 2025-05-30 |
 | Artículo 83 Sexies | [art-083-sexies.md](art-083-sexies.md) | 1 | 2025-05-30 |

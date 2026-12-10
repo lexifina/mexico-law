@@ -974,7 +974,7 @@ CCom · 37 versions, from 2006-06-07 (latest in force: 2026-02-18) · <https://w
 | Artículo 940 | [art-0940.md](art-0940.md) | 0 |  |
 | Artículo 941 | [art-0941.md](art-0941.md) | 0 |  |
 | Artículo 942 | [art-0942.md](art-0942.md) | 0 |  |
-| Artículo 943 | [art-0943.md](art-0943.md) | 1 | 2019-01-01 |
+| Artículo 943 | [art-0943.md](art-0943.md) | 0 |  |
 | Artículo 944 | [art-0944.md](art-0944.md) | 1 | 2019-01-01 |
 | Artículo 945 | [art-0945.md](art-0945.md) | 0 |  |
 | Artículo 946 | [art-0946.md](art-0946.md) | 0 |  |

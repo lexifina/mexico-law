@@ -57,17 +57,21 @@ LGAMVLV · 27 versions, from 2007-02-02 (latest in force: 2026-01-16) · <https:
 | Artículo 34 Bis | [art-034-bis.md](art-034-bis.md) | 2 | 2024-12-17 |
 | Artículo 34 C | [art-034-c.md](art-034-c.md) | 1 | 2024-12-17 |
 | Artículo 34 D | [art-034-d.md](art-034-d.md) | 1 | 2024-12-17 |
-| Artículo 34 Decies | [art-034-decies.md](art-034-decies.md) | 3 | 2026-01-16 |
+| Artículo 34 Decies | [art-034-decies.md](art-034-decies.md) | 1 | 2021-03-19 |
+| Artículo 34 Duodecies | [art-034-duodecies.md](art-034-duodecies.md) | 2 | 2026-01-16 |
 | Artículo 34 E | [art-034-e.md](art-034-e.md) | 1 | 2024-12-17 |
 | Artículo 34 F | [art-034-f.md](art-034-f.md) | 1 | 2024-12-17 |
 | Artículo 34 G | [art-034-g.md](art-034-g.md) | 2 | 2026-01-16 |
 | Artículo 34 Nonies | [art-034-nonies.md](art-034-nonies.md) | 1 | 2021-03-19 |
 | Artículo 34 Octies | [art-034-octies.md](art-034-octies.md) | 1 | 2021-03-19 |
 | Artículo 34 Quáter | [art-034-quater.md](art-034-quater.md) | 3 | 2024-01-18 |
+| Artículo 34 Quaterdecies | [art-034-quaterdecies.md](art-034-quaterdecies.md) | 2 | 2024-12-17 |
 | Artículo 34 Quinquies | [art-034-quinquies.md](art-034-quinquies.md) | 1 | 2021-03-19 |
 | Artículo 34 Septies | [art-034-septies.md](art-034-septies.md) | 1 | 2021-03-19 |
 | Artículo 34 Sexies | [art-034-sexies.md](art-034-sexies.md) | 1 | 2021-03-19 |
 | Artículo 34 Ter | [art-034-ter.md](art-034-ter.md) | 5 | 2026-01-16 |
+| Artículo 34 Terdecies | [art-034-terdecies.md](art-034-terdecies.md) | 1 | 2021-03-19 |
+| Artículo 34 Undecies | [art-034-undecies.md](art-034-undecies.md) | 1 | 2021-03-19 |
 | Artículo 35 | [art-035.md](art-035.md) | 3 | 2022-04-30 |
 | Artículo 36 | [art-036.md](art-036.md) | 7 | 2026-01-16 |
 | Artículo 37 | [art-037.md](art-037.md) | 1 | 2026-01-16 |

@@ -237,7 +237,7 @@ CMPP · 6 versions, from 2016-05-17 (latest in force: 2025-11-15) · <https://ww
 | Artículo 230 | [art-230.md](art-230.md) | 0 |  |
 | Artículo 231 | [art-231.md](art-231.md) | 0 |  |
 | Artículo 232 | [art-232.md](art-232.md) | 0 |  |
-| Artículo 233 | [art-233.md](art-233.md) | 1 | 2018-06-22 |
+| Artículo 233 | [art-233.md](art-233.md) | 0 |  |
 | Artículo 234 | [art-234.md](art-234.md) | 1 | 2018-06-22 |
 | Artículo 235 | [art-235.md](art-235.md) | 0 |  |
 | Artículo 236 | [art-236.md](art-236.md) | 0 |  |

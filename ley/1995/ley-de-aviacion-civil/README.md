@@ -114,13 +114,22 @@ LAC · 9 versions, from 2006-07-06 (latest in force: 2025-11-15) · <https://www
 | Artículo 78 Bis 8 | [art-078-bis-8.md](art-078-bis-8.md) | 1 | 2015-01-27 |
 | Artículo 78 Bis 9 | [art-078-bis-9.md](art-078-bis-9.md) | 2 | 2023-05-04 |
 | Artículo 78 Decies | [art-078-decies.md](art-078-decies.md) | 1 | 2023-05-04 |
+| Artículo 78 Duodecies | [art-078-duodecies.md](art-078-duodecies.md) | 1 | 2023-05-04 |
 | Artículo 78 Nonies | [art-078-nonies.md](art-078-nonies.md) | 1 | 2023-05-04 |
+| Artículo 78 Novodecies | [art-078-novodecies.md](art-078-novodecies.md) | 1 | 2023-05-04 |
 | Artículo 78 Octies | [art-078-octies.md](art-078-octies.md) | 1 | 2023-05-04 |
+| Artículo 78 Octodecies | [art-078-octodecies.md](art-078-octodecies.md) | 1 | 2023-05-04 |
 | Artículo 78 Quater | [art-078-quater.md](art-078-quater.md) | 1 | 2023-05-04 |
+| Artículo 78 Quaterdecies | [art-078-quaterdecies.md](art-078-quaterdecies.md) | 1 | 2023-05-04 |
 | Artículo 78 Quinquies | [art-078-quinquies.md](art-078-quinquies.md) | 1 | 2023-05-04 |
+| Artículo 78 Quinquiesdecies | [art-078-quinquiesdecies.md](art-078-quinquiesdecies.md) | 1 | 2023-05-04 |
+| Artículo 78 Septdecies | [art-078-septdecies.md](art-078-septdecies.md) | 1 | 2023-05-04 |
 | Artículo 78 Septies | [art-078-septies.md](art-078-septies.md) | 1 | 2023-05-04 |
 | Artículo 78 Sexies | [art-078-sexies.md](art-078-sexies.md) | 1 | 2023-05-04 |
+| Artículo 78 Sexiesdecies | [art-078-sexiesdecies.md](art-078-sexiesdecies.md) | 1 | 2023-05-04 |
 | Artículo 78 Ter | [art-078-ter.md](art-078-ter.md) | 1 | 2023-05-04 |
+| Artículo 78 Terdecies | [art-078-terdecies.md](art-078-terdecies.md) | 1 | 2023-05-04 |
+| Artículo 78 Undecies | [art-078-undecies.md](art-078-undecies.md) | 1 | 2023-05-04 |
 | Artículo 79 | [art-079.md](art-079.md) | 2 | 2023-05-04 |
 | Artículo 80 | [art-080.md](art-080.md) | 2 | 2023-05-04 |
 | Artículo 81 | [art-081.md](art-081.md) | 1 | 2021-05-21 |

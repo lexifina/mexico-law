@@ -18,6 +18,7 @@ LGMDFP · 7 versions, from 2018-01-16 (latest in force: 2025-07-17) · <https://
 | Artículo 12 | [art-012.md](art-012.md) | 0 |  |
 | Artículo 12 Bis | [art-012-bis.md](art-012-bis.md) | 1 | 2025-07-17 |
 | Artículo 12 Decies | [art-012-decies.md](art-012-decies.md) | 1 | 2025-07-17 |
+| Artículo 12 Duodecies | [art-012-duodecies.md](art-012-duodecies.md) | 1 | 2025-07-17 |
 | Artículo 12 Nonies | [art-012-nonies.md](art-012-nonies.md) | 1 | 2025-07-17 |
 | Artículo 12 Octies | [art-012-octies.md](art-012-octies.md) | 1 | 2025-07-17 |
 | Artículo 12 Quater | [art-012-quater.md](art-012-quater.md) | 1 | 2025-07-17 |
@@ -25,6 +26,7 @@ LGMDFP · 7 versions, from 2018-01-16 (latest in force: 2025-07-17) · <https://
 | Artículo 12 Septies | [art-012-septies.md](art-012-septies.md) | 1 | 2025-07-17 |
 | Artículo 12 Sexies | [art-012-sexies.md](art-012-sexies.md) | 1 | 2025-07-17 |
 | Artículo 12 Ter | [art-012-ter.md](art-012-ter.md) | 1 | 2025-07-17 |
+| Artículo 12 Undecies | [art-012-undecies.md](art-012-undecies.md) | 1 | 2025-07-17 |
 | Artículo 13 | [art-013.md](art-013.md) | 0 |  |
 | Artículo 14 | [art-014.md](art-014.md) | 1 | 2021-02-20 |
 | Artículo 15 | [art-015.md](art-015.md) | 0 |  |

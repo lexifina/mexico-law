@@ -64,7 +64,8 @@ LIEPS · 24 versions, from 2007-01-01 (latest in force: 2026-01-01) · <https://
 | Artículo 26-I | [art-026-i.md](art-026-i.md) | 2 | 2019-01-01 |
 | Artículo 26-J | [art-026-j.md](art-026-j.md) | 0 |  |
 | Artículo 26-K | [art-026-k.md](art-026-k.md) | 2 | 2019-01-01 |
-| Artículo 26-L | [art-026-l.md](art-026-l.md) | 2 | 2019-01-01 |
+| Artículo 26-L | [art-026-l.md](art-026-l.md) | 0 |  |
+| Artículo 26-LL | [art-026-ll.md](art-026-ll.md) | 2 | 2019-01-01 |
 | Artículo 26-M | [art-026-m.md](art-026-m.md) | 2 | 2019-01-01 |
 | Artículo 26-N | [art-026-n.md](art-026-n.md) | 0 |  |
 | Artículo 26-Ñ | [art-026-nn.md](art-026-nn.md) | 0 |  |
