@@ -308,3 +308,5 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Transitorios, reforma 283 (DOF 02-06-2026) | [transitorios-2026-06-02-283.md](transitorios-2026-06-02-283.md) | 1 | 2026-06-03 |
 | Transitorios, reforma 284 (DOF 02-06-2026) | [transitorios-2026-06-02-284.md](transitorios-2026-06-02-284.md) | 1 | 2026-06-03 |
 | Transitorios, reforma 285 (DOF 07-10-2026) | [transitorios-2026-10-07-285.md](transitorios-2026-10-07-285.md) | 1 | 2026-10-08 |
+
+- [notes.json](notes.json): provisions whose reform decree defers when they apply (transitorios quoted word for word), and the UN human-rights treaties Mexico has ratified (Art. 1), from the OHCHR ratification status page; written by tools/constitution/notes.py.
