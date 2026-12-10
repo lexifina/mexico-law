@@ -92,8 +92,9 @@ LGV · 9 versions, from 2013-02-08 (latest in force: 2024-04-02) · <https://www
 | Artículo 84 Bis | [art-084-bis.md](art-084-bis.md) | 1 | 2017-01-04 |
 | Artículo 84 Octies | [art-084-octies.md](art-084-octies.md) | 2 | 2022-04-29 |
 | Artículo 84 Quáter | [art-084-quater.md](art-084-quater.md) | 2 | 2022-04-29 |
-| Artículo 84 Quinquies | [art-084-quinquies.md](art-084-quinquies.md) | 2 | 2022-04-29 |
+| Artículo 84 Quinquies | [art-084-quinquies.md](art-084-quinquies.md) | 1 | 2017-01-04 |
 | Artículo 84 Septies | [art-084-septies.md](art-084-septies.md) | 2 | 2022-04-29 |
+| Artículo 84 Sexíes | [art-084-sexies.md](art-084-sexies.md) | 2 | 2022-04-29 |
 | Artículo 84 Ter | [art-084-ter.md](art-084-ter.md) | 2 | 2022-04-29 |
 | Artículo 85 | [art-085.md](art-085.md) | 3 | 2022-04-29 |
 | Artículo 86 | [art-086.md](art-086.md) | 3 | 2022-04-29 |

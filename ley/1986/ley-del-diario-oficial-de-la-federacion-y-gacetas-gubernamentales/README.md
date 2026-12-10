@@ -14,8 +14,8 @@ LDOFGG · 3 versions, from 1987-03-24 (latest in force: 2019-07-01) · <https://
 | Artículo 7o. Bis | [art-007-bis.md](art-007-bis.md) | 2 | 2019-07-01 |
 | Artículo 8o. | [art-008.md](art-008.md) | 2 | 2019-07-01 |
 | Artículo 9o. | [art-009.md](art-009.md) | 2 | 2019-07-01 |
-| Artículo 10 | [art-010.md](art-010.md) | 2 | 2019-07-01 |
-| Artículo 10 Bis | [art-010-bis.md](art-010-bis.md) | 1 | 2019-07-01 |
+| Artículo 10 | [art-010.md](art-010.md) | 1 | 2019-07-01 |
+| Artículo 10. Bis | [art-010-bis.md](art-010-bis.md) | 2 | 2019-07-01 |
 | Artículo 11 | [art-011.md](art-011.md) | 2 | 2019-07-01 |
 | Artículo 12 | [art-012.md](art-012.md) | 1 | 2012-07-05 |
 | Artículo 13 | [art-013.md](art-013.md) | 0 |  |

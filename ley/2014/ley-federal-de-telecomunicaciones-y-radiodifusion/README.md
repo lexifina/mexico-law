@@ -186,6 +186,7 @@ LFTR · 16 versions, from 2014-08-13 (latest in force: 2024-04-02) · <https://w
 | Artículo 180 | [art-180.md](art-180.md) | 1 | 2022-12-12 |
 | Artículo 180 Bis | [art-180-bis.md](art-180-bis.md) | 2 | 2022-12-12 |
 | Artículo 180 Quáter | [art-180-quater.md](art-180-quater.md) | 2 | 2022-12-12 |
+| Artículo 180 Quintes | [art-180-quintes.md](art-180-quintes.md) | 2 | 2022-12-12 |
 | Artículo 180 Septimus | [art-180-septimus.md](art-180-septimus.md) | 2 | 2022-12-12 |
 | Artículo 180 Sextus | [art-180-sextus.md](art-180-sextus.md) | 2 | 2022-12-12 |
 | Artículo 180 Ter | [art-180-ter.md](art-180-ter.md) | 2 | 2022-12-12 |
