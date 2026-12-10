@@ -546,7 +546,7 @@ CCF · 14 versions, from 2005-01-01 (latest in force: 2025-11-15) · <https://ww
 | Artículo 527 | [art-0527.md](art-0527.md) | 0 |  |
 | Artículo 528 | [art-0528.md](art-0528.md) | 0 |  |
 | Artículo 529 | [art-0529.md](art-0529.md) | 0 |  |
-| Artículo 530 | [art-0530.md](art-0530.md) | 1 | 2019-06-04 |
+| Artículo 530 | [art-0530.md](art-0530.md) | 0 |  |
 | Artículo 531 | [art-0531.md](art-0531.md) | 1 | 2019-06-04 |
 | Artículo 532 | [art-0532.md](art-0532.md) | 0 |  |
 | Artículo 533 | [art-0533.md](art-0533.md) | 0 |  |
@@ -2433,7 +2433,7 @@ CCF · 14 versions, from 2005-01-01 (latest in force: 2025-11-15) · <https://ww
 | Artículo 2410 | [art-2410.md](art-2410.md) | 0 |  |
 | Artículo 2411 | [art-2411.md](art-2411.md) | 0 |  |
 | Artículo 2412 | [art-2412.md](art-2412.md) | 0 |  |
-| Artículo 2413 | [art-2413.md](art-2413.md) | 1 | 2019-06-04 |
+| Artículo 2413 | [art-2413.md](art-2413.md) | 0 |  |
 | Artículo 2414 | [art-2414.md](art-2414.md) | 1 | 2019-06-04 |
 | Artículo 2415 | [art-2415.md](art-2415.md) | 0 |  |
 | Artículo 2416 | [art-2416.md](art-2416.md) | 1 | 2025-11-15 |

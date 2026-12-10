@@ -165,6 +165,7 @@ LGDNNA · 23 versions, from 2014-12-05 (latest in force: 2026-01-18) · <https:/
 | Artículo 135 Quáter | [art-135-quater.md](art-135-quater.md) | 1 | 2023-05-11 |
 | Artículo 135 Quinquies | [art-135-quinquies.md](art-135-quinquies.md) | 1 | 2023-05-11 |
 | Artículo 135 Septies | [art-135-septies.md](art-135-septies.md) | 1 | 2023-05-11 |
+| Artículo 135 Sexties | [art-135-sexties.md](art-135-sexties.md) | 1 | 2023-05-11 |
 | Artículo 135 Ter | [art-135-ter.md](art-135-ter.md) | 1 | 2023-05-11 |
 | Artículo 136 | [art-136.md](art-136.md) | 0 |  |
 | Artículo 137 | [art-137.md](art-137.md) | 1 | 2017-06-24 |
