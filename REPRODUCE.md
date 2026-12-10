@@ -4164,6 +4164,29 @@ A second build from the same corpus into an empty folder gave identical hashes f
 - LSE: where a decree puts single provisions in force on later dates, the whole unit takes effect on the decree's general date; the staggered dates are in the decree's transitorios unit.
 - LSE, verification: the last version equals the units read from the newest copy (capture 20250621142436, last reform DOF 18-03-2025): True. Read a second way (plain text, notes removed), that copy contains 919 of the 919 unit paragraphs verbatim, covering 99.95% of its body text.
 
+## Articles with a file of their own (correction of 10 December 2026)
+
+Splitting the Cámara's text into provisions did not read some article headings, and each of those articles stayed
+inside the file of the article before it: Articles 1,000 to 1,868 of the Ordenanza General de la Armada (its
+thousands are written with a comma), articles with a second suffix in the Ley Federal de Derechos ("195-Z-1"),
+Articles 58-1 to 58-29 of the Ley Federal de Procedimiento Contencioso Administrativo, Latin ordinals after "Decies"
+or "Octavus" ("Undecies", "Duodecies", "Novenus"), Articles 56 Bis to 56 Quinquies of the Reglamento del Senado (no
+punctuation after the number) and Article 26-LL of the Ley del Impuesto Especial sobre Producción y Servicios; in
+earlier versions, also headings printed with no punctuation after the number (Código Civil Federal, Articles 531 and
+2414, to 2018; Código de Comercio, Article 944; Reglamento del Senado, Articles 260 to 264, 2017 to 2018) and
+"Artículo 83 Quat." of the Ley Federal de Armas de Fuego y Explosivos.
+
+`tools/split_articles.py` applies the corrected rule to every version of every act: in an article's file, a line
+after the first that starts "Artículo", "ARTÍCULO", "ARTICULO" or "Art." and an article number is the heading of
+another article, which runs to the next such line. Each such article gets the file its number gives (`art-1000.md`,
+`art-195-z-1.md`, `art-058-1.md`, `art-078-undecies.md`, `art-056-bis.md`, `art-026-ll.md`). No word is changed,
+added or left out. 1,017 articles of 18 acts have a file of their own in the text in force now; the 67 correction
+commits (`Kind: correction`) hold the corrected files of each version, and `tools/on.py` applies them by date. The
+commits before them keep their text as first published.
+
+Decrees' transitional provisions printed after an act's last article (the 1931 Ley Monetaria, Article 23, among
+them) are still in that article's file.
+
 ## What AI did and did not do
 
 The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.

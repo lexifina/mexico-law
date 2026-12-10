@@ -60,6 +60,10 @@ RSR · 21 versions, from 2011-02-12 (latest in force: 2024-12-07) · <https://ww
 | Artículo 54 | [art-054.md](art-054.md) | 1 | 2017-03-15 |
 | Artículo 55 | [art-055.md](art-055.md) | 0 |  |
 | Artículo 56 | [art-056.md](art-056.md) | 4 | 2023-09-23 |
+| Artículo 56 Bis | [art-056-bis.md](art-056-bis.md) | 1 | 2013-03-06 |
+| Artículo 56 Quater | [art-056-quater.md](art-056-quater.md) | 1 | 2021-03-31 |
+| Artículo 56 Quinquies | [art-056-quinquies.md](art-056-quinquies.md) | 1 | 2023-09-23 |
+| Artículo 56 Ter | [art-056-ter.md](art-056-ter.md) | 1 | 2020-03-21 |
 | Artículo 57 | [art-057.md](art-057.md) | 0 |  |
 | Artículo 58 | [art-058.md](art-058.md) | 0 |  |
 | Artículo 59 | [art-059.md](art-059.md) | 0 |  |
@@ -262,7 +266,7 @@ RSR · 21 versions, from 2011-02-12 (latest in force: 2024-12-07) · <https://ww
 | Artículo 256 | [art-256.md](art-256.md) | 0 |  |
 | Artículo 257 | [art-257.md](art-257.md) | 0 |  |
 | Artículo 258 | [art-258.md](art-258.md) | 0 |  |
-| Artículo 259 | [art-259.md](art-259.md) | 2 | 2018-09-20 |
+| Artículo 259 | [art-259.md](art-259.md) | 0 |  |
 | Artículo 260 | [art-260.md](art-260.md) | 2 | 2018-09-20 |
 | Artículo 261 | [art-261.md](art-261.md) | 2 | 2018-09-20 |
 | Artículo 262 | [art-262.md](art-262.md) | 2 | 2018-09-20 |

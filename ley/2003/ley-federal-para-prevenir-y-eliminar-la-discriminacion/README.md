@@ -20,6 +20,7 @@ LFPED · 19 versions, from 2003-06-12 (latest in force: 2025-11-15) · <https://
 | Artículo 14 | [art-014.md](art-014.md) | 1 | 2014-03-21 |
 | Artículo 15 | [art-015.md](art-015.md) | 1 | 2014-03-21 |
 | Artículo 15 Bis | [art-015-bis.md](art-015-bis.md) | 1 | 2014-03-21 |
+| Artículo 15 Novenus | [art-015-novenus.md](art-015-novenus.md) | 1 | 2014-03-21 |
 | Artículo 15 Octavus | [art-015-octavus.md](art-015-octavus.md) | 3 | 2024-04-02 |
 | Artículo 15 Quáter | [art-015-quater.md](art-015-quater.md) | 1 | 2014-03-21 |
 | Artículo 15 Quintus | [art-015-quintus.md](art-015-quintus.md) | 1 | 2014-03-21 |

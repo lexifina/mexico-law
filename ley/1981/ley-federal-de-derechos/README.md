@@ -29,6 +29,7 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 18-A | [art-018-a.md](art-018-a.md) | 9 | 2025-01-01 |
 | Artículo 18-B | [art-018-b.md](art-018-b.md) | 2 | 2016-01-01 |
 | Artículo 19 | [art-019.md](art-019.md) | 11 | 2026-01-01 |
+| Artículo 19-1 | [art-019-1.md](art-019-1.md) | 2 | 2011-01-01 |
 | Artículo 19-A | [art-019-a.md](art-019-a.md) | 11 | 2026-01-01 |
 | Artículo 19-B | [art-019-b.md](art-019-b.md) | 2 | 2021-01-01 |
 | Artículo 19-C | [art-019-c.md](art-019-c.md) | 12 | 2026-01-01 |
@@ -87,6 +88,8 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 30-E | [art-030-e.md](art-030-e.md) | 6 | 2026-01-01 |
 | Artículo 31 | [art-031.md](art-031.md) | 10 | 2026-01-01 |
 | Artículo 31-A | [art-031-a.md](art-031-a.md) | 12 | 2026-01-01 |
+| Artículo 31-A-1 | [art-031-a-1.md](art-031-a-1.md) | 11 | 2026-01-01 |
+| Artículo 31-A-2 | [art-031-a-2.md](art-031-a-2.md) | 1 | 2016-01-01 |
 | Artículo 31-B | [art-031-b.md](art-031-b.md) | 12 | 2026-01-01 |
 | Artículo 32 | [art-032.md](art-032.md) | 12 | 2026-01-01 |
 | Artículo 33 | [art-033.md](art-033.md) | 3 | 2011-01-01 |
@@ -206,6 +209,8 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 86-B | [art-086-b.md](art-086-b.md) | 0 |  |
 | Artículo 86-C | [art-086-c.md](art-086-c.md) | 11 | 2026-01-01 |
 | Artículo 86-D | [art-086-d.md](art-086-d.md) | 11 | 2026-01-01 |
+| Artículo 86-D-1 | [art-086-d-1.md](art-086-d-1.md) | 10 | 2026-01-01 |
+| Artículo 86-D-2 | [art-086-d-2.md](art-086-d-2.md) | 6 | 2026-01-01 |
 | Artículo 86-E | [art-086-e.md](art-086-e.md) | 9 | 2023-01-01 |
 | Artículo 86-F | [art-086-f.md](art-086-f.md) | 0 |  |
 | Artículo 86-G | [art-086-g.md](art-086-g.md) | 11 | 2026-01-01 |
@@ -412,8 +417,12 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 174-I | [art-174-i.md](art-174-i.md) | 7 | 2026-01-01 |
 | Artículo 174-J | [art-174-j.md](art-174-j.md) | 6 | 2026-01-01 |
 | Artículo 174-K | [art-174-k.md](art-174-k.md) | 6 | 2026-01-01 |
-| Artículo 174-L | [art-174-l.md](art-174-l.md) | 7 | 2026-01-01 |
+| Artículo 174-L | [art-174-l.md](art-174-l.md) | 3 | 2025-01-01 |
+| Artículo 174-L-1 | [art-174-l-1.md](art-174-l-1.md) | 5 | 2026-01-01 |
+| Artículo 174-L-2 | [art-174-l-2.md](art-174-l-2.md) | 5 | 2026-01-01 |
+| Artículo 174-L-3 | [art-174-l-3.md](art-174-l-3.md) | 5 | 2026-01-01 |
 | Artículo 174-M | [art-174-m.md](art-174-m.md) | 2 | 2026-01-01 |
+| Artículo 174-M-1 | [art-174-m-1.md](art-174-m-1.md) | 1 | 2026-01-01 |
 | Artículo 174-N | [art-174-n.md](art-174-n.md) | 0 |  |
 | Artículo 174-O | [art-174-o.md](art-174-o.md) | 0 |  |
 | Artículo 174-P | [art-174-p.md](art-174-p.md) | 0 |  |
@@ -462,9 +471,11 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 194-A | [art-194-a.md](art-194-a.md) | 0 |  |
 | Artículo 194-B | [art-194-b.md](art-194-b.md) | 0 |  |
 | Artículo 194-C | [art-194-c.md](art-194-c.md) | 11 | 2026-01-01 |
+| Artículo 194-C-1 | [art-194-c-1.md](art-194-c-1.md) | 11 | 2026-01-01 |
 | Artículo 194-D | [art-194-d.md](art-194-d.md) | 15 | 2026-01-01 |
 | Artículo 194-E | [art-194-e.md](art-194-e.md) | 0 |  |
-| Artículo 194-F | [art-194-f.md](art-194-f.md) | 12 | 2026-01-01 |
+| Artículo 194-F | [art-194-f.md](art-194-f.md) | 11 | 2026-01-01 |
+| Artículo 194-F-1 | [art-194-f-1.md](art-194-f-1.md) | 12 | 2026-01-01 |
 | Artículo 194-G | [art-194-g.md](art-194-g.md) | 11 | 2026-01-01 |
 | Artículo 194-H | [art-194-h.md](art-194-h.md) | 15 | 2026-01-01 |
 | Artículo 194-I | [art-194-i.md](art-194-i.md) | 10 | 2026-01-01 |
@@ -472,13 +483,24 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 194-K | [art-194-k.md](art-194-k.md) | 12 | 2026-01-01 |
 | Artículo 194-L | [art-194-l.md](art-194-l.md) | 12 | 2026-01-01 |
 | Artículo 194-M | [art-194-m.md](art-194-m.md) | 11 | 2026-01-01 |
-| Artículo 194-N | [art-194-n.md](art-194-n.md) | 12 | 2026-01-01 |
+| Artículo 194-N | [art-194-n.md](art-194-n.md) | 11 | 2024-01-01 |
+| Artículo 194-N-1 | [art-194-n-1.md](art-194-n-1.md) | 11 | 2026-01-01 |
+| Artículo 194-N-2 | [art-194-n-2.md](art-194-n-2.md) | 12 | 2026-01-01 |
+| Artículo 194-N-3 | [art-194-n-3.md](art-194-n-3.md) | 11 | 2026-01-01 |
+| Artículo 194-N-4 | [art-194-n-4.md](art-194-n-4.md) | 11 | 2026-01-01 |
+| Artículo 194-N-5 | [art-194-n-5.md](art-194-n-5.md) | 3 | 2012-01-01 |
 | Artículo 194-O | [art-194-o.md](art-194-o.md) | 11 | 2026-01-01 |
 | Artículo 194-P | [art-194-p.md](art-194-p.md) | 3 | 2012-01-01 |
 | Artículo 194-Q | [art-194-q.md](art-194-q.md) | 3 | 2012-01-01 |
 | Artículo 194-R | [art-194-r.md](art-194-r.md) | 3 | 2012-01-01 |
 | Artículo 194-S | [art-194-s.md](art-194-s.md) | 0 |  |
 | Artículo 194-T | [art-194-t.md](art-194-t.md) | 13 | 2026-01-01 |
+| Artículo 194-T-1 | [art-194-t-1.md](art-194-t-1.md) | 11 | 2026-01-01 |
+| Artículo 194-T-2 | [art-194-t-2.md](art-194-t-2.md) | 11 | 2026-01-01 |
+| Artículo 194-T-3 | [art-194-t-3.md](art-194-t-3.md) | 11 | 2026-01-01 |
+| Artículo 194-T-4 | [art-194-t-4.md](art-194-t-4.md) | 12 | 2026-01-01 |
+| Artículo 194-T-5 | [art-194-t-5.md](art-194-t-5.md) | 11 | 2026-01-01 |
+| Artículo 194-T-6 | [art-194-t-6.md](art-194-t-6.md) | 12 | 2026-01-01 |
 | Artículo 194-U | [art-194-u.md](art-194-u.md) | 13 | 2026-01-01 |
 | Artículo 194-V | [art-194-v.md](art-194-v.md) | 4 | 2014-01-01 |
 | Artículo 194-W | [art-194-w.md](art-194-w.md) | 0 |  |
@@ -489,14 +511,31 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 195-B | [art-195-b.md](art-195-b.md) | 2 | 2011-01-01 |
 | Artículo 195-C | [art-195-c.md](art-195-c.md) | 13 | 2026-01-01 |
 | Artículo 195-D | [art-195-d.md](art-195-d.md) | 11 | 2026-01-01 |
+| Artículo 195-D-1 | [art-195-d-1.md](art-195-d-1.md) | 0 |  |
 | Artículo 195-E | [art-195-e.md](art-195-e.md) | 11 | 2026-01-01 |
 | Artículo 195-F | [art-195-f.md](art-195-f.md) | 0 |  |
 | Artículo 195-G | [art-195-g.md](art-195-g.md) | 12 | 2026-01-01 |
 | Artículo 195-H | [art-195-h.md](art-195-h.md) | 11 | 2026-01-01 |
 | Artículo 195-I | [art-195-i.md](art-195-i.md) | 13 | 2026-01-01 |
 | Artículo 195-J | [art-195-j.md](art-195-j.md) | 11 | 2026-01-01 |
-| Artículo 195-K | [art-195-k.md](art-195-k.md) | 12 | 2026-01-01 |
-| Artículo 195-L | [art-195-l.md](art-195-l.md) | 2 | 2011-01-01 |
+| Artículo 195-K | [art-195-k.md](art-195-k.md) | 11 | 2026-01-01 |
+| Artículo 195-K-1 | [art-195-k-1.md](art-195-k-1.md) | 11 | 2026-01-01 |
+| Artículo 195-K-10 | [art-195-k-10.md](art-195-k-10.md) | 11 | 2026-01-01 |
+| Artículo 195-K-11 | [art-195-k-11.md](art-195-k-11.md) | 11 | 2026-01-01 |
+| Artículo 195-K-12 | [art-195-k-12.md](art-195-k-12.md) | 11 | 2026-01-01 |
+| Artículo 195-K-2 | [art-195-k-2.md](art-195-k-2.md) | 11 | 2026-01-01 |
+| Artículo 195-K-3 | [art-195-k-3.md](art-195-k-3.md) | 12 | 2026-01-01 |
+| Artículo 195-K-4 | [art-195-k-4.md](art-195-k-4.md) | 11 | 2026-01-01 |
+| Artículo 195-K-5 | [art-195-k-5.md](art-195-k-5.md) | 11 | 2026-01-01 |
+| Artículo 195-K-6 | [art-195-k-6.md](art-195-k-6.md) | 4 | 2014-01-01 |
+| Artículo 195-K-7 | [art-195-k-7.md](art-195-k-7.md) | 11 | 2026-01-01 |
+| Artículo 195-K-8 | [art-195-k-8.md](art-195-k-8.md) | 11 | 2026-01-01 |
+| Artículo 195-K-9 | [art-195-k-9.md](art-195-k-9.md) | 11 | 2026-01-01 |
+| Artículo 195-L | [art-195-l.md](art-195-l.md) | 0 |  |
+| Artículo 195-L-1 | [art-195-l-1.md](art-195-l-1.md) | 2 | 2011-01-01 |
+| Artículo 195-L-2 | [art-195-l-2.md](art-195-l-2.md) | 2 | 2011-01-01 |
+| Artículo 195-L-3 | [art-195-l-3.md](art-195-l-3.md) | 2 | 2011-01-01 |
+| Artículo 195-L-4 | [art-195-l-4.md](art-195-l-4.md) | 0 |  |
 | Artículo 195-M | [art-195-m.md](art-195-m.md) | 0 |  |
 | Artículo 195-N | [art-195-n.md](art-195-n.md) | 0 |  |
 | Artículo 195-Ñ | [art-195-nn.md](art-195-nn.md) | 0 |  |
@@ -510,8 +549,49 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 195-V | [art-195-v.md](art-195-v.md) | 12 | 2026-01-01 |
 | Artículo 195-W | [art-195-w.md](art-195-w.md) | 11 | 2026-01-01 |
 | Artículo 195-X | [art-195-x.md](art-195-x.md) | 11 | 2026-01-01 |
+| Artículo 195-X-1 | [art-195-x-1.md](art-195-x-1.md) | 11 | 2026-01-01 |
+| Artículo 195-X-2 | [art-195-x-2.md](art-195-x-2.md) | 11 | 2026-01-01 |
 | Artículo 195-Y | [art-195-y.md](art-195-y.md) | 2 | 2009-01-01 |
-| Artículo 195-Z | [art-195-z.md](art-195-z.md) | 8 | 2026-01-01 |
+| Artículo 195-Z | [art-195-z.md](art-195-z.md) | 7 | 2026-01-01 |
+| Artículo 195-Z-1 | [art-195-z-1.md](art-195-z-1.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-10 | [art-195-z-10.md](art-195-z-10.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-11 | [art-195-z-11.md](art-195-z-11.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-11 Bis | [art-195-z-11-bis.md](art-195-z-11-bis.md) | 3 | 2026-01-01 |
+| Artículo 195-Z-11 Quáter | [art-195-z-11-quater.md](art-195-z-11-quater.md) | 3 | 2026-01-01 |
+| Artículo 195-Z-11 Ter | [art-195-z-11-ter.md](art-195-z-11-ter.md) | 3 | 2026-01-01 |
+| Artículo 195-Z-12 | [art-195-z-12.md](art-195-z-12.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-13 | [art-195-z-13.md](art-195-z-13.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-14 | [art-195-z-14.md](art-195-z-14.md) | 1 | 2020-01-01 |
+| Artículo 195-Z-15 | [art-195-z-15.md](art-195-z-15.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-16 | [art-195-z-16.md](art-195-z-16.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-17 | [art-195-z-17.md](art-195-z-17.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-18 | [art-195-z-18.md](art-195-z-18.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-19 | [art-195-z-19.md](art-195-z-19.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-2 | [art-195-z-2.md](art-195-z-2.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-20 | [art-195-z-20.md](art-195-z-20.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-21 | [art-195-z-21.md](art-195-z-21.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-22 | [art-195-z-22.md](art-195-z-22.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-23 | [art-195-z-23.md](art-195-z-23.md) | 4 | 2026-01-01 |
+| Artículo 195-Z-24 | [art-195-z-24.md](art-195-z-24.md) | 4 | 2026-01-01 |
+| Artículo 195-Z-25 | [art-195-z-25.md](art-195-z-25.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-26 | [art-195-z-26.md](art-195-z-26.md) | 4 | 2026-01-01 |
+| Artículo 195-Z-27 | [art-195-z-27.md](art-195-z-27.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-28 | [art-195-z-28.md](art-195-z-28.md) | 4 | 2026-01-01 |
+| Artículo 195-Z-29 | [art-195-z-29.md](art-195-z-29.md) | 3 | 2026-01-01 |
+| Artículo 195-Z-3 | [art-195-z-3.md](art-195-z-3.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-30 | [art-195-z-30.md](art-195-z-30.md) | 2 | 2026-01-01 |
+| Artículo 195-Z-31 | [art-195-z-31.md](art-195-z-31.md) | 2 | 2026-01-01 |
+| Artículo 195-Z-32 | [art-195-z-32.md](art-195-z-32.md) | 2 | 2026-01-01 |
+| Artículo 195-Z-33 | [art-195-z-33.md](art-195-z-33.md) | 2 | 2026-01-01 |
+| Artículo 195-Z-34 | [art-195-z-34.md](art-195-z-34.md) | 2 | 2026-01-01 |
+| Artículo 195-Z-35 | [art-195-z-35.md](art-195-z-35.md) | 2 | 2026-01-01 |
+| Artículo 195-Z-36 | [art-195-z-36.md](art-195-z-36.md) | 2 | 2026-01-01 |
+| Artículo 195-Z-4 | [art-195-z-4.md](art-195-z-4.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-5 | [art-195-z-5.md](art-195-z-5.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-6 | [art-195-z-6.md](art-195-z-6.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-7 | [art-195-z-7.md](art-195-z-7.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-8 | [art-195-z-8.md](art-195-z-8.md) | 5 | 2026-01-01 |
+| Artículo 195-Z-9 | [art-195-z-9.md](art-195-z-9.md) | 5 | 2026-01-01 |
 | Artículo 196 | [art-196.md](art-196.md) | 12 | 2026-01-01 |
 | Artículo 197 | [art-197.md](art-197.md) | 0 |  |
 | Artículo 197-A | [art-197-a.md](art-197-a.md) | 11 | 2026-01-01 |
@@ -574,7 +654,9 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 232-A | [art-232-a.md](art-232-a.md) | 1 | 2024-04-24 |
 | Artículo 232-B | [art-232-b.md](art-232-b.md) | 0 |  |
 | Artículo 232-C | [art-232-c.md](art-232-c.md) | 14 | 2026-01-01 |
-| Artículo 232-D | [art-232-d.md](art-232-d.md) | 14 | 2026-01-01 |
+| Artículo 232-D | [art-232-d.md](art-232-d.md) | 7 | 2026-01-01 |
+| Artículo 232-D-1 | [art-232-d-1.md](art-232-d-1.md) | 11 | 2026-01-01 |
+| Artículo 232-D-2 | [art-232-d-2.md](art-232-d-2.md) | 3 | 2012-01-01 |
 | Artículo 232-E | [art-232-e.md](art-232-e.md) | 0 |  |
 | Artículo 233 | [art-233.md](art-233.md) | 3 | 2016-01-01 |
 | Artículo 234 | [art-234.md](art-234.md) | 0 |  |
@@ -582,6 +664,7 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 235 | [art-235.md](art-235.md) | 0 |  |
 | Artículo 236 | [art-236.md](art-236.md) | 11 | 2026-01-01 |
 | Artículo 236-A | [art-236-a.md](art-236-a.md) | 0 |  |
+| Artículo 236-A-1 | [art-236-a-1.md](art-236-a-1.md) | 0 |  |
 | Artículo 236-B | [art-236-b.md](art-236-b.md) | 1 | 2012-01-01 |
 | Artículo 237 | [art-237.md](art-237.md) | 11 | 2026-01-01 |
 | Artículo 237-A | [art-237-a.md](art-237-a.md) | 3 | 2012-01-01 |
@@ -609,6 +692,7 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 244-C | [art-244-c.md](art-244-c.md) | 21 | 2026-01-01 |
 | Artículo 244-D | [art-244-d.md](art-244-d.md) | 16 | 2026-01-01 |
 | Artículo 244-E | [art-244-e.md](art-244-e.md) | 16 | 2026-01-01 |
+| Artículo 244-E-1 | [art-244-e-1.md](art-244-e-1.md) | 2 | 2026-01-01 |
 | Artículo 244-F | [art-244-f.md](art-244-f.md) | 13 | 2026-01-01 |
 | Artículo 244-G | [art-244-g.md](art-244-g.md) | 7 | 2026-01-01 |
 | Artículo 244-H | [art-244-h.md](art-244-h.md) | 6 | 2026-01-01 |
@@ -692,10 +776,14 @@ LFD · 33 versions, from 2006-01-01 (latest in force: 2026-01-01) · <https://ww
 | Artículo 286-A | [art-286-a.md](art-286-a.md) | 0 |  |
 | Artículo 287 | [art-287.md](art-287.md) | 0 |  |
 | Artículo 288 | [art-288.md](art-288.md) | 13 | 2026-01-01 |
-| Artículo 288-A | [art-288-a.md](art-288-a.md) | 13 | 2026-01-01 |
+| Artículo 288-A | [art-288-a.md](art-288-a.md) | 11 | 2026-01-01 |
+| Artículo 288-A-1 | [art-288-a-1.md](art-288-a-1.md) | 11 | 2026-01-01 |
+| Artículo 288-A-2 | [art-288-a-2.md](art-288-a-2.md) | 11 | 2026-01-01 |
+| Artículo 288-A-3 | [art-288-a-3.md](art-288-a-3.md) | 12 | 2026-01-01 |
 | Artículo 288-B | [art-288-b.md](art-288-b.md) | 11 | 2026-01-01 |
 | Artículo 288-C | [art-288-c.md](art-288-c.md) | 11 | 2026-01-01 |
-| Artículo 288-D | [art-288-d.md](art-288-d.md) | 12 | 2026-01-01 |
+| Artículo 288-D | [art-288-d.md](art-288-d.md) | 11 | 2026-01-01 |
+| Artículo 288-D-1 | [art-288-d-1.md](art-288-d-1.md) | 11 | 2026-01-01 |
 | Artículo 288-E | [art-288-e.md](art-288-e.md) | 12 | 2026-01-01 |
 | Artículo 288-F | [art-288-f.md](art-288-f.md) | 11 | 2026-01-01 |
 | Artículo 288-G | [art-288-g.md](art-288-g.md) | 1 | 2008-01-01 |

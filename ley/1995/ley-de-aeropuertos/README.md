@@ -85,13 +85,21 @@ LAero · 9 versions, from 2006-07-06 (latest in force: 2025-11-15) · <https://w
 | Artículo 73 | [art-073.md](art-073.md) | 1 | 2023-05-04 |
 | Artículo 73 BIS | [art-073-bis.md](art-073-bis.md) | 1 | 2023-05-04 |
 | Artículo 73 DECIES | [art-073-decies.md](art-073-decies.md) | 1 | 2023-05-04 |
+| Artículo 73 DUODECIES | [art-073-duodecies.md](art-073-duodecies.md) | 1 | 2023-05-04 |
 | Artículo 73 NONIES | [art-073-nonies.md](art-073-nonies.md) | 1 | 2023-05-04 |
 | Artículo 73 OCTIES | [art-073-octies.md](art-073-octies.md) | 1 | 2023-05-04 |
+| Artículo 73 OCTODECIES | [art-073-octodecies.md](art-073-octodecies.md) | 1 | 2023-05-04 |
 | Artículo 73 QUATER | [art-073-quater.md](art-073-quater.md) | 1 | 2023-05-04 |
+| Artículo 73 QUATERDECIES | [art-073-quaterdecies.md](art-073-quaterdecies.md) | 1 | 2023-05-04 |
 | Artículo 73 QUINQUIES | [art-073-quinquies.md](art-073-quinquies.md) | 1 | 2023-05-04 |
+| Artículo 73 QUINQUIESDECIES | [art-073-quinquiesdecies.md](art-073-quinquiesdecies.md) | 1 | 2023-05-04 |
+| Artículo 73 SEPTDECIES | [art-073-septdecies.md](art-073-septdecies.md) | 1 | 2023-05-04 |
 | Artículo 73 SEPTIES | [art-073-septies.md](art-073-septies.md) | 1 | 2023-05-04 |
 | Artículo 73 SEXIES | [art-073-sexies.md](art-073-sexies.md) | 1 | 2023-05-04 |
+| Artículo 73 SEXIESDECIES | [art-073-sexiesdecies.md](art-073-sexiesdecies.md) | 1 | 2023-05-04 |
 | Artículo 73 TER | [art-073-ter.md](art-073-ter.md) | 1 | 2023-05-04 |
+| Artículo 73 TERDECIES | [art-073-terdecies.md](art-073-terdecies.md) | 1 | 2023-05-04 |
+| Artículo 73 UNDECIES | [art-073-undecies.md](art-073-undecies.md) | 1 | 2023-05-04 |
 | Artículo 74 | [art-074.md](art-074.md) | 1 | 2023-05-04 |
 | Artículo 75 | [art-075.md](art-075.md) | 1 | 2023-05-04 |
 | Artículo 76 | [art-076.md](art-076.md) | 1 | 2023-05-04 |
