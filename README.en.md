@@ -82,7 +82,7 @@ Each change is credited to the decree that made it, with an address that cannot 
 
 See [`LICENSE`](LICENSE). The legal texts are official texts of the United Mexican States, reproduced with the attribution "Fuente: Cámara de Diputados del H. Congreso de la Unión, Secretaría General, Secretaría de Servicios Parlamentarios, Leyes Federales Vigentes (www.diputados.gob.mx/LeyesBiblio)"; the Cámara publishes no separate licence for them, and the Ley Federal del Derecho de Autor, art. 14, fracción VIII, excludes legislative texts from copyright protection. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

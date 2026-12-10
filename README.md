@@ -82,7 +82,7 @@ Cada cambio se atribuye al decreto que lo hizo, con una dirección que no puede 
 
 Véase [`LICENSE`](LICENSE). Los textos jurídicos son textos oficiales de los Estados Unidos Mexicanos, reproducidos con la atribución "Fuente: Cámara de Diputados del H. Congreso de la Unión, Secretaría General, Secretaría de Servicios Parlamentarios, Leyes Federales Vigentes (www.diputados.gob.mx/LeyesBiblio)"; la Cámara no publica una licencia aparte para ellos, y la Ley Federal del Derecho de Autor, art. 14, fracción VIII, excluye los textos legislativos de la protección del derecho de autor. Las aportaciones propias de Lexifina (la ordenación, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
