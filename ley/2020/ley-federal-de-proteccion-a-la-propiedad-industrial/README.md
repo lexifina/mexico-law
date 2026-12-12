@@ -1,6 +1,6 @@
 # Ley Federal de Protección a la Propiedad Industrial
 
-LFPPI · 4 versions, from 2020-11-05 (latest in force: 2026-04-04) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf>
+LFPPI · 5 versions, from 2020-11-05 (latest in force: 2026-11-14) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -8,7 +8,7 @@ LFPPI · 4 versions, from 2020-11-05 (latest in force: 2026-04-04) · <https://w
 | Artículo 2 | [art-002.md](art-002.md) | 2 | 2026-04-04 |
 | Artículo 3 | [art-003.md](art-003.md) | 1 | 2025-11-15 |
 | Artículo 4 | [art-004.md](art-004.md) | 1 | 2026-04-04 |
-| Artículo 5 | [art-005.md](art-005.md) | 2 | 2026-04-04 |
+| Artículo 5 | [art-005.md](art-005.md) | 3 | 2026-11-14 |
 | Artículo 6 | [art-006.md](art-006.md) | 0 |  |
 | Artículo 7 | [art-007.md](art-007.md) | 1 | 2026-04-04 |
 | Artículo 8 | [art-008.md](art-008.md) | 0 |  |
@@ -416,11 +416,17 @@ LFPPI · 4 versions, from 2020-11-05 (latest in force: 2026-04-04) · <https://w
 | Artículo 399 | [art-399.md](art-399.md) | 0 |  |
 | Artículo 400 | [art-400.md](art-400.md) | 1 | 2025-11-15 |
 | Artículo 401 | [art-401.md](art-401.md) | 0 |  |
-| Artículo 402 | [art-402.md](art-402.md) | 1 | 2026-04-04 |
+| Artículo 402 | [art-402.md](art-402.md) | 2 | 2026-11-14 |
+| Artículo 403 bis | [art-403-bis.md](art-403-bis.md) | 1 | 2026-11-14 |
 | Artículo 403 | [art-403.md](art-403.md) | 0 |  |
-| Artículo 404 | [art-404.md](art-404.md) | 1 | 2026-04-04 |
-| Artículo 405 | [art-405.md](art-405.md) | 0 |  |
-| Artículo 406 | [art-406.md](art-406.md) | 1 | 2026-04-04 |
+| Artículo 404 | [art-404.md](art-404.md) | 2 | 2026-11-14 |
+| Artículo 405 | [art-405.md](art-405.md) | 1 | 2026-11-14 |
+| Artículo 406 bis | [art-406-bis.md](art-406-bis.md) | 1 | 2026-11-14 |
+| Artículo 406 ter | [art-406-ter.md](art-406-ter.md) | 1 | 2026-11-14 |
+| Artículo 406 quáter | [art-406-quater.md](art-406-quater.md) | 1 | 2026-11-14 |
+| Artículo 406 quinquies | [art-406-quinquies.md](art-406-quinquies.md) | 1 | 2026-11-14 |
+| Artículo 406 sexies | [art-406-sexies.md](art-406-sexies.md) | 1 | 2026-11-14 |
+| Artículo 406 | [art-406.md](art-406.md) | 2 | 2026-11-14 |
 | Artículo 407 | [art-407.md](art-407.md) | 1 | 2026-04-04 |
 | Artículo 408 | [art-408.md](art-408.md) | 0 |  |
 | Artículo 409 | [art-409.md](art-409.md) | 1 | 2026-04-04 |
@@ -431,3 +437,4 @@ LFPPI · 4 versions, from 2020-11-05 (latest in force: 2026-04-04) · <https://w
 | Transitorios del decreto de reforma (DOF 14-11-2025) | [transitorios-2025-11-14.md](transitorios-2025-11-14.md) | 1 | 2025-11-15 |
 | Transitorios del decreto de reforma (DOF 15-01-2026) | [transitorios-2026-01-15.md](transitorios-2026-01-15.md) | 1 | 2026-01-16 |
 | Transitorios del decreto de reforma (DOF 03-04-2026) | [transitorios-2026-04-03.md](transitorios-2026-04-03.md) | 1 | 2026-04-04 |
+| Transitorios del decreto de reforma (DOF 13-11-2026) | [transitorios-2026-11-13.md](transitorios-2026-11-13.md) | 1 | 2026-11-14 |

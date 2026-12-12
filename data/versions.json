@@ -840,6 +840,12 @@
      "units": 90,
      "source_url": "https://web.archive.org/web/20251219035042id_/https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf",
      "sha256": "266023204bad762583d7837b0359d869c41704fcaff52b9da6bb67071cee0ef3"
+    },
+    {
+     "from": "2026-11-14",
+     "units": 91,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5803838&fecha=13/11/2026",
+     "sha256": "94b723d8055da0562e0d081737fe3b2b5fc0aba8c1a10ceafcb7ccb21e95621b"
     }
    ]
   },
@@ -9192,6 +9198,12 @@
      "units": 723,
      "source_url": "https://web.archive.org/web/20260929142410id_/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf?utm_source=chatgpt.com",
      "sha256": "a2d80c4383c5fbc8453cf290c19b7853eb0a5a05d1e366572da384edfafda88c"
+    },
+    {
+     "from": "2026-11-14",
+     "units": 731,
+     "source_url": "https://web.archive.org/web/20261125135609id_/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
+     "sha256": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025"
     }
    ]
   },
@@ -14956,6 +14968,12 @@
      "units": 427,
      "source_url": "https://web.archive.org/web/20260509204503id_/https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf",
      "sha256": "8307d90da1ad1f94c2bf22b6e2da439eb468110a935554918e75de84e3cc8d20"
+    },
+    {
+     "from": "2026-11-14",
+     "units": 434,
+     "source_url": "https://web.archive.org/web/20261201165030id_/https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf",
+     "sha256": "f8e1328094617a19ed8167bc10c78d7df6feadaead0c70a3e9742af7cc5ecb7f"
     }
    ]
   },
@@ -17232,6 +17250,12 @@
      "units": 63,
      "source_url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf",
      "sha256": "d1fbf7cff792db7ab60644abbdc243c219fe7c5f3b1984991611021e0d13eabb"
+    },
+    {
+     "from": "2026-11-20",
+     "units": 69,
+     "source_url": "https://web.archive.org/web/20261204084112id_/https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf",
+     "sha256": "894055609aa9c4f2f2a6ba0c14c586e233ba1701277c59f50b00863b38b56977"
     }
    ]
   },
@@ -18426,6 +18450,34 @@
      "units": 190,
      "source_url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LSE.pdf",
      "sha256": "aa96853f010885bdf85160e944e5c0ef5c3c8e95422dfede280d228cf064310a"
+    }
+   ]
+  },
+  {
+   "slug": "ley-general-para-el-fortalecimiento-y-armonizacion-catastral-y-registral",
+   "short": "LGFACR",
+   "title": "Ley General para el Fortalecimiento y Armonización Catastral y Registral",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5802078&fecha=23/10/2026",
+   "versions": [
+    {
+     "from": "2026-10-24",
+     "units": 48,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5802078&fecha=23/10/2026",
+     "sha256": "903d1eab96fd4e9ab49d3c19a6e3387252c8871baedf356fc2751a49ac2899e1"
+    }
+   ]
+  },
+  {
+   "slug": "ley-de-economia-digital-para-pagos-digitales-y-electronicos",
+   "short": "LEDPDE",
+   "title": "Ley de Economía Digital para Pagos Digitales y Electrónicos",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5803017&fecha=04/11/2026",
+   "versions": [
+    {
+     "from": "2026-11-05",
+     "units": 25,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5803017&fecha=04/11/2026",
+     "sha256": "5b13b151d8c1aa1a951ce25ebf5496230b8f079c82ec36329ded762daa15281e"
     }
    ]
   }
