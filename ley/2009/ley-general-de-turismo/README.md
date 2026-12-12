@@ -1,6 +1,6 @@
 # Ley General de Turismo
 
-LGT · 14 versions, from 2009-06-18 (latest in force: 2025-11-15) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf>
+LGT · 15 versions, from 2009-06-18 (latest in force: 2026-11-14) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -61,7 +61,7 @@ LGT · 14 versions, from 2009-06-18 (latest in force: 2025-11-15) · <https://ww
 | Artículo 55 | [art-055.md](art-055.md) | 0 |  |
 | Artículo 56 | [art-056.md](art-056.md) | 0 |  |
 | Artículo 57 | [art-057.md](art-057.md) | 0 |  |
-| Artículo 58 | [art-058.md](art-058.md) | 0 |  |
+| Artículo 58 | [art-058.md](art-058.md) | 1 | 2026-11-14 |
 | Artículo 59 | [art-059.md](art-059.md) | 0 |  |
 | Artículo 60 | [art-060.md](art-060.md) | 0 |  |
 | Artículo 61 | [art-061.md](art-061.md) | 0 |  |
@@ -94,3 +94,4 @@ LGT · 14 versions, from 2009-06-18 (latest in force: 2025-11-15) · <https://ww
 | Transitorios del decreto de reforma (DOF 03-05-2023) | [transitorios-2023-05-03.md](transitorios-2023-05-03.md) | 1 | 2023-05-04 |
 | Transitorios del decreto de reforma (DOF 01-04-2024) | [transitorios-2024-04-01.md](transitorios-2024-04-01.md) | 2 | 2025-11-15 |
 | Transitorios del decreto de reforma (DOF 14-11-2025) | [transitorios-2025-11-14.md](transitorios-2025-11-14.md) | 1 | 2025-11-15 |
+| Transitorios del decreto de reforma (DOF 13-11-2026) | [transitorios-2026-11-13.md](transitorios-2026-11-13.md) | 1 | 2026-11-14 |
