@@ -10,88 +10,88 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas constitucionales por orden cronológico (ref/cpeum_crono.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_crono.htm> | 2026-10-28 | Public information, Cámara de Diputados. |
 | Cámara de Diputados, LeyesBiblio: Ley General de Educación Superior (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGES_200421.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Educación Superior (ref/lges.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lges.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Movilidad y Seguridad Vial (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMSV.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Movilidad y Seguridad Vial (ref/lgmsv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Turismo (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Turismo (ref/lgt.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGISMH.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para la Igualdad Sustantiva entre Mujeres y Hombres (ref/lgimh.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para la Inclusión de las Personas con Discapacidad (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPD.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para la Inclusión de las Personas con Discapacidad (ref/lgipd.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgipd.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LNSIJPA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (ref/lnsijpa.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lnsijpa.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPDPPSO.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (ref/lgpdppso.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpdppso.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de los Sistemas de Ahorro para el Retiro (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSAR.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de los Sistemas de Ahorro para el Retiro (ref/lsar.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsar.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley Nacional de Extinción de Dominio (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LNED.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Nacional de Extinción de Dominio (ref/lned.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lned.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Nacional sobre el Uso de la Fuerza (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LNUF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Nacional sobre el Uso de la Fuerza (ref/lnuf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lnuf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Guardia Nacional (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Guardia Nacional (ref/lgn.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgn.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Planeación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LPlan.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Planeación (ref/lplan.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lplan.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de los Derechos de las Personas Adultas Mayores (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LDPAM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de los Derechos de las Personas Adultas Mayores (ref/ldpam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Seguridad Privada (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Seguridad Privada (ref/lfsp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Minera (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LMin.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Minera (ref/lmin.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lmin.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Ingresos sobre Hidrocarburos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIH.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Ingresos sobre Hidrocarburos (ref/lih.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lih.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Procedimiento Contencioso Administrativo (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Procedimiento Contencioso Administrativo (ref/lfpca.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General del Sistema Nacional Anticorrupción (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSNA_200521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General del Sistema Nacional Anticorrupción (ref/lgsna.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgsna.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Fiscalización y Rendición de Cuentas de la Federación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRCF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Fiscalización y Rendición de Cuentas de la Federación (ref/lfrcf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfrcf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Orgánica del Tribunal Federal de Justicia Administrativa (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LOTFJA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Orgánica del Tribunal Federal de Justicia Administrativa (ref/lotfja.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Fiscalía General de la República (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFGR.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Fiscalía General de la República (ref/lfgr.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfgr.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Comercio Exterior (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Comercio Exterior (ref/lce.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lce.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de los Derechos del Contribuyente (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de los Derechos del Contribuyente (ref/lfdc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfdc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -101,137 +101,137 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley General de Sociedades Cooperativas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Sociedades Cooperativas (ref/lgsc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgsc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Nacionalidad (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/53.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Nacionalidad (ref/lnac.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lnac.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Banco de México (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Banco de México (ref/lbm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lbm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Comisión Nacional de los Derechos Humanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCNDH.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Comisión Nacional de los Derechos Humanos (ref/lcndh.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal para Prevenir y Eliminar la Discriminación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPED.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal para Prevenir y Eliminar la Discriminación (ref/lfped.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Desarrollo Rural Sustentable (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LDRS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Desarrollo Rural Sustentable (ref/ldrs.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Desarrollo Forestal Sustentable (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDFS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Desarrollo Forestal Sustentable (ref/lgdfs.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgdfs.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Sanidad Animal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Sanidad Animal (ref/lfsa.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfsa.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Caminos, Puentes y Autotransporte Federal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCPAF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Caminos, Puentes y Autotransporte Federal (ref/lcpaf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Aeropuertos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAero.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Aeropuertos (ref/laero.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/laero.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Puertos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/65_071220.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Puertos (ref/lpue.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lpue.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Navegación y Comercio Marítimos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LNCM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Navegación y Comercio Marítimos (ref/lncm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lncm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Seguridad Nacional (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Seguridad Nacional (ref/lsn.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsn.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LOEFAM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Orgánica del Ejército y Fuerza Aérea Mexicanos (ref/loefam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Orgánica de la Armada de México (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LOAM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Orgánica de la Armada de México (ref/loam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/loam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley de Obras Públicas y Servicios Relacionados con las Mismas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPSRM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Obras Públicas y Servicios Relacionados con las Mismas (ref/lopsrm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Asociaciones Público Privadas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAPP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Asociaciones Público Privadas (ref/lapp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lapp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Vías Generales de Comunicación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LVGC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Vías Generales de Comunicación (ref/lvgc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lvgc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Servicio Exterior Mexicano (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/96_190418.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Servicio Exterior Mexicano (ref/lsem.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsem.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Juegos y Sorteos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/109.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Juegos y Sorteos (ref/lfjs.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfjs.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Bioseguridad de Organismos Genéticamente Modificados (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LBOGM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Bioseguridad de Organismos Genéticamente Modificados (ref/lbogm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lbogm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Variedades Vegetales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFVV.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Variedades Vegetales (ref/lfvv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfvv.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Cultura y Derechos Culturales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCDC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Cultura y Derechos Culturales (ref/lgcdc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgcdc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Cultura Física y Deporte (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCFD.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Cultura Física y Deporte (ref/lgcfd.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Instituto Nacional de las Mujeres (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/88_200521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Instituto Nacional de las Mujeres (ref/linm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/linm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFFAOSC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil (ref/lffaosc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal del Mar (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/124.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal del Mar (ref/lfm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Energía para el Campo (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/246.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Energía para el Campo (ref/lec.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lec.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LRFIyII_Art105.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos (ref/lrfiyii_art105.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lrfiyii_art105.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPIST.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes (ref/lgpist.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpist.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMDFP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas (ref/lgmdfp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgmdfp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSEDMTP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos (ref/lgpsedmtp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsedmtp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Defensoría Pública (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDefP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Defensoría Pública (ref/lfdefp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfdefp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Servicio de Administración Tributaria (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/93_041218.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Servicio de Administración Tributaria (ref/lsat.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsat.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -242,19 +242,19 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley de Disciplina Financiera de las Entidades Federativas y los Municipios (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LDFEFM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Disciplina Financiera de las Entidades Federativas y los Municipios (ref/ldfefm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ldfefm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley para la Transparencia y Ordenamiento de los Servicios Financieros (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LTOSF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley para la Transparencia y Ordenamiento de los Servicios Financieros (ref/ltosf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ltosf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Protección y Defensa al Usuario de Servicios Financieros (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LPDUSF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Protección y Defensa al Usuario de Servicios Financieros (ref/lpdusf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lpdusf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley para Regular las Instituciones de Tecnología Financiera (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley para Regular las Instituciones de Tecnología Financiera (ref/lritf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lritf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Organizaciones y Actividades Auxiliares del Crédito (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGOAAC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Organizaciones y Actividades Auxiliares del Crédito (ref/lgoaac.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgoaac.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -262,11 +262,11 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas, Ley del Sistema Nacional de Información Estadística y Geográfica (ref/lsnieg.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsnieg.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Sanidad Vegetal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSV.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Sanidad Vegetal (ref/lfsv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en la Ciudad de México (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/208_190118.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en la Ciudad de México (ref/lrart5_prof.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lrart5_prof.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -277,91 +277,91 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Consulta Popular (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCPo_190521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Consulta Popular (ref/lfcpo.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpo.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Revocación de Mandato (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Revocación de Mandato (ref/lfrm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfrm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Austeridad Republicana (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAR.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Austeridad Republicana (ref/lfar.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfar.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Responsabilidad Ambiental (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Responsabilidad Ambiental (ref/lfra.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfra.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Comisión Nacional Bancaria y de Valores (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCNBV.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Comisión Nacional Bancaria y de Valores (ref/lcnbv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcnbv.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Protección al Ahorro Bancario (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LPAB.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Protección al Ahorro Bancario (ref/lpab.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lpab.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Uniones de Crédito (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LUC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Uniones de Crédito (ref/luc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/luc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley sobre la Celebración de Tratados (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/216_200521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley sobre la Celebración de Tratados (ref/lsct.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsct.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSFAM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (ref/lissfam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Productos Orgánicos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LPO.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Productos Orgánicos (ref/lpo.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lpo.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley de Sistemas de Pagos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Sistemas de Pagos (ref/lsp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Premios, Estímulos y Recompensas Civiles (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LPERC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Premios, Estímulos y Recompensas Civiles (ref/lperc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Asistencia Social (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LASoc.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Asistencia Social (ref/lasoc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Expropiación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/35.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Expropiación (ref/lexp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lexp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Fomento para la Lectura y el Libro (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFLL.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Fomento para la Lectura y el Libro (ref/lfll.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfll.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Bibliotecas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGB.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Bibliotecas (ref/lgb.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgb.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Cinematografía (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Cinematografía (ref/lfc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LEMEFAGN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional (ref/lemefam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lemefam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LDEFAGN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional (ref/ldefam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ldefam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAREFAGN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional (ref/larefam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Ascensos de la Armada de México (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAAM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Ascensos de la Armada de México (ref/laam.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/laam.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Firma Electrónica Avanzada (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Firma Electrónica Avanzada (ref/lfea.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfea.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley en materia de Telecomunicaciones y Radiodifusión (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LMTR.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley en materia de Telecomunicaciones y Radiodifusión (ref/lmtr.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lmtr.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Código de Justicia Militar (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/CJM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Código de Justicia Militar (ref/cjm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/cjm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -371,92 +371,92 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley General para la Prevención y Gestión Integral de los Residuos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPGIR.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para la Prevención y Gestión Integral de los Residuos (ref/lgpgir.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General en materia de Humanidades, Ciencias, Tecnologías e Innovación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMHCTI.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General en materia de Humanidades, Ciencias, Tecnologías e Innovación (ref/lgmhcti.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgmhcti.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Instituto Nacional de los Pueblos Indígenas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LINPI.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Instituto Nacional de los Pueblos Indígenas (ref/linpi.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/linpi.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Tesorería de la Federación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LTF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Tesorería de la Federación (ref/ltf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ltf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley sobre el Contrato de Seguro (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/211.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley sobre el Contrato de Seguro (ref/lcs.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcs.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley General de Comunicación Social (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Comunicación Social (ref/lgcs.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Monetaria de los Estados Unidos Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LMEUM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Monetaria de los Estados Unidos Mexicanos (ref/lmeum.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lmeum.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Protección de Datos Personales en Posesión de los Particulares (texto vigente, consolidated PDFs), read through the Internet Archive | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión. Archived copies: Internet Archive. |
 | Cámara de Diputados, LeyesBiblio: Ley de Sociedades de Solidaridad Social (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/71_240418.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Sociedades de Solidaridad Social (ref/lsss.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsss.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley de Fomento a la Confianza Ciudadana (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCC_200120.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Fomento a la Confianza Ciudadana (ref/lfcc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfcc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal del Impuesto sobre Automóviles Nuevos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFISAN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal del Impuesto sobre Automóviles Nuevos (ref/lfisan.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (ref/lfpiorpi.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfpiorpi.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Mejora Regulatoria (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMR_200521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Mejora Regulatoria (ref/lgmr.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgmr.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley para Regular las Sociedades de Información Crediticia (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LRSIC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley para Regular las Sociedades de Información Crediticia (ref/lrsic.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lrsic.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LRASCAP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo (ref/lrascap.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lrascap.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCPQ.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos (ref/lfcpq.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpq.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDEAPD.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas (ref/lfdeapd.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfdeapd.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Derechos Lingüísticos de los Pueblos Indígenas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDLPI.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Derechos Lingüísticos de los Pueblos Indígenas (ref/lgdlpi.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General en Materia de Delitos Electorales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMDE_200521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General en Materia de Delitos Electorales (ref/lgmde.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgmde.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para el Control del Tabaco (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCT.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para el Control del Tabaco (ref/lgct.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgct.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Servicio Militar (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Servicio Militar (ref/lsm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPIPP_200521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal (ref/lfppipp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfppipp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSACDII.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil (ref/lgpsacdii.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para la Prevención Social de la Violencia y la Delincuencia (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSVD_040521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para la Prevención Social de la Violencia y la Delincuencia (ref/lgpsvd.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsvd.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAPPCEA_270516.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista (ref/lgappcea.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgappcea.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -469,68 +469,68 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas, Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas (ref/lppddhp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lppddhp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Planeación y Transición Energética (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LPTE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Planeación y Transición Energética (ref/lpte.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lpte.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCSQ.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas (ref/lfcsq.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Economía Circular (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Economía Circular (ref/lgec.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgec.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Desarrollo Sustentable de la Cafeticultura (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LDSC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Desarrollo Sustentable de la Cafeticultura (ref/ldsc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ldsc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Reglamentaria del Servicio Ferroviario (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LRSF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Reglamentaria del Servicio Ferroviario (ref/lrsf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lrsf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Nacional para Eliminar Trámites Burocráticos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LNETB.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Nacional para Eliminar Trámites Burocráticos (ref/lnetb.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lnetb.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFMPED.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo (ref/lfmped.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfmped.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Aguas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAg.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Aguas (ref/lgag.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgag.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPISDME.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos (ref/lgpisdme.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpisdme.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Aviación Civil (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Aviación Civil (ref/lac.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lac.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LNMASCMP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal (ref/lnmascmp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lnmascmp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Empresa Pública del Estado, Petróleos Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LEPEPM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Empresa Pública del Estado, Petróleos Mexicanos (ref/lepepm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lepepm.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Empresa Pública del Estado, Comisión Federal de Electricidad (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LEPECFE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Empresa Pública del Estado, Comisión Federal de Electricidad (ref/lepecfe.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lepecfe.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFMZAAH.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos (ref/lfmzaah.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfmzaah.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley para Regular las Agrupaciones Financieras (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LRAF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley para Regular las Agrupaciones Financieras (ref/lraf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lraf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley Federal para la Administración y Enajenación de Bienes del Sector Público (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAEBSP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal para la Administración y Enajenación de Bienes del Sector Público (ref/lfaebsp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfaebsp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Extradición Internacional (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/36_200521.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Extradición Internacional (ref/lei.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lei.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Economía Social y Solidaria (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LESS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Economía Social y Solidaria (ref/less.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Geotermia (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGeo.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Geotermia (ref/lgeo.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgeo.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -542,29 +542,29 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley de Infraestructura de la Calidad (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LICal_010720.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Infraestructura de la Calidad (ref/lical.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lical.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Sistema Público de Radiodifusión del Estado Mexicano (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSPREM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Sistema Público de Radiodifusión del Estado Mexicano (ref/lsprem.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsprem.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Cine y el Audiovisual (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Cine y el Audiovisual (ref/lfca.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfca.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Carrera Judicial del Poder Judicial de la Federación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCJPJF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Carrera Judicial del Poder Judicial de la Federación (ref/lcjpjf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcjpjf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley del Instituto Mexicano de la Juventud (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIMJ.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Instituto Mexicano de la Juventud (ref/limj.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/limj.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de los Institutos Nacionales de Salud (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LINS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de los Institutos Nacionales de Salud (ref/lins.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Cooperación Internacional para el Desarrollo (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCID_061120.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Cooperación Internacional para el Desarrollo (ref/lcid.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcid.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Cámaras Empresariales y sus Confederaciones (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCEC_120419.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Cámaras Empresariales y sus Confederaciones (ref/lcec.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcec.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -718,7 +718,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Código Civil Federal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Código Civil Federal (ref/ccf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ccf.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/167.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada (ref/lobnefaa.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lobnefaa.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -753,7 +753,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas, Código Penal Federal (ref/cpf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/cpf.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-29 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Sociedades de Responsabilidad Limitada de Interés Público (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/70.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Sociedades de Responsabilidad Limitada de Interés Público (ref/lsrlip.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsrlip.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -763,7 +763,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley de la Comisión Nacional de Energía (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCNE.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Comisión Nacional de Energía (ref/lcne.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcne.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-11-02 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-11-02 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIISPCEN.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional | <https://www.diputados.gob.mx/LeyesBiblio/ref/liispcen.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -782,7 +782,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Código de Comercio (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Código de Comercio (ref/ccom.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ccom.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Zonas Económicas Especiales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFZEE.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Zonas Económicas Especiales (ref/lfzee.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfzee.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -850,7 +850,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas, Código Fiscal de la Federación (ref/cff.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/cff.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-29 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/203_310721.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos (ref/lrfxiiib_art123.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lrfxiiib_art123.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -884,7 +884,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Código Nacional de Procedimientos Penales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Código Nacional de Procedimientos Penales (ref/cnpp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/cnpp.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal para Prevenir y Sancionar la Tortura (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/129.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal para Prevenir y Sancionar la Tortura (ref/lfpst.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfpst.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -949,7 +949,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas, Ley Federal del Trabajo (ref/lft.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-29 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de la Alimentación Adecuada y Sostenible (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAAS.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de la Alimentación Adecuada y Sostenible (ref/lgaas.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgaas.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -981,7 +981,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmp.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos (ref/lamp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lamp.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/261_220617.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas (ref/lcndpi.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcndpi.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -1013,7 +1013,7 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley General de Sociedades Mercantiles (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSM.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Sociedades Mercantiles (ref/lgsm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgsm.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Reglamento de la Cámara de Diputados (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/Reg_Diputados.pdf> | 2026-11-02 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Reglamento de la Cámara de Diputados (ref/reg_diputados.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm> | 2026-11-02 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-11-02 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -1060,19 +1060,19 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas, Ley Federal de Protección al Consumidor (ref/lfpc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfpc.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-29 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Concursos Mercantiles (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LCM.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Concursos Mercantiles (ref/lcm.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lcm.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Mercado de Valores (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LMV.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Mercado de Valores (ref/lmv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lmv.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Seguro Social (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf> | 2026-10-29 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Seguro Social (ref/lss.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm> | 2026-10-29 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-29 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-29 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Salud (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Salud (ref/lgs.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -1080,41 +1080,41 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSSTE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ref/lissste.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Procedimiento Administrativo (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Procedimiento Administrativo (ref/lfpa.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfpa.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Agraria (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAgra.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Agraria (ref/lagra.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lagra.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Migración (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Migración (ref/lmigra.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Educación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Educación (ref/lge.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lge.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Impuesto sobre la Renta (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Impuesto sobre la Renta (ref/lisr.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lisr.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Impuesto al Valor Agregado (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Impuesto al Valor Agregado (ref/liva.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Aduanera (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Aduanera (ref/ladua.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley Federal del Derecho de Autor (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal del Derecho de Autor (ref/lfda.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfda.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Protección a la Propiedad Industrial (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Protección a la Propiedad Industrial (ref/lfppi.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfppi.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -1122,19 +1122,19 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados: reformas, Ley General de Responsabilidades Administrativas (ref/lgra.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgra.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Nacional de Ejecución Penal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LNEP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Nacional de Ejecución Penal (ref/lnep.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lnep.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Competencia Económica (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Competencia Económica (ref/lfce.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfce.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Transparencia y Acceso a la Información Pública (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTAIP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Transparencia y Acceso a la Información Pública (ref/lgtaip.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgtaip.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Instituciones y Procedimientos Electorales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Instituciones y Procedimientos Electorales (ref/lgipe.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgipe.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -1142,30 +1142,30 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley General del Equilibrio Ecológico y la Protección al Ambiente (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEEPA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General del Equilibrio Ecológico y la Protección al Ambiente (ref/lgeepa.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgeepa.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Instituciones de Seguros y de Fianzas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LISF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Instituciones de Seguros y de Fianzas (ref/lisf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lisf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAMVLV.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (ref/lgamvlv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de los Derechos de Niñas, Niños y Adolescentes (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de los Derechos de Niñas, Niños y Adolescentes (ref/lgdnna.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Orgánica de la Administración Pública Federal (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LOAPF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Orgánica de la Administración Pública Federal (ref/loapf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/loapf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Presupuesto y Responsabilidad Hacendaria (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPRH.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Presupuesto y Responsabilidad Hacendaria (ref/lfprh.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Aguas Nacionales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Aguas Nacionales (ref/lan.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lan.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
@@ -1178,120 +1178,120 @@ This file is written by the build on 2026-11-02, the day the source data was ret
 | Cámara de Diputados, LeyesBiblio: Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (ref/lifnvt.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Bienes Nacionales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGBN.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Bienes Nacionales (ref/lgbn.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Cambio Climático (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Cambio Climático (ref/lgcc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal contra la Delincuencia Organizada (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCDO.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal contra la Delincuencia Organizada (ref/lfcdo.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Orgánica del Congreso General de los Estados Unidos Mexicanos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LOCGEUM.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Orgánica del Congreso General de los Estados Unidos Mexicanos (ref/locg.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/locg.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Orgánica del Poder Judicial de la Federación (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPJF.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Orgánica del Poder Judicial de la Federación (ref/lopjf.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lopjf.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LAASSP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público (ref/laassp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/laassp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Inversión Extranjera (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Inversión Extranjera (ref/lie.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lie.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Población (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Población (ref/lgp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Armas de Fuego y Explosivos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAFE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Armas de Fuego y Explosivos (ref/lfafe.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfafe.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General del Sistema Nacional de Seguridad Pública (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSNSP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General del Sistema Nacional de Seguridad Pública (ref/lgsnsp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgsnsp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de las Entidades Paraestatales (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de las Entidades Paraestatales (ref/lfep.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Vida Silvestre (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGVS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Vida Silvestre (ref/lgvs.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Protección Civil (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Protección Civil (ref/lgpc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Vivienda (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LViv.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Vivienda (ref/lviv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lviv.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Partidos Políticos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPP.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Partidos Políticos (ref/lgpp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General del Sistema de Medios de Impugnación en Materia Electoral (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSMIME.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General del Sistema de Medios de Impugnación en Materia Electoral (ref/lgsmime.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Contabilidad Gubernamental (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCG.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Contabilidad Gubernamental (ref/lgcg.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgcg.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Mecanismos Alternativos de Solución de Controversias (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMASC.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Mecanismos Alternativos de Solución de Controversias (ref/lgmasc.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgmasc.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley Federal de Responsabilidad Patrimonial del Estado (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRPE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley Federal de Responsabilidad Patrimonial del Estado (ref/lfrpe.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Asociaciones Religiosas y Culto Público (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/24_171215.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Asociaciones Religiosas y Culto Público (ref/larcp.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/larcp.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Cámara de Diputados, LeyesBiblio: Ley General de Pesca y Acuacultura Sustentables (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPAS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Pesca y Acuacultura Sustentables (ref/lgpas.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley de Fondos de Inversión (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFI.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley de Fondos de Inversión (ref/lfi.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lfi.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Desarrollo Social (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDS.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Desarrollo Social (ref/lgds.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Archivos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGA.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Archivos (ref/lga.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lga.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Víctimas (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Víctimas (ref/lgv.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgv.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
 | Arquivo.pt | <https://arquivo.pt/> | 2026-10-31 | Archived copies of the publisher's files; Arquivo.pt terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAHOTDU.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano (ref/lgahotdu.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lgahotdu.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
 | Internet Archive, Wayback Machine | <https://web.archive.org/> | 2026-10-31 | Archived copies of the publisher's files; Internet Archive terms of use. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Sector Hidrocarburos (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSH.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Sector Hidrocarburos (ref/lsh.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lsh.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 | Cámara de Diputados, LeyesBiblio: Ley del Sector Eléctrico (texto vigente, consolidated PDFs) | <https://www.diputados.gob.mx/LeyesBiblio/pdf/LSE.pdf> | 2026-10-31 | Public legal text (Ley Federal del Derecho de Autor art. 14 VIII); Cámara de Diputados del H. Congreso de la Unión, Secretaría de Servicios Parlamentarios. |
 | Cámara de Diputados: reformas, Ley del Sector Eléctrico (ref/lse.htm) | <https://www.diputados.gob.mx/LeyesBiblio/ref/lse.htm> | 2026-10-31 | Public information, Cámara de Diputados. |
-|  | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
+| Common Crawl, archived copies of the publisher's files | <https://commoncrawl.org/> | 2026-10-31 | Archived copies of the publisher's files; |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
