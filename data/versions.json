@@ -18480,6 +18480,1336 @@
      "sha256": "5b13b151d8c1aa1a951ce25ebf5496230b8f079c82ec36329ded762daa15281e"
     }
    ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-09-12",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial, por el que se autoriza la continuidad de la aplicación de la normativa administrativa emitida hasta antes del primero de septiembre de dos mil veinticinco, por la Suprema Corte de Justicia de la Nación y el Tribunal Electoral del Poder Judicial de la Federación, a través de las unidades administrativas correspondientes, hasta en tanto el Órgano de Administración Judicial emita las disposiciones respectivas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767901&fecha=12/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-01",
+     "units": 8,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767901&fecha=12/09/2025",
+     "sha256": "61f9c887411a559cc65fae13bcf1a8635b4538f64e76910a8712bb27e8b10da9"
+    }
+   ]
+  },
+  {
+   "slug": "reglamento-de-sesiones-de-la-suprema-corte-de-justicia-de-la-nacion-y-de-integra",
+   "short": "SCJN",
+   "title": "Reglamento de Sesiones de la Suprema Corte de Justicia de la Nación y de integración de las listas de asuntos con proyecto de resolución",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767260&fecha=04/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-02",
+     "units": 25,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767260&fecha=04/09/2025",
+     "sha256": "84ed40808f9cc7e5f137b475aef5e995f7b294374a34c8d164b8c0c8de74818d"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-1-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 1/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, que regula la recepción, registro y turno de los asuntos de su competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767261&fecha=04/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-02",
+     "units": 11,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767261&fecha=04/09/2025",
+     "sha256": "1019b179626b90b58ba169cae78c8828ee98c0f61f8d2b2b563f88115abb7b29"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-09-08",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se establecen las atribuciones de la persona Titular de la Secretaría Ejecutiva del Pleno",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767468&fecha=08/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "units": 4,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767468&fecha=08/09/2025",
+     "sha256": "5f7520ef64aba5e026b095aa0a8fc56b23e4acd33c06acc54c4d6bdacd47116c"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-09-08-2",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se crean e integran sus comisiones y se aprueban los nombramientos de las personas Titulares de las Secretarías Ejecutivas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767469&fecha=08/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "units": 8,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767469&fecha=08/09/2025",
+     "sha256": "80bf26666287fb6a8d4bdb5ba8c4168584c3f83dcf6dbd3fcfec097bccf55f14"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-09-08-3",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se establece el domicilio oficial y el calendario de sesiones ordinarias del propio órgano para el periodo comprendido del 1 de septiembre al 31 de diciembre del 2025",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767470&fecha=08/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "units": 4,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5767470&fecha=08/09/2025",
+     "sha256": "aad63e38e3525b63d2cc39742220709d4377d975f64dc58f5aefbd815d55ac31"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-3-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General número 3/2025 de diez de septiembre de dos mil veinticinco, del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, relativo a determinar el quince de septiembre de dos mil veinticinco como día inhábil respecto de los asuntos de su competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773847&fecha=25/11/2025",
+   "versions": [
+    {
+     "from": "2025-09-11",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773847&fecha=25/11/2025",
+     "sha256": "fee983c392a4729cbb2f3f10807c9dfa6b4068e60581247b5f8441dcffb20de4"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-2-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 2/2025 (12a.), del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, en el que se precisan los asuntos de su competencia y los que se delegan a otros órganos jurisdiccionales federales",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768219&fecha=19/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-20",
+     "units": 8,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768219&fecha=19/09/2025",
+     "sha256": "c3fec5a620e35a56ff3f6705ad43ee5ebe290654a853a8da11caff9936b2b9e2"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-3-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 3/2025 (12a.), del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que regula la procedencia y trámite de los recursos de revisión en amparo directo",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768220&fecha=19/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-20",
+     "units": 6,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768220&fecha=19/09/2025",
+     "sha256": "be25b63d3e86b06d1fa73600a47a02bd2dd50bb0194a2de497eaa0f9c3863ccf"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-4-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 4/2025 (12a.), del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que establece el trámite de las solicitudes de ejercicio de la facultad de atracción y de reasunción de competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768221&fecha=19/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-20",
+     "units": 9,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768221&fecha=19/09/2025",
+     "sha256": "75ad005ea91490cbb6b61de0609a1dcc48b160fef01bd883331a4fb162dca454"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-5-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 5/2025 (12a.), del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que regula las audiencias públicas en los asuntos de su competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768222&fecha=19/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-20",
+     "units": 11,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768222&fecha=19/09/2025",
+     "sha256": "83786a7b1f7a2234c89a217d25fb41f459b349964136066eb0ed545bc09a534c"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-6-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 6/2025 (12a.), del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, por el que se regula el trámite de engroses de resoluciones y votos particulares y concurrentes",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768223&fecha=19/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-20",
+     "units": 10,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768223&fecha=19/09/2025",
+     "sha256": "03ac73652d461c5ba2b1bcfa5483cfd6f6bcf04b90e25625423c68877bc1e4b5"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-7-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 7/2025 (12a.), del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, por el que se determina el inicio del tercer período denominado \"De la Justicia con el Pueblo\" y la Duodécima Época del Semanario Judicial de la Federación denominada \"De la Justicia Pluricultural, la Igualdad Sustantiva y la Inclusión en México\" y se establecen sus bases",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768224&fecha=19/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-20",
+     "units": 14,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768224&fecha=19/09/2025",
+     "sha256": "6d10829022764ea0adce4662bfae4a7dc3d744d079d0b22c46dc42c3950b380d"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-8-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 8/2025 (12a.), del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que regula la admisión, trámite y resolución de solicitudes de atención prioritaria de juicios de amparo, controversias constitucionales y acciones de inconstitucionalidad, incluidos los recursos y procedimientos derivados de dichos juicios",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768270&fecha=22/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "units": 5,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768270&fecha=22/09/2025",
+     "sha256": "ed44b36a491892bc22195791e269d0a2d4e9f3d2bad92205a8c4f0d919e70542"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-9-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 9/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que establece el procedimiento para la declaratoria general de inconstitucionalidad",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768271&fecha=22/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "units": 10,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768271&fecha=22/09/2025",
+     "sha256": "a0dfd2089b6a5f9b7eebe213c284b43c67d5449877d5850e8306ff433f5d5821"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-10-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 10/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que establece reglas para la remisión de los asuntos en los que se controvierta la constitucionalidad de normas generales, a los Tribunales Colegiados de Circuito para su conocimiento y resolución",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768272&fecha=22/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "units": 5,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768272&fecha=22/09/2025",
+     "sha256": "6e830fae6919ad80b48fa2553ad3f6b8e8a37df0a7400a91be476e31a8a88c9f"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-11-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 11/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que regula la remisión de recursos de revisión en amparo indirecto por los Tribunales Colegiados de Circuito en asuntos de su competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768273&fecha=22/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "units": 6,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768273&fecha=22/09/2025",
+     "sha256": "f5da89c2332d09e377e09439693e6ead1a0919378aa92d62d605ed7f9bbda09b"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-12-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 12/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de tres de septiembre de dos mil veinticinco, que establece las bases para la creación, integración y funcionamiento de Comités de Ministros y Ministras de la Suprema Corte de Justicia de la Nación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768274&fecha=22/09/2025",
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "units": 11,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768274&fecha=22/09/2025",
+     "sha256": "eb6b04a89652ef232e766702cfdc381bf2c0e3a9e80108b3a9bd7dd55000e4af"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-10-02",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se aprueba la validez de las credenciales emitidas por el Consejo de la Judicatura Federal y su uso por los funcionarios que correspondan, en tanto se autorizan las nuevas credenciales del Órgano de Administración Judicial",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768962&fecha=02/10/2025",
+   "versions": [
+    {
+     "from": "2025-09-24",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768962&fecha=02/10/2025",
+     "sha256": "6b6830eee6bd8baa477cd9846d56fb7a4700b44fde3b3335a214c1c3995c3386"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-13-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 13/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de veinticuatro de septiembre de dos mil veinticinco, por el que se dispone el aplazamiento del dictado de la resolución en los recursos de revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de constitucionalidad del artículo 113 del Código Fiscal de la Ciudad de México, en relación con la tarifa aplicable para la determinación del impuesto sobre adquisición de inmuebles vigente para los ejercicios fiscales 2022, 2023 y 2024",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768786&fecha=30/09/2025",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768786&fecha=30/09/2025",
+     "sha256": "7569ad66d14b965e2e655a6e25d269cc14784fd438a979d4f891c7a7e061a0f0"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-09-30",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial, por el que se prorroga la implementación del Plan Integral para Mejorar la Eficacia Operativa del Centro de Justicia Penal Federal en el Estado de México, con residencia en Nezahualcóyotl",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768789&fecha=30/09/2025",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "units": 5,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768789&fecha=30/09/2025",
+     "sha256": "c2ac609dae7f86b83f8ab627983f3b44cdc7ea945ed0fce78c5e0b58060b7b70"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-10-07",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se autoriza la conclusión de funciones y extinción de la Unidad de Implementación de la Reforma en Materia de Justicia Laboral",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5769417&fecha=07/10/2025",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "units": 7,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5769417&fecha=07/10/2025",
+     "sha256": "d60dabd73d8edc872dfeed526e88693604453e2f43ce67102a4da68cc4961ad0"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-10-02-2",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial, por el que se reanudan los plazos y términos procesales de los asuntos señalados en el diverso Acuerdo General del Pleno del Consejo de la Judicatura Federal, que establece las disposiciones relativas a la conclusión de labores del Pleno, las Comisiones Permanentes, Órganos Auxiliares, Comités, Autoridad Garante y Áreas Administrativas, así como la Comisión de Conflictos Laborales, que integran al propio Consejo",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768963&fecha=02/10/2025",
+   "versions": [
+    {
+     "from": "2025-10-03",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5768963&fecha=02/10/2025",
+     "sha256": "df3b6d1c9573f95e9f6c5036d2b2f73f80512c8d3f11ee647b626805d1444937"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-10-23",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial en el  que se establecen los principios de integridad para la actuación de las personas servidoras públicas con funciones administrativas del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5770686&fecha=23/10/2025",
+   "versions": [
+    {
+     "from": "2025-10-24",
+     "units": 9,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5770686&fecha=23/10/2025",
+     "sha256": "ed298ad157c37436b6bd346de079c8da77803f1ee498f1dd8e6403a43267f595"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-10-24",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se delimitan funciones y atribuciones en los procedimientos de responsabilidad administrativa de los servidores públicos con funciones administrativas y de particulares",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5770854&fecha=24/10/2025",
+   "versions": [
+    {
+     "from": "2025-10-25",
+     "units": 14,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5770854&fecha=24/10/2025",
+     "sha256": "227597e53b1a325cb47295562c1a51745ad4bf27372d2268791c02ef1fd7fc37"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-10-24-2",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se establece el Comité de Integridad del Órgano de Administración Judicial",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5770855&fecha=24/10/2025",
+   "versions": [
+    {
+     "from": "2025-10-25",
+     "units": 9,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5770855&fecha=24/10/2025",
+     "sha256": "f0416c843d9c9fecde6ec2de9b446896d5603fa3cc9b5158fd09770fde5cd44e"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-14-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 14/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de veintitrés de octubre de dos mil veinticinco, por el que se dispone el aplazamiento del dictado de la Resolución en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de constitucionalidad de la Ley del Fondo de Ahorro para el Retiro Digno de las Trabajadoras y de los Trabajadores del Estado Libre y Soberano de Nayarit, expedida mediante Decreto publicado en el periódico oficial de ese estado el dieciséis de marzo de dos mil veintitrés",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5771412&fecha=30/10/2025",
+   "versions": [
+    {
+     "from": "2025-10-31",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5771412&fecha=30/10/2025",
+     "sha256": "0328ac96f4a3849bca8704ecc71ebf93a70a77e39972731e1de771095cf61a4a"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-15-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 15/2025 (12a.) del Pleno de la Suprema  Corte de Justicia de la Nación, de veintiocho de octubre de dos mil veinticinco, por el que se dispone el aplazamiento del dictado de la resolución en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista la problemática relativa a determinar si el aseguramiento de un bien inmueble, como técnica de investigación, requiere autorización previa de un juez de control",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5771656&fecha=03/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-04",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5771656&fecha=03/11/2025",
+     "sha256": "be165f1b2b79518b577e00942e68f7b9dfb9962a77d17034b5dda8cf05e5d671"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-7-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 7/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación por el que se establecen el número, especialidad, funcionamiento, integración y atribuciones de las comisiones del tribunal",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773850&fecha=25/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "units": 29,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773850&fecha=25/11/2025",
+     "sha256": "64b7e2877c29e5968ae7c5c1f3e6bea920ef84c86f59341399fcc441a3e76243"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-1-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 1/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, que determina la periodicidad y tipo de sesiones del Pleno y Comisiones",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773846&fecha=25/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-12",
+     "units": 13,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773846&fecha=25/11/2025",
+     "sha256": "29b1d024e9bfa8d74cd3df970f15e84e5abfc0171da1b4e37b9cbd552e035fd2"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-4-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 4/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, que determina la reanudación de plazos y términos en los asuntos de su competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773848&fecha=25/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-12",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773848&fecha=25/11/2025",
+     "sha256": "7d6fc1b8af19e2dce6636c2d2537362be3330e659687146dc6366d15b7e73efa"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-5-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 5/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, por el que se establece la Estructura Orgánica del Órgano de Investigación de Responsabilidades Administrativas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773849&fecha=25/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-12",
+     "units": 6,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773849&fecha=25/11/2025",
+     "sha256": "1db4e3d4c97d2ff352b70ec1a0f7fb89d8edb127c502ad82e11687dff4514225"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-11-27",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se autoriza habilitar los días inhábiles de los meses de noviembre y diciembre del presente año incluido el segundo periodo de receso de 2025, para que las áreas administrativas encargadas puedan realizar los procedimientos de adjudicación necesarios para garantizar la continuidad operativa del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5774143&fecha=27/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-12",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5774143&fecha=27/11/2025",
+     "sha256": "781f1abca826bf577dee4db7c7303b238025bb207fbcd416a9a6f49fe5588e4c"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-11-14",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se autoriza la representación del Poder Judicial de la Federación ante el Consejo Nacional de Archivos, por la persona Titular de la Dirección General de Archivo y Documentación del Órgano de Administración Judicial",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5772996&fecha=14/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-15",
+     "units": 4,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5772996&fecha=14/11/2025",
+     "sha256": "0973e4f540df1a47760b0c78ea7afadc4744f8f5b1492ec3b2e5cdac87a1db51"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-16-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 16/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de diez de noviembre de dos mil veinticinco, por el que se dispone el  aplazamiento del dictado de la resolución en los amparos directos, en los amparos en revisión y en los recursos de revisión fiscal del conocimiento de los Tribunales Colegiados de Circuito, en los que subsistan las problemáticas relativas a determinar si el Tribunal Federal de Justicia Administrativa es competente para conocer de los actos y resoluciones que emite la Fiscalía General de la República en su carácter de Órgano Constitucional Autónomo, incluso en relación con los procedimientos relativos a la terminación de las relaciones entabladas con los servidores públicos adscritos a ésta",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773162&fecha=18/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773162&fecha=18/11/2025",
+     "sha256": "572a8cbfdf0dc16f262b54eaed5aeb4799a42897364050d28e1412e792920552"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-9-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 9/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación que reglamenta la publicación de los Acuerdos Generales en el Diario Oficial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5774869&fecha=02/12/2025",
+   "versions": [
+    {
+     "from": "2025-11-22",
+     "units": 5,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5774869&fecha=02/12/2025",
+     "sha256": "e4ed09d2b5f7151cddec530a087e2a2d521bed714d51caacd761597abd010745"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-8-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 8/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación que regula los conflictos laborales de su competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773851&fecha=25/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-26",
+     "units": 88,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5773851&fecha=25/11/2025",
+     "sha256": "038c475f6d0014fbe8e721b4db73092ef1e35a0f0169d245be2d42d659f32b3b"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-17-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 17/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de diecinueve de noviembre de dos mil veinticinco, por el que se dispone el aplazamiento del dictado de la resolución en los recursos de revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de constitucionalidad o de convencionalidad del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de reforma del Poder Judicial, publicado en el Diario Oficial de la Federación el quince de septiembre de dos mil veinticuatro",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5774029&fecha=26/11/2025",
+   "versions": [
+    {
+     "from": "2025-11-27",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5774029&fecha=26/11/2025",
+     "sha256": "d026e54cf7a3f13e0e08bd76c9b5e39c6c7b2fda555c0204e7eab85afc31c295"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-20-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 20/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de primero de diciembre de dos mil veinticinco, por el que se reforman y derogan diversas disposiciones del Acuerdo General número 8/2019, de ocho de julio de dos mil diecinueve, del Pleno de la Suprema Corte de Justicia de la Nación, relativo a la organización, conservación, administración y preservación de expedientes judiciales bajo resguardo de este Alto Tribunal",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775397&fecha=05/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-01",
+     "units": 9,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775397&fecha=05/12/2025",
+     "sha256": "55d5d11e8595d831e35dceea01a939010c2534539c41d5f065be4e5d37eac36b"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-18-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 18/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de veinticuatro de noviembre de dos mil veinticinco, por el que se dispone el aplazamiento del dictado de la resolución en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de constitucionalidad de los artículos 74, 128 y 128 Bis de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Zacatecas contenidos en el Decreto número 621, publicado en el Periódico Oficial del Gobierno del Estado de Zacatecas el diez de agosto de dos mil veinticuatro",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775043&fecha=03/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-04",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775043&fecha=03/12/2025",
+     "sha256": "9a56cf9d88065a7b1d827e86aa78ec137aaf17b612cdfcffd90fe43af9461a12"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-19-2025-12a",
+   "short": "SCJN",
+   "title": "Acuerdo General número 19/2025 (12a.) del Pleno de la Suprema Corte de Justicia de la Nación, de veinticuatro de noviembre de dos mil veinticinco, por el que se dispone el aplazamiento del dictado de la resolución en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de validez o interpretación del régimen jurídico que rige los nombramientos de los Magistrados del Tribunal Federal de Justicia Administrativa, entre otros, de lo previsto en los artículos 43, 47 y Quinto Transitorio de la Ley Orgánica del Tribunal Federal de Justicia Administrativa publicada en el Diario Oficial de la Federación el dieciocho de julio de dos mil dieciséis",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775044&fecha=03/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-04",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775044&fecha=03/12/2025",
+     "sha256": "142684f3ba2d150aca0c96df35976a1bac6522be9a1578e9122b3e8b04df080b"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-12-04",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial en materia de adquisiciones, arrendamiento de bienes y prestación de servicios del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775159&fecha=04/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-04",
+     "units": 129,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775159&fecha=04/12/2025",
+     "sha256": "ddc99e789def0783a16050f983d5dcb9c807db4a0c351944fb0c844aed133c8d"
+    }
+   ]
+  },
+  {
+   "slug": "reglamento-organico-de-la-suprema-corte-de-justicia-de-la-nacion",
+   "short": "SCJN",
+   "title": "Reglamento Orgánico de la Suprema Corte de Justicia de la Nación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775797&fecha=10/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-10",
+     "units": 39,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5775797&fecha=10/12/2025",
+     "sha256": "d2fab01ce724b0dc4fe1207bc1ec3e2a60948637cfb40ddbc377f73a3322f04a"
+    }
+   ]
+  },
+  {
+   "slug": "tepjf-acuerdo-general-dof-2025-12-18-2",
+   "short": "TEPJF",
+   "title": "Acuerdo General de la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación 4/2025, relativo a la determinación del inicio de la Octava Época de la publicación de su jurisprudencia y tesis",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5776563&fecha=18/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-11",
+     "units": 4,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5776563&fecha=18/12/2025",
+     "sha256": "560bb29d98f6ae4d6f2b4b7ed73851f52d4baca18609bced7d1c2b1519402046"
+    }
+   ]
+  },
+  {
+   "slug": "tepjf-acuerdo-general-dof-2025-12-18",
+   "short": "TEPJF",
+   "title": "Acuerdo General de la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación 3/2025, por el que se emiten los Lineamientos para las reuniones de trabajo de la Comisión del Secretariado que interviene y coadyuva en la integración y elaboración de la jurisprudencia y tesis",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5776562&fecha=18/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-18",
+     "units": 8,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5776562&fecha=18/12/2025",
+     "sha256": "5afcc79aef7dbf9e1b553f31a96f70b6a40cb9a139df23b74ea2f9228d29ba31"
+    }
+   ]
+  },
+  {
+   "slug": "tepjf-acuerdo-general-5-2025",
+   "short": "TEPJF",
+   "title": "Acuerdo General 5/2025 de la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación por el que se emiten los Lineamientos para la creación del Catálogo de Sujetos Sancionados en los Procedimientos Especiales Sancionadores",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5777068&fecha=24/12/2025",
+   "versions": [
+    {
+     "from": "2025-12-25",
+     "units": 17,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5777068&fecha=24/12/2025",
+     "sha256": "66fca11c16a6b57ab790ea36cc62370df8064639de162684b7e9bd3ecd33d79c"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2025-12-24",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que deroga diversas porciones normativas del similar del Pleno del Consejo de la Judicatura Federal que establece las disposiciones en materia de actividad administrativa de los Órganos Jurisdiccionales, en relación con el Sistema Automatizado de Gestión de las Unidades de Notificadores Comunes (SIGNOT)",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5777066&fecha=24/12/2025",
+   "versions": [
+    {
+     "from": "2026-01-01",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5777066&fecha=24/12/2025",
+     "sha256": "35fc5d80e24f07237fcb8a16dfadd699602a0a513341c041cb671defbf621e36"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-6-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 6/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación por el que se establece la estructura, organización y funcionamiento del órgano de evaluación del desempeño judicial",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5777920&fecha=06/01/2026",
+   "versions": [
+    {
+     "from": "2026-01-07",
+     "units": 135,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5777920&fecha=06/01/2026",
+     "sha256": "e373df4494813775a9f6dcc25d7d49b93bab7761b66a453d5baff307cb1353f3"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-01-12",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reglamenta la Carrera Judicial y Especialización, así como las condiciones de las personas juzgadoras federales",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5778108&fecha=12/01/2026",
+   "versions": [
+    {
+     "from": "2026-01-13",
+     "units": 173,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5778108&fecha=12/01/2026",
+     "sha256": "82f9ead22c16f827a8402f292598a0ac855a9c9fecea4ec5ce6cc133a991e756"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-02-11",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que establece las disposiciones en materia de transparencia, acceso a la información pública y protección de datos personales",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5779883&fecha=11/02/2026",
+   "versions": [
+    {
+     "from": "2026-01-29",
+     "units": 66,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5779883&fecha=11/02/2026",
+     "sha256": "30026dbf171a2e2d7827b54229b9ab9e650f826f88e6743d40a59d8925d5b048"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-02-13",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reforma el similar por el que se crean e integran sus comisiones y se aprueban los nombramientos de las personas titulares de las Secretarías Ejecutivas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5780076&fecha=13/02/2026",
+   "versions": [
+    {
+     "from": "2026-02-10",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5780076&fecha=13/02/2026",
+     "sha256": "f296eef0f9dca945a487ec86ea4402a48a1777787c712435ad5ea59fbd23b923"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-1-2026-2",
+   "short": "SCJN",
+   "title": "Acuerdo General número 1/2026 del Pleno de la Suprema Corte de Justicia de la Nación, de veintisiete de enero de dos mil veintiséis, por el que se dispone el aplazamiento en el dictado de la resolución de los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el problema de constitucionalidad del Decreto por el que se expide la Ley General en Materia de Humanidades, Ciencias, Tecnologías e Innovación, y se reforman y adicionan diversas disposiciones de la Ley Federal de las Entidades Paraestatales y de la Ley de Planeación, publicado en el Diario Oficial de la Federación del ocho de mayo de dos mil veintitrés",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5780174&fecha=16/02/2026",
+   "versions": [
+    {
+     "from": "2026-02-17",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5780174&fecha=16/02/2026",
+     "sha256": "dab23606b831721f95d2c52e62ff41451e3b8d62d4d2849d300b08b2fedfc187"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-10-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 10/2025 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, que tiene por objeto determinar las regiones judiciales de carácter administrativo para el trabajo y funciones del Órgano de Evaluación del Desempeño Judicial",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5780804&fecha=24/02/2026",
+   "versions": [
+    {
+     "from": "2026-02-25",
+     "units": 10,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5780804&fecha=24/02/2026",
+     "sha256": "43fc21e52f09b15574594e328989bb93f93ac2ec00bf75ddf62430ef4556f936"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-02-27",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que establece las Políticas de Racionalidad, Gasto Eficiente y Disciplina Presupuestaria aplicables en el Poder Judicial de la Federación para el ejercicio fiscal dos mil veintiséis",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5781146&fecha=27/02/2026",
+   "versions": [
+    {
+     "from": "2026-02-28",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5781146&fecha=27/02/2026",
+     "sha256": "2fec3baf49074bd37ef02c0df168369dc054fa26d5c5360bdbe6aca3ae677551"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-1-2026",
+   "short": "TDJ",
+   "title": "Acuerdo General 1/2026 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación que establece el Sistema de Evaluación del Desempeño y Honorabilidad de las personas visitadoras judiciales regionales y visitadoras judiciales",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5782517&fecha=18/03/2026",
+   "versions": [
+    {
+     "from": "2026-03-19",
+     "units": 24,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5782517&fecha=18/03/2026",
+     "sha256": "9fc18a818fe7286447760c4366f68a4ec7a3efcf6c50779277ed93dc456cc8fa"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-03-20",
+   "short": "OAJ",
+   "title": "Acuerdo General Conjunto del Pleno del Órgano de Administración Judicial y del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, por el que se determinan las disposiciones de organización y funcionamiento de la Junta de Coordinación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5782789&fecha=20/03/2026",
+   "versions": [
+    {
+     "from": "2026-03-21",
+     "units": 18,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5782789&fecha=20/03/2026",
+     "sha256": "d8036e6e44980fe398910c5bc3df4516f6327f4e3a02f772cb58ae6f66888957"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-3-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General número 3/2026, de seis de abril de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se dispone el aplazamiento en el dictado de la resolución en los amparos directos, en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito y de las contradicciones de criterio en los Plenos Regionales, en los que subsista la cuestión relativa al análisis del Acuerdo del Director General del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado por el que se emite el procedimiento para la verificación y en su caso modificación o revocación de las pensiones que rebasen el límite permitido por la Ley del ISSSTE; la omisión de su publicación íntegra o el aviso publicado en el Diario Oficial de la Federación de  ocho de noviembre de dos mil veinticuatro",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5784759&fecha=14/04/2026",
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5784759&fecha=14/04/2026",
+     "sha256": "15ed3d5252c21ea2ea5dcf4816212a4e90a27fbca51b7d14a33a8bd9f82a9472"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-04-21",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial mediante el cual se determina la habilitación de los Juzgados Primero, Decimoquinto y Decimosexto de Distrito en Materia Administrativa en la Ciudad de México y al Décimo Segundo Tribunal Colegiado en Materia Administrativa del Primer Circuito, para conocer de los asuntos relacionados con el Decreto por el que se reforma y adiciona el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos, en materia de límite a las jubilaciones y pensiones de las Entidades Públicas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785577&fecha=21/04/2026",
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785577&fecha=21/04/2026",
+     "sha256": "d81ceb9417df6ea5b843bed692b271f4766ecfd4c5ccf6597d66bdb1d367924e"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-2-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General 2/2026, de seis de abril de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se levanta el aplazamiento del dictado de la resolución en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el problema de constitucionalidad del artículo 307 Ter del Código Fiscal de la Ciudad de México, adicionado mediante decreto publicado en la Gaceta Oficial de la Ciudad de México el treinta de  diciembre de dos mil veintiuno, ordenado en el diverso 7/2023 de treinta de octubre de dos mil veintitrés",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785060&fecha=16/04/2026",
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785060&fecha=16/04/2026",
+     "sha256": "871e82291cb8fb6805c9d2a37fdab1c1a931eb2139c266c190e11e674f92e7b7"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-04-17",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que regula la integración y trámite del expediente electrónico y el uso de videoconferencias en todos los asuntos competencia de los órganos jurisdiccionales a cargo del Órgano",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785263&fecha=17/04/2026",
+   "versions": [
+    {
+     "from": "2026-04-18",
+     "units": 126,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785263&fecha=17/04/2026",
+     "sha256": "58fcc7889604ea62a5645635f094f7b9981c2adc4f5ef884954e5feb7a19e405"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-04-20",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reforma el similar por el que se crean e integran sus comisiones y se aprueban los nombramientos de las personas titulares de las Secretarías Ejecutivas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785296&fecha=20/04/2026",
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5785296&fecha=20/04/2026",
+     "sha256": "d853297b1a31638d989b1927f56a5ebaec45dd84f41f2351bf7c053138548344"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-2-2025",
+   "short": "TDJ",
+   "title": "Acuerdo General 2/2025 del Pleno del Tribunal de Disciplina Judicial, respecto a la imagen institucional",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5786105&fecha=28/04/2026",
+   "versions": [
+    {
+     "from": "2026-04-22",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5786105&fecha=28/04/2026",
+     "sha256": "a3c3bf853b9ca77aaa017127a7c568e4390eed205b4f06c33fb354da1802ca3e"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-4-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General número 4/2026, de veintisiete de abril de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se dispone el aplazamiento del dictado de la resolución en los conflictos competenciales y amparos directos del conocimiento de los Tribunales Colegiados de Circuito, así como en los conflictos competenciales y en las contradicciones de criterio en los Plenos Regionales, en los que resulte necesario definir la competencia del Tribunal Colegiado de Circuito por razón de territorio, para conocer del amparo directo promovido contra un laudo emitido por una Junta de Conciliación y Arbitraje que se extinguió durante la sustanciación del juicio con motivo del Decreto por el que se reforman, adicionan y derogan disposiciones de la Ley Federal del Trabajo en Materia de Justicia Social y diversos acuerdos por los que se suprimen y determinan competencias territoriales de las Juntas Especiales de la Junta Federal de Conciliación y Arbitraje",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5787142&fecha=12/05/2026",
+   "versions": [
+    {
+     "from": "2026-05-13",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5787142&fecha=12/05/2026",
+     "sha256": "054ef9ceaa4631789456d370840e967d512d216010d4b419e76531ecd0e65dbe"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-5-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General número 5/2026, de veintisiete de abril de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se dispone el aplazamiento del dictado de la resolución en los amparos directos, en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito y de las contradicciones de criterio en los Plenos Regionales, en los que subsista el análisis de constitucionalidad, vigencia y obligatoriedad de los Lineamientos L/003/19 por los que se regula al personal adscrito a la entonces Procuraduría General de la República que continúa en la Fiscalía General de la República, así como para el personal de transición, publicados en el Diario Oficial de la Federación de catorce de noviembre de dos mil diecinueve, aplicados en procedimientos administrativos al personal sustantivo de esa institución",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5787143&fecha=12/05/2026",
+   "versions": [
+    {
+     "from": "2026-05-13",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5787143&fecha=12/05/2026",
+     "sha256": "fa83d3949577e0e25382e99a7a83995275a6cd7e544149739776e637ece441a8"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-6-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General número 6/2026, por el que se dispone el aplazamiento del dictado de la Resolución en los amparos directos y en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, así como en las contradicciones de criterio en los Plenos Regionales, en los que subsista el problema de constitucionalidad del artículo 29 penúltimo párrafo, del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley Federal del Trabajo, en Materia de Vivienda con Orientación Social, publicado en el Diario Oficial de la Federación del veintiuno de febrero de dos mil veinticinco",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791144&fecha=19/06/2026",
+   "versions": [
+    {
+     "from": "2026-06-20",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791144&fecha=19/06/2026",
+     "sha256": "068d6db0c9cf14565899cc3abb27865af958ddf97583af64bde6b4ff32ad31b9"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-7-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General número 7/2026, por el que se levanta el aplazamiento del dictado de la Resolución en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de constitucionalidad de los artículos 74, 128 y 128 Bis de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Zacatecas contenidos en el Decreto número 621, publicado en el Periódico Oficial del Gobierno del Estado de Zacatecas el diez de agosto de dos mil veinticuatro; relacionado con el diverso 18/2025 (12a.), de veinticuatro de noviembre de dos mil veinticinco",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791145&fecha=19/06/2026",
+   "versions": [
+    {
+     "from": "2026-06-20",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791145&fecha=19/06/2026",
+     "sha256": "b29efb35cebf64d5324499ba7f640e6c37f1094310f32f16c5ccb3c521392169"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-06-24-3",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se expiden los Lineamientos para la Organización y Administración del Archivo Generado por Órganos Jurisdiccionales del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791588&fecha=24/06/2026",
+   "versions": [
+    {
+     "from": "2026-06-24",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791588&fecha=24/06/2026",
+     "sha256": "8c36822cb6f9e9610dff579c1b8e503754fbd2493a4694c33fd5097ac9cd607d"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-06-24",
+   "short": "OAJ",
+   "title": "Acuerdo General Conjunto de los Plenos del Tribunal Electoral, del Tribunal de Disciplina Judicial y del Órgano de Administración Judicial del Poder Judicial de la Federación por el que se crea su Autoridad Garante",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791586&fecha=24/06/2026",
+   "versions": [
+    {
+     "from": "2026-06-25",
+     "units": 6,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791586&fecha=24/06/2026",
+     "sha256": "7cf8419a2157fff08ab7e05443d8f18ae0b32e374a9de049386e9ef0112b1cbb"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-06-24-2",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reglamenta la aplicación de los mecanismos alternativos de solución de controversias y el funcionamiento del Centro Público de Mecanismos Alternativos de Solución de Controversias del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791587&fecha=24/06/2026",
+   "versions": [
+    {
+     "from": "2026-06-25",
+     "units": 95,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5791587&fecha=24/06/2026",
+     "sha256": "e247666ee6eaf76006fc2431e437944cf6cec5605d79ea3145d2953fa8d777cd"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-8-2026-lag",
+   "short": "SCJN",
+   "title": "Acuerdo General número 8/2026-LAG, de primero de julio de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se levanta el aplazamiento del dictado de la resolución en los conflictos competenciales y amparos directos del conocimiento de los Tribunales Colegiados de Circuito, así como en los conflictos competenciales y en las contradicciones de criterio en los Plenos Regionales, en los que resulte necesario definir la competencia del Tribunal Colegiado de Circuito por razón de territorio, para conocer del amparo directo promovido contra un laudo emitido por una Junta de Conciliación y Arbitraje que se extinguió durante la sustanciación del juicio con motivo del Decreto por el que se reforman, adicionan y derogan disposiciones de la Ley Federal del Trabajo en Materia de Justicia Social y diversos acuerdos por los que se suprimen y determinan competencias territoriales de las Juntas Especiales de la Junta Federal de Conciliación y Arbitraje; ordenado en el Diverso 4/2026, de veintisiete de abril de dos mil veintiséis",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793123&fecha=09/07/2026",
+   "versions": [
+    {
+     "from": "2026-07-10",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793123&fecha=09/07/2026",
+     "sha256": "a94045a7688598f88c6e934bc1c3771755e09c4f96cff286780a33e5d6e796c7"
+    }
+   ]
+  },
+  {
+   "slug": "reglamento-interior-del-tribunal-de-disciplina-judicial",
+   "short": "TDJ",
+   "title": "Reglamento Interior del Tribunal de Disciplina Judicial",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793283&fecha=10/07/2026",
+   "versions": [
+    {
+     "from": "2026-07-11",
+     "units": 565,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793283&fecha=10/07/2026",
+     "sha256": "b9974808ee851398ad6d8747f0f70919f3a433c7212fa8762b3e4005d3ecf677"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-1-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General Normativo número 1/2026 del Pleno de la Suprema Corte de Justicia de la Nación, de veintisiete de mayo de dos mil veintiséis, que establece disposiciones en materias de transparencia, acceso a la información pública y protección de datos personales en la Suprema Corte de Justicia de la Nación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793402&fecha=13/07/2026",
+   "versions": [
+    {
+     "from": "2026-07-14",
+     "units": 103,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793402&fecha=13/07/2026",
+     "sha256": "a1831946e449e827e67f7399862fc98191f8c3567cd55a3c499311bf192acedf"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-07-14",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se incorpora al Juzgado Décimo Segundo de Distrito en Materia Administrativa en la Ciudad de México y al Sexto Tribunal Colegiado en Materia Administrativa del Primer Circuito, al esquema de habilitación para conocer de los asuntos relacionados con el Decreto por el que se reforma y adiciona el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos, en materia de límite a las jubilaciones y pensiones de las entidades públicas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793485&fecha=14/07/2026",
+   "versions": [
+    {
+     "from": "2026-07-14",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793485&fecha=14/07/2026",
+     "sha256": "38d3d79fe61dda7e3ce47af53a02d47904e7e19b34cd4649e5d3e62d790ac677"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-07-17",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se habilita a los Tribunales Colegiados Segundo y Tercero en Materia Administrativa del Primer Circuito para conocer de los asuntos urgentes derivados de los juicios de amparo indirecto promovidos en contra del Decreto por el que se reforma y adiciona el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos, en materia de límite a las jubilaciones y pensiones de las Entidades Públicas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793923&fecha=17/07/2026",
+   "versions": [
+    {
+     "from": "2026-07-15",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793923&fecha=17/07/2026",
+     "sha256": "d90267375ef1f8acfb7796f719843b857f731d8ca083e16bb6652d19a3639afd"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-7-2026-aag",
+   "short": "SCJN",
+   "title": "Acuerdo General número 7/2026-AAG, de seis de julio de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se dispone el aplazamiento del dictado de la resolución en los amparos directos, en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito y de las contradicciones de criterio en los Plenos Regionales, en los que subsista el análisis de constitucionalidad de la normativa relativa a la alimentación saludable de las escuelas del Sistema Educativo Nacional",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793745&fecha=16/07/2026",
+   "versions": [
+    {
+     "from": "2026-07-17",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5793745&fecha=16/07/2026",
+     "sha256": "c795e2eb04858fa27dd9fc29da0d3bcb9d18f581f5dba196b5149e2331708eac"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-08-12",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se aprueban las medidas para mejorar el desempeño de los órganos jurisdiccionales del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5796074&fecha=12/08/2026",
+   "versions": [
+    {
+     "from": "2026-08-13",
+     "units": 15,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5796074&fecha=12/08/2026",
+     "sha256": "bf63450b3156a504cfa7a51d975aa8af3b19c7f8290c6055f4daad414097aa93"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-08-25",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reforma el similar que establece las disposiciones en materia de transparencia, acceso a la información pública y protección de datos personales",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797042&fecha=25/08/2026",
+   "versions": [
+    {
+     "from": "2026-08-21",
+     "units": 4,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797042&fecha=25/08/2026",
+     "sha256": "976b23c12f7bcabe411f6d03599c15ccd4c9f02101eda4e232e2f93530275421"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-08-26",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se regulan la emisión, administración, renovación, revocación, reconocimiento y uso de la Firma Electrónica Certificada del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797197&fecha=26/08/2026",
+   "versions": [
+    {
+     "from": "2026-08-27",
+     "units": 14,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797197&fecha=26/08/2026",
+     "sha256": "1eb9dfb11f3f6eea9a96cf69b05d69d30f54581a21fd980ea4b74c8ed4f75ce3"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-08-28",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que establece el procedimiento de responsabilidad administrativa de las personas servidoras públicas del Poder Judicial de la Federación con funciones administrativas y de personas particulares vinculadas con  faltas administrativas graves",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797400&fecha=28/08/2026",
+   "versions": [
+    {
+     "from": "2026-08-29",
+     "units": 90,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797400&fecha=28/08/2026",
+     "sha256": "8f6a8e4d36c6be03cc4bd6869300dda0da7b846dc701f407b3a7c6ac80818d1a"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-09-01",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se habilita a los Juzgados de Distrito de Procesos Penales Federales en Matamoros, Tamaulipas, para conocer de amparo en materia penal",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797580&fecha=01/09/2026",
+   "versions": [
+    {
+     "from": "2026-09-01",
+     "units": 6,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5797580&fecha=01/09/2026",
+     "sha256": "208f347bf3c1582caa9d5efbefbcf07c6443a65d7e741439d086b3c62ac7629c"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-09-08",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reforma el similar por el que se crean e integran sus comisiones y se aprueban los nombramientos de las personas titulares de las secretarías ejecutivas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5798136&fecha=08/09/2026",
+   "versions": [
+    {
+     "from": "2026-09-02",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5798136&fecha=08/09/2026",
+     "sha256": "4ff7f1d2d78fc5bd74727728f10eea6783cee12bc54fb3bb61cbd60676ebbc71"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-9-2026-lag",
+   "short": "SCJN",
+   "title": "Acuerdo General número 9/2026-LAG, del Pleno de la Suprema Corte de Justicia de la Nación, de nueve de septiembre de dos mil veintiséis, por el que se levanta el aplazamiento del dictado de la resolución en los recursos de revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de constitucionalidad del artículo 113 del Código Fiscal de la Ciudad de México, en relación con la tarifa aplicable para la determinación del impuesto sobre adquisición de inmuebles vigente para los ejercicios fiscales 2022, 2023 y 2024; ordenado en el diverso 13/2025 (12a.), de veinticuatro de septiembre de dos mil veinticinco",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5799059&fecha=18/09/2026",
+   "versions": [
+    {
+     "from": "2026-09-19",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5799059&fecha=18/09/2026",
+     "sha256": "e12ee80011f7790e11a9effa1d4bd6b1f29cd74632279fc88eb4310a4e46b129"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-10-2026-lag",
+   "short": "SCJN",
+   "title": "Acuerdo General número 10/2026-LAG, del Pleno de la Suprema Corte de Justicia de la Nación, de nueve de septiembre de dos mil veintiséis, por el que se levanta el aplazamiento del dictado de la resolución en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de validez o interpretación del régimen jurídico que rige los nombramientos de los Magistrados del Tribunal Federal de Justicia Administrativa, entre otros, de lo previsto en los artículos 43, 47 y Quinto Transitorio de la Ley Orgánica del Tribunal Federal de Justicia Administrativa publicada el dieciocho de julio de dos mil dieciséis; ordenado en el diverso 19/2025 (12a.), de veinticuatro de noviembre de dos mil veinticinco",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5799060&fecha=18/09/2026",
+   "versions": [
+    {
+     "from": "2026-09-19",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5799060&fecha=18/09/2026",
+     "sha256": "7be22ec59782208dd601faefe9a92ba39d5b305e71124a05b48f2ca2c1925431"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-10-08",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se aprueba la supresión de la Secretaría General de la Presidencia y la creación de 1 plaza de Secretaria Técnica A/Secretario Técnico A del Órgano de Administración Judicial",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5800744&fecha=08/10/2026",
+   "versions": [
+    {
+     "from": "2026-09-30",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5800744&fecha=08/10/2026",
+     "sha256": "6f7c1324d48f9aef20f5c8025bd33cfcf1471e6bd3930f798ac8347733f72d32"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-12-2026-agm",
+   "short": "SCJN",
+   "title": "Acuerdo General número 12/2026-AGM del Pleno de la Suprema Corte de Justicia de la Nación, de catorce de octubre de dos mil veintiséis, que modifica el Acuerdo General número 1/2025 (12Âª.), que regula la recepción, registro y turno de los asuntos de su competencia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5802108&fecha=26/10/2026",
+   "versions": [
+    {
+     "from": "2026-10-14",
+     "units": 8,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5802108&fecha=26/10/2026",
+     "sha256": "66cdc98ce48680ab856beeb54333da047810ad75483d1f5031da53e4008b0367"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-13-2026-aag",
+   "short": "SCJN",
+   "title": "Acuerdo General número 13/2026-AAG, de catorce de octubre de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se dispone el aplazamiento del dictado de la resolución en los amparos directos, en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito y de las contradicciones de criterio en los Plenos Regionales, en los que subsista el análisis de constitucionalidad de los artículos 91, párrafo segundo; 91 Bis; 91 Ter; 91 Quater; 91 Quinquies; 91 Sexies; o 114 Bis, de la Ley General de Población, reformada por Decreto publicado en el Diario Oficial de la Federación de dieciséis de julio de dos mil veinticinco, o cualquier otro precepto que integre un Sistema Normativo relativo a la implementación y obligatoriedad de la Clave Única de Registro de Población (CURP) Biométrica, la Plataforma Única de Identidad, los mecanismos de consulta, transferencia o validación de dicho documento y el programa de integración al Registro Nacional de Población",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5801854&fecha=22/10/2026",
+   "versions": [
+    {
+     "from": "2026-10-23",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5801854&fecha=22/10/2026",
+     "sha256": "2eb74ae85d556de49af562f4e7a62c5ca3da40958a591fdcc89f19c20dd91630"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-14-2026-lag",
+   "short": "SCJN",
+   "title": "Acuerdo General número 14/2026-LAG, de veinte de octubre de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se levanta el aplazamiento del dictado de la resolución en las contradicciones de criterios radicadas en los Plenos Regionales, así como en los amparos directos y en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el análisis de constitucionalidad de la Ley del Fondo de Ahorro para el Retiro Digno de las Trabajadoras y de los Trabajadores del Estado Libre y Soberano de Nayarit, expedida mediante Decreto publicado en el periódico oficial de ese estado el dieciséis de marzo de dos mil veintitrés; relacionado con el Diverso 14/2025 (12a.), de veintitrés de octubre de dos mil veinticinco, así como de su instrumento normativo de seis de abril de dos mil veintiséis",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5802476&fecha=29/10/2026",
+   "versions": [
+    {
+     "from": "2026-10-30",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5802476&fecha=29/10/2026",
+     "sha256": "223e4980260cf53316a60c82315b5373a23c3423b5a8346b323531cc9ec25a24"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-10-14",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reforma y adiciona diversas porciones normativas del similar del Pleno del Consejo de la Judicatura Federal que establece las disposiciones en materia de actividad administrativa de los órganos jurisdiccionales, con relación a la operación de los buzones judiciales",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5801176&fecha=14/10/2026",
+   "versions": [
+    {
+     "from": "2026-11-03",
+     "units": 9,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5801176&fecha=14/10/2026",
+     "sha256": "9b522e26eebb6db34f4ce5bd5b4972f53c8b5a05fdb717d9cd15acd2e0fabae4"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-11-05",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se regula el Proceso de Evaluación del Desempeño del Personal de Carrera Judicial del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5803032&fecha=05/11/2026",
+   "versions": [
+    {
+     "from": "2026-11-06",
+     "units": 54,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5803032&fecha=05/11/2026",
+     "sha256": "2b7e32e01e04962d14b184a72949262fff00ebaea214e0b838b0682ca59da074"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-11-09",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que abroga el similar por el que se regula el Proceso de Evaluación del Desempeño del Personal de Carrera Judicial del Poder Judicial de la Federación",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5803337&fecha=09/11/2026",
+   "versions": [
+    {
+     "from": "2026-11-09",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5803337&fecha=09/11/2026",
+     "sha256": "424c0139246210f3fc422d83bab2eaa039bc89679f876f127f2ff291dba08308"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-09-23",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que establece las disposiciones sobre el funcionamiento de las coordinaciones de las Magistraturas de Circuito y de las personas titulares de los Juzgados de Distrito",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5799373&fecha=23/09/2026",
+   "versions": [
+    {
+     "from": "2026-12-01",
+     "units": 10,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5799373&fecha=23/09/2026",
+     "sha256": "cb858c297839d977045157847e62216dc8ffcfe06f0fed4f9300c939d524c65b"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-12-01",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que reforma el similar por el que se crean e integran sus Comisiones y se aprueban los nombramientos de las personas titulares de las Secretarías Ejecutivas",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5806139&fecha=01/12/2026",
+   "versions": [
+    {
+     "from": "2026-12-01",
+     "units": 3,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5806139&fecha=01/12/2026",
+     "sha256": "2d0ffae62ad24b63297f45c20d416aac5dfecd1c325a84bc457177fa2306584f"
+    }
+   ]
+  },
+  {
+   "slug": "oaj-acuerdo-general-dof-2026-12-07",
+   "short": "OAJ",
+   "title": "Acuerdo General del Pleno del Órgano de Administración Judicial, mediante el que se habilitan a los Juzgados de Distrito del Centro Auxiliar de la Primera Región, con residencia en la Ciudad de México, para que conozcan del trámite, resolución y ejecución de los asuntos de los Juzgados de Distrito en Materia Administrativa en la Ciudad de México, en los que se señalen como actos reclamados embargos de cuentas bancarias o la Ley de Turismo de la Ciudad de México; así como de los asuntos de los Juzgados de Distrito en Materia de Trabajo en la Ciudad de México en los que se reclamen multas impuestas por el Centro de Conciliación Laboral de la Ciudad de México",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5806899&fecha=07/12/2026",
+   "versions": [
+    {
+     "from": "2026-12-08",
+     "units": 7,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5806899&fecha=07/12/2026",
+     "sha256": "44172251b022f0631e71af6cb29cdaef46ff874eaf19da53d79128029db7de39"
+    }
+   ]
+  },
+  {
+   "slug": "tdj-acuerdo-general-3-2026",
+   "short": "TDJ",
+   "title": "Acuerdo General 3/2026 del Pleno del Tribunal de Disciplina Judicial del Poder Judicial de la Federación, en materia de precedentes del Pleno y las Comisiones, así como de su sistema electrónico de difusión",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807255&fecha=10/12/2026",
+   "versions": [
+    {
+     "from": "2026-12-11",
+     "units": 51,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807255&fecha=10/12/2026",
+     "sha256": "293b39f2c2995b9bd901c88ebd1d8378a5f844e84a8a12bb501dcc18ccea6364"
+    }
+   ]
+  },
+  {
+   "slug": "scjn-acuerdo-general-15-2026",
+   "short": "SCJN",
+   "title": "Acuerdo General número 15/2026, del Pleno de la Suprema Corte de Justicia de la Nación, de diecinueve de noviembre de dos mil veintiséis, por el que se reforma el Acuerdo General número 8/2020, de veintiuno de mayo de dos mil veinte, por el que se regula la integración de los expedientes impreso y electrónico en Controversias Constitucionales y en Acciones de Inconstitucionalidad, así como el uso del Sistema Electrónico de este Alto Tribunal para la promoción, trámite, consulta, resolución y notificaciones por vía electrónica en los expedientes respectivos",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807428&fecha=11/12/2026",
+   "versions": [
+    {
+     "from": "2026-12-11",
+     "units": 2,
+     "source_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807428&fecha=11/12/2026",
+     "sha256": "05e7cf1b5cece6de828fea1965f51f4df1b624a822008237c1f990ec24d3abf6"
+    }
+   ]
   }
  ]
 }
