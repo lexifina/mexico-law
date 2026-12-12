@@ -1,6 +1,6 @@
 # Código Penal Federal
 
-CPF · 70 versions, from 2006-07-01 (latest in force: 2026-03-14) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf>
+CPF · 71 versions, from 2006-07-01 (latest in force: 2026-11-14) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -15,7 +15,7 @@ CPF · 70 versions, from 2006-07-01 (latest in force: 2026-03-14) · <https://ww
 | Artículo 9o. | [art-009.md](art-009.md) | 0 |  |
 | Artículo 10 | [art-010.md](art-010.md) | 1 | 2021-02-20 |
 | Artículo 11 | [art-011.md](art-011.md) | 0 |  |
-| Artículo 11 Bis | [art-011-bis.md](art-011-bis.md) | 4 | 2025-11-29 |
+| Artículo 11 Bis | [art-011-bis.md](art-011-bis.md) | 5 | 2026-11-14 |
 | Artículo 12 | [art-012.md](art-012.md) | 0 |  |
 | Artículo 13 | [art-013.md](art-013.md) | 1 | 2021-02-20 |
 | Artículo 14 | [art-014.md](art-014.md) | 0 |  |
@@ -548,18 +548,25 @@ CPF · 70 versions, from 2006-07-01 (latest in force: 2026-03-14) · <https://ww
 | Artículo 421 | [art-421.md](art-421.md) | 1 | 2013-07-07 |
 | Artículo 422 | [art-422.md](art-422.md) | 0 |  |
 | Artículo 423 | [art-423.md](art-423.md) | 1 | 2023-05-09 |
-| Artículo 424 | [art-424.md](art-424.md) | 1 | 2021-02-20 |
-| Artículo 424 bis | [art-424-bis.md](art-424-bis.md) | 1 | 2020-07-02 |
-| Artículo 424 ter | [art-424-ter.md](art-424-ter.md) | 0 |  |
-| Artículo 425 | [art-425.md](art-425.md) | 0 |  |
-| Artículo 426 | [art-426.md](art-426.md) | 1 | 2020-07-02 |
-| Artículo 427 | [art-427.md](art-427.md) | 0 |  |
-| Artículo 427 Bis | [art-427-bis.md](art-427-bis.md) | 1 | 2020-07-02 |
-| Artículo 427 Quáter | [art-427-quater.md](art-427-quater.md) | 1 | 2020-07-02 |
-| Artículo 427 Quinquies | [art-427-quinquies.md](art-427-quinquies.md) | 1 | 2020-07-02 |
-| Artículo 427 Ter | [art-427-ter.md](art-427-ter.md) | 1 | 2020-07-02 |
-| Artículo 428 | [art-428.md](art-428.md) | 0 |  |
-| Artículo 429 | [art-429.md](art-429.md) | 2 | 2020-07-02 |
+| Artículo 424 | [art-424.md](art-424.md) | 2 | 2026-11-14 |
+| Artículo 424 bis | [art-424-bis.md](art-424-bis.md) | 2 | 2026-11-14 |
+| Artículo 424 ter | [art-424-ter.md](art-424-ter.md) | 1 | 2026-11-14 |
+| Artículo 424 quáter | [art-424-quater.md](art-424-quater.md) | 1 | 2026-11-14 |
+| Artículo 425 | [art-425.md](art-425.md) | 1 | 2026-11-14 |
+| Artículo 426 | [art-426.md](art-426.md) | 2 | 2026-11-14 |
+| Artículo 427 | [art-427.md](art-427.md) | 1 | 2026-11-14 |
+| Artículo 427 Bis | [art-427-bis.md](art-427-bis.md) | 2 | 2026-11-14 |
+| Artículo 427 Quáter | [art-427-quater.md](art-427-quater.md) | 2 | 2026-11-14 |
+| Artículo 427 Quinquies | [art-427-quinquies.md](art-427-quinquies.md) | 2 | 2026-11-14 |
+| Artículo 427 Ter | [art-427-ter.md](art-427-ter.md) | 2 | 2026-11-14 |
+| Artículo 428 bis | [art-428-bis.md](art-428-bis.md) | 1 | 2026-11-14 |
+| Artículo 428 | [art-428.md](art-428.md) | 1 | 2026-11-14 |
+| Artículo 429 | [art-429.md](art-429.md) | 3 | 2026-11-14 |
+| Artículo 430 | [art-430.md](art-430.md) | 1 | 2026-11-14 |
+| Artículo 431 | [art-431.md](art-431.md) | 1 | 2026-11-14 |
+| Artículo 432 | [art-432.md](art-432.md) | 1 | 2026-11-14 |
+| Artículo 433 | [art-433.md](art-433.md) | 1 | 2026-11-14 |
+| Artículo 434 | [art-434.md](art-434.md) | 1 | 2026-11-14 |
 | Decreto de expedición | [decreto.md](decreto.md) | 0 |  |
 | Libros, títulos, capítulos y secciones | [estructura.md](estructura.md) | 15 | 2024-06-08 |
 | Transitorios | [transitorios.md](transitorios.md) | 13 | 2021-02-20 |
@@ -727,3 +734,4 @@ CPF · 70 versions, from 2006-07-01 (latest in force: 2026-03-14) · <https://ww
 | Transitorios del decreto de reforma (DOF 16-07-2025) | [transitorios-2025-07-16.md](transitorios-2025-07-16.md) | 1 | 2025-07-17 |
 | Transitorios del decreto de reforma (DOF 28-11-2025) | [transitorios-2025-11-28.md](transitorios-2025-11-28.md) | 1 | 2025-11-29 |
 | Transitorios del decreto de reforma (DOF 13-03-2026) | [transitorios-2026-03-13.md](transitorios-2026-03-13.md) | 1 | 2026-03-14 |
+| Transitorios del decreto de reforma (DOF 13-11-2026) | [transitorios-2026-11-13.md](transitorios-2026-11-13.md) | 1 | 2026-11-14 |

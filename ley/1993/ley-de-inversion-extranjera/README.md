@@ -1,6 +1,6 @@
 # Ley de Inversión Extranjera
 
-LIE · 12 versions, from 2006-07-19 (latest in force: 2024-05-28) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf>
+LIE · 13 versions, from 2006-07-19 (latest in force: 2026-11-20) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -29,14 +29,19 @@ LIE · 12 versions, from 2006-07-19 (latest in force: 2024-05-28) · <https://ww
 | Artículo 20 | [art-020.md](art-020.md) | 0 |  |
 | Artículo 21 | [art-021.md](art-021.md) | 0 |  |
 | Artículo 22 | [art-022.md](art-022.md) | 0 |  |
-| Artículo 23 | [art-023.md](art-023.md) | 1 | 2024-05-28 |
+| Artículo 23 | [art-023.md](art-023.md) | 2 | 2026-11-20 |
 | Artículo 24 | [art-024.md](art-024.md) | 1 | 2024-05-28 |
 | Artículo 25 | [art-025.md](art-025.md) | 0 |  |
 | Artículo 26 | [art-026.md](art-026.md) | 0 |  |
-| Artículo 27 | [art-027.md](art-027.md) | 0 |  |
-| Artículo 28 | [art-028.md](art-028.md) | 0 |  |
-| Artículo 29 | [art-029.md](art-029.md) | 0 |  |
-| Artículo 30 | [art-030.md](art-030.md) | 0 |  |
+| Artículo 27 | [art-027.md](art-027.md) | 1 | 2026-11-20 |
+| Artículo 28 | [art-028.md](art-028.md) | 1 | 2026-11-20 |
+| Artículo 29 | [art-029.md](art-029.md) | 1 | 2026-11-20 |
+| Artículo 30 bis | [art-030-bis.md](art-030-bis.md) | 1 | 2026-11-20 |
+| Artículo 30 ter | [art-030-ter.md](art-030-ter.md) | 1 | 2026-11-20 |
+| Artículo 30 quáter | [art-030-quater.md](art-030-quater.md) | 1 | 2026-11-20 |
+| Artículo 30 quinquies | [art-030-quinquies.md](art-030-quinquies.md) | 1 | 2026-11-20 |
+| Artículo 30 sexies | [art-030-sexies.md](art-030-sexies.md) | 1 | 2026-11-20 |
+| Artículo 30 | [art-030.md](art-030.md) | 1 | 2026-11-20 |
 | Artículo 31 | [art-031.md](art-031.md) | 0 |  |
 | Artículo 32 | [art-032.md](art-032.md) | 0 |  |
 | Artículo 33 | [art-033.md](art-033.md) | 1 | 2011-05-28 |
@@ -44,7 +49,7 @@ LIE · 12 versions, from 2006-07-19 (latest in force: 2024-05-28) · <https://ww
 | Artículo 35 | [art-035.md](art-035.md) | 0 |  |
 | Artículo 36 | [art-036.md](art-036.md) | 0 |  |
 | Artículo 37 | [art-037.md](art-037.md) | 0 |  |
-| Artículo 38 | [art-038.md](art-038.md) | 0 |  |
+| Artículo 38 | [art-038.md](art-038.md) | 1 | 2026-11-20 |
 | Artículo 39 | [art-039.md](art-039.md) | 0 |  |
 | Decreto de expedición | [decreto.md](decreto.md) | 0 |  |
 | Libros, títulos, capítulos y secciones | [estructura.md](estructura.md) | 0 |  |
@@ -67,3 +72,4 @@ LIE · 12 versions, from 2006-07-19 (latest in force: 2024-05-28) · <https://ww
 | Transitorios del decreto de reforma (DOF 26-06-2017) | [transitorios-2017-06-26.md](transitorios-2017-06-26.md) | 1 | 2017-06-27 |
 | Transitorios del decreto de reforma (DOF 15-06-2018) | [transitorios-2018-06-15.md](transitorios-2018-06-15.md) | 1 | 2018-06-16 |
 | Transitorios del decreto de reforma (DOF 27-05-2024) | [transitorios-2024-05-27.md](transitorios-2024-05-27.md) | 1 | 2024-05-28 |
+| Transitorios del decreto de reforma (DOF 19-11-2026) | [transitorios-2026-11-19.md](transitorios-2026-11-19.md) | 1 | 2026-11-20 |
