@@ -1299,7 +1299,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 
 | Act | Title | Versions | Span |
 | --- | --- | ---: | --- |
-| `constitucion` | Constitución Política de los Estados Unidos Mexicanos | 137 | 2000-03-22 to 2026-10-08 |
+| `constitucion` | Constitución Política de los Estados Unidos Mexicanos | 271 | 1917-05-01 to 2026-10-08 |
 | `ley-general-de-educacion-superior` | Ley General de Educación Superior | 1 | 2021-04-21 to 2021-04-21 |
 | `ley-general-de-movilidad-y-seguridad-vial` | Ley General de Movilidad y Seguridad Vial | 3 | 2022-05-18 to 2023-12-30 |
 | `ley-general-de-turismo` | Ley General de Turismo | 14 | 2009-06-18 to 2025-11-15 |
@@ -4230,4 +4230,231 @@ it replaced is kept at `refs/backup/pre-rebuild-2026-12-13`):
    Nothing else in those commits changed.
 
 Every other commit keeps its tree, message, author and dates; every tag on `main` points at the rewritten commit.
-Before 22 March 2000 the Constitution is still not in the record: its earlier texts survive as scanned decrees only.
+The second rewrite below adds the Constitution before 22 March 2000.
+
+## 13 December 2026, second rewrite: the Constitution from 1917
+
+`main` was rewritten a second time the same day, in the order the changes took effect (lexifina/mexico-law#3; the
+`main` it replaced is kept at `refs/backup/pre-rebuild-2026-12-13b`). The Constitution now starts as it was
+published on 5 February 1917, in force from 1 May 1917, and has one commit per reform decree from 1921 to 1999 on
+the day it took effect: 157 commits in place of the first version of 22 March 2000.
+
+1. **Text.** The Supreme Court's chronological compilation of the Constitution
+   (<https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos>, "Historia del texto del
+   artículo") has one PDF per article, and per 1917 transitorio, that prints every text the article has had, each
+   labelled with the Diario Oficial of the decree, erratum or aclaración it derives from. Its 161 files were read
+   with pypdfium2: a row per label cell, paragraphs from line spacing, the compiler's notes ("REFORMADO, D.O.F. ...",
+   "N. DE E.") removed. Each row is matched to a decree by its DOF date and the Cámara's index by article
+   (ref/cpeum_art.htm); every article's rows agree with that index. `data/versions.json` gives, for these versions,
+   the sha256 of the list of the 161 files' sha256 sums (below).
+2. **Wording.** A paragraph still in force on 22 March 2000 is written as the record's version of that day writes
+   it (the Cámara's copy of 2000, with the corrections described above); a paragraph in force since 1917 as the
+   Cámara's transcription of the Diario Oficial of 5 February 1917 (ref/dof/CPEUM_orig_05feb1917.pdf) writes it;
+   only text that a later decree replaced before 2000 is the Supreme Court's, set in the Cámara's style
+   ("Artículo 27.", "III.", "(Se deroga)"). The Supreme Court sometimes reprints an unchanged paragraph with other
+   punctuation; a paragraph its notes do not mark as changed by a decree keeps the wording it had, so a commit shows
+   what its decree changed. After decree 147 the Constitution is file for file the record's old first version of
+   22 March 2000, with two corrections:
+   - Artículo 73, fracción XXVII. The Cámara's copies of 2000 to 2004 printed, as fracción XXVII, the text on
+     schools that fracción XXVII had from 1921 to 1928 (decree 5 of 1928 renumbered the fractions); its copy of
+     September 2004 prints "XXVII. Para aceptar la renuncia al cargo de Presidente de la República.", the text the
+     Supreme Court gives from 1928 on. The
+     record's versions of 2000-2004 now have it, and decree 160 (2004) no longer appears to change it.
+   - The heading of Título Cuarto, which the record prints after Artículo 107, read "... y patrimonial del Estado"
+     from 2000, but decree 152 (DOF 14-06-2002, in force 2004-01-01) made that change. It now reads "De las
+     Responsabilidades de los Servidores Públicos" (from decree 99, 1982; "... de los Funcionarios Públicos" before)
+     until decree 152's commit, which now changes it.
+   The headings of Título Quinto (decree 130) and Sección V of Capítulo II of Título Tercero (decree 145) and the
+   1917 transitorios (fourteenth, decree 1; seventeenth to nineteenth, decrees 107, 109, 115, 118 and 121) change
+   with the decrees that changed them. The transitorios of decrees 1 to 127 are not in the record (the Cámara's
+   consolidation prints those of decrees 128 on); those of decrees 128 to 147 are added by their decrees.
+3. **Dates.** Each decree's in-force day is read from its own transitorio in the scan of the Diario Oficial the
+   Cámara links (ref/dof/CPEUM_ref_NNN_*_ima.pdf, read by OCR) or, for decrees 124 to 147, in its text copy; the
+   commit says so where it is not the day after publication. 36 decrees name no day and are dated three days after
+   publication (Código Civil Federal, art. 3). Where a decree's transitorio ties its entry into force to another
+   event: decree 6 (1928) to the elections of the XXXIV Congress, dated on the first Sunday of July 1930, the day the
+   electoral law of the time set for them; decree 67 (1967) to the 1968 reforms of the Ley Orgánica del Poder
+   Judicial de la Federación and the Ley de Amparo, dated 27 October 1968; decree 72 (1971) to the Ley Federal de
+   Armas de Fuego y Explosivos, dated 26 January 1972 (fifteen days after its publication, its first transitorio);
+   decree 95 (1981) fifteen days after the declaration of its approval of 14 April 1981. Decree 49 (1951) is two
+   commits: Artículo 73 the day after publication, Artículos 94, 97, 98 and 107 ninety days after. Where a decree
+   took effect before one published earlier that changed the same article (decree 84 before decree 83 in 1976;
+   decrees 114 and 116 before 113, and 114 before 112, in 1987-1989), the text in between is the later version
+   less the earlier decree's change. Errata and aclaraciones are dated three days after publication, or with the
+   text they correct if that took effect later; three of the ten (DOF 17-03-1975, 09-03-1993 and 06-09-1993) change
+   nothing in the compiled text and have no commit.
+4. **Checks.** Every commit of the record is in the new history with the same message, author and dates (commits
+   before 1970 keep their order and get timestamps 1, 2, 3 ... as before); its tree differs from the old one only by
+   the Constitution before 22 March 2000, and by the two corrections above until 2004; decree 152's message names
+   the heading. The tips are the same tree. In-force days go backwards only where they did before.
+
+The 161 files of the Supreme Court's compilation (sha256, name; the sha256 of this list is 2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69):
+
+<details>
+<summary>File list</summary>
+
+```
+fd7ca6c3718df03801828b33b1e06b03f0058a3daaf16bfbb18724fb986e480d  CPEUM-001.pdf
+7ae24d5d3f6c485da6f012ac03a4a98b89b51b34cd580f1f31364801de9c3381  CPEUM-002_3.pdf
+d850f4e501af053f23bb337dfdd4c145af1ad9d715b0a35bda65e86094a5c1e8  CPEUM-003_5.pdf
+051793e9d9b6a854a4a406626013d2825fc2677d170e1d8450802db5a195d740  CPEUM-004_2.pdf
+64169ecc5a85bad84028c0d67213f6387aafa395100810bf22e8c6b1ebcf49dc  CPEUM-005_0.pdf
+6707d674a7346b75268ba201128eb0b2db1e25041487148e1520849107f05394  CPEUM-006_0.pdf
+06f0d313feef11ae2a0f26bfa066fc7ca8886fa67e6dbdd579dc8fad2129c6ba  CPEUM-007.pdf
+b496b6b74bf34727c80794c30dee5ebf9991b42f3f798de7763a2bc9a4b90083  CPEUM-008.pdf
+99bae4b2fe4643f0ae5f2da2c500e57967803fccae379972be3aa9d2075df055  CPEUM-009_1.pdf
+c9741a900d0e2e15dad6ded2041ec37819b2c006f8e00588513165434ddf3c6a  CPEUM-010_0.pdf
+3a54c96d6c78fcd73a1c8c4df8163784571d2d779cf2865dc289f229b1a364d7  CPEUM-011_0.pdf
+6af3a5dd969d6ac686b5d22b9663c6305ca094552a768c4ddd250722ae6c949d  CPEUM-012_0.pdf
+94b8b9456e6bb54651414c02017dbd765a755b8ed70d16e7d0caae9b4494d40a  CPEUM-013_1.pdf
+1c30b88289863d2e0943e30217097d23c95e9ef7535d33acfb7f40226c41e615  CPEUM-014_0.pdf
+6955d0bf3859c26ee6938c4cb537f4303894bb83210d6d7b411f6ea1ef7da8ec  CPEUM-015_0.pdf
+24cb87ed02f61afc06753e40c7a0c7ce447a4d1c89376058b6fdf261d0d3fa63  CPEUM-016_1.pdf
+24c6fc33e2f2e4641918778d25def25eddb96f95799c8134a98148dd6ff54c84  CPEUM-017_0.pdf
+5dd2fdb3f7f02b4c7781e52697e528f6afdc2f1ca697141facec625a96c3d625  CPEUM-018.pdf
+f192688ff0c60c7530bba6979eda746fa049169cd651f0a4e6c1dbce86cdd26c  CPEUM-019_1.pdf
+e1868f3de68b07ff5476964b2ddcf7da54667e6f73b335ae373e3dd87b75e27c  CPEUM-020_1.pdf
+d33a0581666852836547762cc4df7581eacd6ca9fa4a144c6a7d87b46f4acf93  CPEUM-021_3.pdf
+4e9ff12910312755d7866b2d196e6e8cbfd981b0ed172accf02c6f123fcdb110  CPEUM-022.pdf
+ac7c7aa91e41bbc032eb5f75aad1674861da4920e878e9395ae159d205673a44  CPEUM-023_0.pdf
+58efc1f7ea10d56d8ad6eb047f75be7c05696b2615cc7fb0b812eeacbf472596  CPEUM-024_0.pdf
+da86054573910c1403f37f6a24ab7e94fe9112ad111fb13d470f3fbc6c4281c7  CPEUM-025_1.pdf
+0b2bf3e0bd74295a1c2136b41a8ac6374360315db399d859d416303714eb34a6  CPEUM-026_0.pdf
+9c79d37ffc352a781d64833cada72a39f094a1b84d393982a1acb965e16d40d1  CPEUM-027_2.pdf
+d8a5d9aa9ede3a3f3a44fda126cefe1b4443c119a2e52c5414cfa3574fb093a1  CPEUM-028_4.pdf
+2edc1383200964da146ed849c5da1084f7136de02580b85790a3b0d49296b88c  CPEUM-029_0.pdf
+b515a1d4f4e7e7335b2c6426b950c14b824e5e69a61e26ac571210bbf44e2cd4  CPEUM-030_0.pdf
+c59ff6aedf1ff840a562ec4307d72eb7728f058c15424b4011ae9583ece4e96b  CPEUM-031_0.pdf
+47c54a31a945a8a6761ba479c0f835eff51f22fc479d14c18c12e358efab8c40  CPEUM-032_1.pdf
+819b03b27acd97a838740099d9080bdf103d07ca50e15c7ef4bcb97adf08143e  CPEUM-033_1.pdf
+fa6df8b65c2e17969ccf7047593ce9ea7881e0116b29b8290fb58f46486ebadc  CPEUM-034_0.pdf
+12aa5ca2468270d5cedbfc8f68a91ad18b1288db981b3c6f11488d962ad1ceba  CPEUM-035_2.pdf
+a0052b836caaefc649e4d7b97626b7081f3f38176e78e32f08f30fc03075a322  CPEUM-036_0.pdf
+e5f197e360352d735f25b84fb7e345df9837fc62243a8bdec5429a6b5400b220  CPEUM-037.pdf
+113340bc3d5881abb0da5794f72d9601d6ad9999b002cf3b20e8fd2539fd90f0  CPEUM-038_0.pdf
+bd0c6b889eff68543e31d8ba8c3e2d3a56d1e685068e0b72289d3a54a44faf05  CPEUM-039.pdf
+62bffc21a39277b3492db933f5121730daf74f50edcebd9942672d67923ba08f  CPEUM-040_0.pdf
+6dffab3b2536beafe11dde913e62813600e29e386680dc71ded947faece29faa  CPEUM-041_6.pdf
+04594b660cb9bc9b16ba73c69b52cf25989e8cb5590e996e3064f4729fab93b1  CPEUM-042.pdf
+35a628b9d040591a77f80e052f98283eddb96779df2ee9f1bec3c342eb4e408e  CPEUM-043.pdf
+bac5e8da9545ddad93981316540e3292067867a804a67864452a861e7370ba38  CPEUM-044.pdf
+d8cac9168bec39d9607bec240e7196250812ab7e1db86fcf4c42782a1f9305dc  CPEUM-045.pdf
+1accfafbdf05917e14ea9da1a893c1cc032f0e161388f9ee6d9f238b72343585  CPEUM-046.pdf
+2de6a1afbb0ed3e3b8c1c56d7532e3d6f1d3ca77d0300313a48fe5a0c876a564  CPEUM-047.pdf
+c938bfed738bf77a4a6896f7f9616af0ebe7363110600ebccf6883210988c82e  CPEUM-048.pdf
+db12602d20b6fb3ec543d1080c7c43c0b8905d2d4b81f4ed94b20a97019051ea  CPEUM-049.pdf
+0667cce1c453da79b89315eb849ea992d6b1e88543fe0446006713044a416273  CPEUM-050.pdf
+1e88aad9f5a361c8190c6695d4790f7c9ed65fc32021639d1079cb30f2b4f228  CPEUM-051.pdf
+ba19e7ebc2bcdceaf73698cc0e9a26dbcac6c320ff17de61d691bc98f09e84a0  CPEUM-052.pdf
+a520f5d1d03dcdb08570f8017516bf83dde29033b7705699e87a6486ca03729d  CPEUM-053.pdf
+37a839f0468a7241b29ac19aa9de481c950061a53bf0c04bd095b31affe748ee  CPEUM-054.pdf
+02b058f03eac1b09ea66a00d030bdca348fde65316dd5f8486bdd0f2edfe6a38  CPEUM-055_2.pdf
+ce86d00c3b3989b928dd53d8cdd4670865f60476683d092c5982b8de0cc30225  CPEUM-056.pdf
+828f00d56211b096817571d0c4b75c07f8ba650bb32ec521ad3889438e1422ff  CPEUM-057.pdf
+6f223c727468948724f3b82c63ac1e4cd2c466a63ae9ab1e660d2a762bd163f4  CPEUM-058.pdf
+238e5312d5330228c0a5e8e851b63054f41a4408463f1d3e17a0f24a3f6a4039  CPEUM-059_0.pdf
+6758ef4163ec5e1d583fa786c22a2300289de35d2bb1b46192eef57aac0aa290  CPEUM-060_0.pdf
+97cf686c692bfe30bea6e1ff03219d5babdf373e0dccbc545b35e1bdf567da94  CPEUM-061_0.pdf
+baf217abd6382f4c3059d31d1219438475a2450426b79bbca6be02578673e9e4  CPEUM-062.pdf
+adbd5578e13748a4fba59fcf073abc5137c4e1c36ae1b1d325783a3316d5fd9f  CPEUM-063.pdf
+67b42350a983d2b8f39909aa8799de79337e9f47fa444d8d0566cbc9256d12d3  CPEUM-064.pdf
+2f80545340b9bf48da78d82ab45a407296d86d2040fd627cb532022ea6eb5330  CPEUM-065_1.pdf
+059b86b6b67fc223e6f26b4a56c337cd0f49bedeb946680248710f9bbbc351b8  CPEUM-066.pdf
+67821cd3ae0957093fb74018fc7eec35c67b157fcd7425217bf6a57c25a84eb8  CPEUM-067.pdf
+ecad57002adf876ddde52ccf8e02d260ae5b6f3fb72a71c5b9f35e68a8bf7749  CPEUM-068.pdf
+c98ca3dd1656166f10ba4aad1734297b41222511740895447a5dff9395c26c6a  CPEUM-069.pdf
+d18bbe1d32f7306a8d118bc3471ad6a59005b38f4ef6f40da3680153ce4800ba  CPEUM-070.pdf
+21d0ff7ed39c92594d7ed5605640b368526d75d053e79aca5d3c17e294d7474d  CPEUM-071.pdf
+07bd5ef4a7a45e27af924fda81699c1346a264f7da3cc512fda30effdaa7452c  CPEUM-072.pdf
+5c76e4f6e573230f0c7096bed0751a09985f83b1f33cbae7935293cc25cef1c2  CPEUM-073_5.pdf
+e80792dc2c061395ea7216fe0974bcb37f1bcad4a8a13c4906832124490afc99  CPEUM-074_0.pdf
+5c2e84f4d1c74ab5558d2ae48d316dcf1ea1db0145748f89f3e1d2f1838bcbdf  CPEUM-075.pdf
+decb110e653b938f07f2671ed833714b26f5244269bd40f0b2dad16a3a03eb76  CPEUM-076_2.pdf
+fbeb5399cb0ed8d08bf4dd5af0cf44552916ea3e45aeb70d9b1b39c8ae5dae84  CPEUM-077.pdf
+24a2da519ff70cb51d6fba4479aff8c9bfe144a25c7815e7e7e4beff58efe7bf  CPEUM-078_2.pdf
+a22824e0ca0c489fe4c58e458d61efbfec2d07c207775ed1e907257fbf044afa  CPEUM-079.pdf
+5d91b61beb16daaeb7a57da95680cfdac89fe04bd777930c9ad8ef3ec9902195  CPEUM-080.pdf
+65d9d72475325346f5830bd8465e1332449c4d6e615032263b0dca0601ab73ec  CPEUM-081_0.pdf
+9eb5a247bce1bb31d7dd5876f3c538b6ff62becb7f6b9177af9db104d527525b  CPEUM-082_2_0.pdf
+5516401af323e6be784e073c8e24d22073e2eee3f706d990e6d2a5bf00fbf943  CPEUM-083.pdf
+e097bb60db8ed822f07fb448ef9a7828d973843cffaeb5006cc5e094c1cf859e  CPEUM-084.pdf
+081fd8e7309398243be9c3711ac62f5b921f532ef4c1d5599a2d6caeb326af4c  CPEUM-085.pdf
+ab2f0822b4ff8fc6e4e75c252ef629689b1b8f5bc4cc0eeb354af35c256ac38d  CPEUM-086.pdf
+1241353f52c42fd7aa21c06fa32c94bb540413b690a45d33bb4b1e0b796f1ae4  CPEUM-087.pdf
+18b5cd620555cf17bc1ad5e991308ae929fabc744706e27a9f6aa805f5262162  CPEUM-088.pdf
+c95bd003549fd4c7a18f68b4bd4a53389d9cb0f1265b7b7c2581db18f0180d7c  CPEUM-089_4.pdf
+f4e31529f3e42018acc5302b407c2247583dab01813432e4398bbdb023bd4527  CPEUM-090.pdf
+eb527e619f1625ea9f1ad84b322c03decc36ca39a4e849b5c458c7968cc7874c  CPEUM-091_0.pdf
+e793c3475a6b3c82e8cebcafabd0969bb9d38afd3facf2ddae8af8c795642363  CPEUM-092.pdf
+8b1a1531d7fbd9f5d140d8890fccd8822024c3bda026849d418506d6c0a945d4  CPEUM-093.pdf
+c95293a84486bdec876b5ba138737f7792fbe057384ac48c88bac42df7e86840  CPEUM-094_2.pdf
+daeaf87d863f3a8718e1b512d84c636c69efbc371f12122364f0542c269201af  CPEUM-095_0.pdf
+2e6417dcc514da3fea6fd1d507a825e49a41acc80ba8aef637f403c2c63e2c0d  CPEUM-096_1.pdf
+ad9fc4436ea0d75e34459a7e3230108822e44bd412948ba6059c9dcd2f243f5f  CPEUM-097_2.pdf
+7b07e56fc2f24bcc4e36bb1ef583feab47e1705cc42342c75edba9a611465405  CPEUM-098_1.pdf
+9b0ec66a9229c3cadc363acf325d3c8dde9a9fdd8f4f06a1784e26a9ab8dea67  CPEUM-099_0.pdf
+a439ce33eb1846de0c909e207d4dfe979de317e03c78303272d37e4092ecf6b6  CPEUM-100_1.pdf
+f8f047f63bd524c32cf0ef6bf4a5d20948ed279a4b24a24d99b54f6dd1795e9f  CPEUM-101_0.pdf
+0db6ec677a0d4f3bdcd67513b934fa53cddf81b0ca2494719ef65e35c2373c19  CPEUM-102.pdf
+3bbe7cf0edac03bac413324c9bad844e8b2dda438fe1dcca5d0d48f1fa8d5cc8  CPEUM-103.pdf
+12742e262dfe5f7580b15562ffb951588a6887b381761dd5c5773c6537bd5e61  CPEUM-104.pdf
+6109c02ab3edf10f2d5dbdba916d1155db019161e205c47b1955543426d955a2  CPEUM-105_2.pdf
+dfc060d8d8645efb34c424663697b80704b4ccfd9df61326cf70f1a3b84d5fdf  CPEUM-106.pdf
+f7749e2e0e3cb49ee030dcc32ea4aa4813b5578217f66f587b3767e5c39332e7  CPEUM-107_1.pdf
+7db458c466920981b13484f45cec48f66572d5b83c7f720f216c93794a824969  CPEUM-108.pdf
+b53dee9da93c5094eaa84635bd81673bdd9207a7ca4eccd4e1197fe17f2726e4  CPEUM-109.pdf
+b820d7a3a1bee012e308a5ede7e0815bf63d9129a6023976220397197e3e8d0d  CPEUM-110_1.pdf
+71e9b05f1813355db3eb7729c63c207cc5a0d518844fb4b941cba6abf26111d7  CPEUM-111_0.pdf
+f16f3bc7799a515c886fe4bf2c89e7514ed571f40200bb8962709e2828795683  CPEUM-112.pdf
+e7771f4c01650702d4b497e7583ce5b167d2edef208cca0525491b71aae14362  CPEUM-113_2.pdf
+4040c2805d29c62f004ea25d230bf56a49b5f5843ce089556a2f16cee2c10f58  CPEUM-114.pdf
+537985f1aedb7ac684315b1c9436a2c5f91597f163216b12395ea91fe07d92d6  CPEUM-115_2.pdf
+663082770474076dab7eb38b9a7eff76815d8f4f6738ed535e5183b76eaa5053  CPEUM-116_9.pdf
+9f1ed652baa5a7938711b05871f26b4cfc3e87bb6e1cb2cb07a11e298456b2be  CPEUM-117.pdf
+aed5c05f111d6fc42ca7ffc1b4814eefd46a3794fc9f41fab67ff056f3fcd67b  CPEUM-118_0.pdf
+1040d1b77edff3b8680e0268e96e7ac6bb5a4354b88df122086b7e9a091aca2f  CPEUM-119.pdf
+30b467224de78de2a405f81ba9a7f4cddbbdc1786d0c7e362eabdeebabb4cc02  CPEUM-120.pdf
+818ced224ba24d0a2dc3781869bd597e036fc874d01fedb25b074bc2fe6e2c23  CPEUM-121.pdf
+10db212aa91076613310a87dead8066efe2a83d0d3af408b3bea3c5450758011  CPEUM-122_5.pdf
+0f0ccdb44340febe473e0a11a1c16aac62148f07cd2389955df3767db647d7ad  CPEUM-123_9.pdf
+ec1e1a7ccd8337c1fd23f5e666829b9e8ae90b205c3436f5df42b58735410306  CPEUM-124.pdf
+324b5cb278bbbc1e831cb15cc8fa03ca7e7635852e34239d8405fc16a9ad98e3  CPEUM-125.pdf
+36bffaff7e98f0756fc7e0d9d710e31c02939c999bd8e91ae5cb31926bd6cb46  CPEUM-126.pdf
+bf58c74ef12f9dbdacf6ae9635c63b674fd41fa2e1b72838ecf20c7dce6eea86  CPEUM-127_1.pdf
+623fd1f3de3fe096cc09ccc8c78331a7dbc8436681b22865a4a36a2c1d36ea5a  CPEUM-128.pdf
+87ecc45b71cc159a8d6bab514dc05e31abb8b96bc3cea0967a38b8bfb0233de1  CPEUM-129_0.pdf
+f466f40cc11d36c15eec068c4d55c3740fd334a6343d22c292ae97cdcd36f80b  CPEUM-130.pdf
+95b2e753f8a63b258c660abd2d011ee8136f9a5416b54849ce8828ff93f9f8d2  CPEUM-131.pdf
+80078cf79f6cbcd2d13ffd3ea53852738c7be86def7cb3753d98de1129c34057  CPEUM-132.pdf
+69205ff4685225cb629db835bab7c65a23b7260c16723f79594f1345946e19a7  CPEUM-133_0.pdf
+f6f837dd2080ed2bfdb5256752130f602fed4d49cff252a18c2e2badfd79d484  CPEUM-134_1.pdf
+d9b8cf09295d4e5ecb2a31e685b9721e7688d28742a0d90c691405bc0a2550ec  CPEUM-135.pdf
+dc9583c4264bead6262e48d8b58507cc9a6fef3597d6e5f295ae4b8de5f7257f  CPEUM-136.pdf
+9fca6396e1ee7e45009874daf52bb9bd175c239c762a0c84407b88810babb421  CPEUM-T-D%2016o.%20DOF%2010-02-2014.pdf
+cf953333a2eda8d970b9282a90ece4fe99557fe0d21501508568d52e1119e08f  CPEUM-T-D%202o.%20DOF%2012-12-2005_0.pdf
+3589defb0059f3b818973eb0644109b50a06825f5d0f3c78af2e0adf350f42a5  CPEUM-T-D%203o.%20DOF%2012-12-2005.pdf
+4b1e5e15d9fd18e70a970c68922482e56e649e1e7e0d9fb963782f86da25c1f8  CPEUM-T-D%203o..pdf
+73d1e1e4a3701ed8114e952f932f98555e9206203acacab87a8251692e76b40d  CPEUM-T-D%205o.%20DOF%2026-03-2019.pdf
+8e05e8072725382e7cc69969141a9d02a9e049f3ec4f62f1fa2c8d326cbe4967  CPEUM-T-D%20Interpr%20al%20alcance%203o.%20DOF%2026-03-2019.pdf
+3653bc4d3617127271abf733d3a963edc4dabbdda4adac2a86e890b6571777d5  CPEUM-T1.pdf
+6970d5e70de9e1a0cc405bd75b430df7d69bab512e862ec581d70ad799726577  CPEUM-T10.pdf
+55254a2aba71aeb6bdc9af5094dd753cd391bbced5e08be6a19df6d3edd992c1  CPEUM-T11.pdf
+0754e79f912aaeaacc49f5f932fcd048f57373d40fa7faf28828b759eb20f5ae  CPEUM-T12.pdf
+4464ae75afd8ba86d4b29911a6d8a13efcc8fb4793f5a738ec3ea4c73036b108  CPEUM-T13.pdf
+94724d74af0c7d999ef75b707d216df64205ca9c0b7b5bdd5fff893d5dbabd6b  CPEUM-T14.pdf
+87d03a66cb18e67daf07b59ad06217463067a0f5c6a68840f2705f8b1517635b  CPEUM-T15.pdf
+a9e8dc00ac31d53d370ce95654e79a5f53d76f3077a43ebc99ca245be0565fbe  CPEUM-T16.pdf
+bba25629d6a7015e9c4e73b9f66cf7e23c2f616e69a27366ba170c72c5ba1b52  CPEUM-T17.pdf
+997b2eae02fe98be83d0cb584897d64882f43d65b0490964954cec5ba7082723  CPEUM-T18.pdf
+e9ab40c9935ef9921b208eb32dcf242f9e9f9c5b6676e81e12ae64bf48096ea7  CPEUM-T19.pdf
+e79d20a79b305781620a18ca4e34576cfedacc03b8ddaf98a5df8eae0eb0374a  CPEUM-T2.pdf
+8fa83f478f1a7112a589ebeed2d6adbcdafc4bd54d06da9d691e317521f51a2b  CPEUM-T3.pdf
+d64b7778ec8ef4500b2c604287eb202868a45322cf4d028b7865880cb179a59a  CPEUM-T4.pdf
+3032996fd1c5c3ef4faeadac713ed32e0a7818b9584ff5a6a6351e1542237ef5  CPEUM-T5.pdf
+bcc48c2a5a54d10f62a7c7ab0446940e2733ba0012dce7629b24b6f2ab9f04a3  CPEUM-T6.pdf
+83206e0f75fd94e8921202b6a595673505ab850a475076351435c45bde51570e  CPEUM-T7.pdf
+55acdb1c68215718b60dd181c249652d83159e619a7cab0ec051fd10118e3355  CPEUM-T8.pdf
+236876053064e684b98f2991f12f718542beaee0e7b908521ec131313c82411d  CPEUM-T9.pdf
+```
+
+</details>
