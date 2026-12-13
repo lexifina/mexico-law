@@ -8,10 +8,814 @@
    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
    "versions": [
     {
+     "from": "1917-05-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1921-07-11",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1923-11-27",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1927-01-25",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1928-01-27",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1928-12-20",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1929-01-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1929-09-09",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1930-07-06",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1931-02-10",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1931-12-19",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1933-04-27",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1933-05-02",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1933-11-07",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1934-01-13",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1934-01-21",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1934-03-06",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1934-03-25",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1934-12-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1934-12-15",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1935-01-16",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1935-01-21",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1937-12-09",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1938-08-15",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1939-01-03",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1940-09-14",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1940-11-12",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1940-12-17",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1942-11-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1942-11-20",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1942-11-21",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1943-01-11",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1943-01-14",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1944-02-13",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1944-09-24",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1945-04-24",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1947-01-02",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1947-01-09",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1947-02-15",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1948-01-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1948-12-03",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1948-12-05",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1949-02-13",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1951-02-20",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1951-03-17",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1951-03-29",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1951-05-20",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1951-06-26",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1952-01-16",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1953-10-20",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1960-01-20",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1960-12-06",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1960-12-29",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1961-01-04",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1961-01-10",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1961-11-27",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1962-11-02",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1962-11-22",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1963-06-27",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1965-02-28",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1966-01-18",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1966-10-24",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1966-10-25",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1967-10-25",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1968-10-27",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1969-12-22",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1969-12-29",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1971-07-09",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1971-07-11",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1972-01-26",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1972-02-19",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1972-02-29",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1972-11-11",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1974-02-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1974-04-19",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1974-10-08",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1975-01-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1975-02-06",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1975-02-07",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1975-03-19",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1976-02-07",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1976-06-05",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1977-02-05",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1977-12-07",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1978-01-10",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1978-01-16",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1978-12-20",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1979-08-07",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1980-03-19",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1980-06-10",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1980-12-30",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1981-04-22",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1981-04-23",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1981-04-29",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1982-11-18",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1982-12-29",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1983-02-04",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1983-02-08",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1985-02-09",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1985-07-14",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1986-04-08",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1986-06-06",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1986-12-16",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1987-01-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1987-03-18",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1987-08-11",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1988-01-15",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1988-05-12",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1989-09-01",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1990-04-07",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1990-06-28",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1992-01-07",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1992-01-29",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1993-03-06",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1993-08-21",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1993-08-26",
+     "units": 139,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1993-09-03",
+     "units": 140,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1993-09-04",
+     "units": 140,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1993-11-24",
+     "units": 141,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1994-04-20",
+     "units": 141,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1995-01-01",
+     "units": 141,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1995-01-06",
+     "units": 141,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1995-03-03",
+     "units": 141,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1996-07-04",
+     "units": 141,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1996-08-23",
+     "units": 142,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1998-03-20",
+     "units": 143,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-02-27",
+     "units": 144,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-03-09",
+     "units": 144,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-06-12",
+     "units": 145,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-06-29",
+     "units": 146,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-07-30",
+     "units": 147,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-07-31",
+     "units": 148,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-09-14",
+     "units": 149,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
+     "from": "1999-12-31",
+     "units": 149,
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
+    },
+    {
      "from": "2000-03-22",
      "units": 150,
-     "source_url": "https://web.archive.org/web/20000815092333id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
-     "sha256": "f97bc3724c12383e52e770227a356fe76fc5b56a44a742ce93fb2b6be4714e5c"
+     "source_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+     "sha256": "2b404d993021cb07b3f7620e9afabaaa8a2ede65e7a78896f545cd986fddfa69"
     },
     {
      "from": "2000-04-08",
