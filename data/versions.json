@@ -8,9 +8,129 @@
    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
    "versions": [
     {
+     "from": "2000-03-22",
+     "units": 150,
+     "source_url": "https://web.archive.org/web/20000815092333id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "f97bc3724c12383e52e770227a356fe76fc5b56a44a742ce93fb2b6be4714e5c"
+    },
+    {
+     "from": "2000-04-08",
+     "units": 151,
+     "source_url": "https://web.archive.org/web/20030307230918id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "248c9c43a1f40ab59641a76d668463bd274d3b9e30a044ad892f09d0de781951"
+    },
+    {
+     "from": "2000-04-15",
+     "units": 151,
+     "source_url": "https://web.archive.org/web/20030307230918id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "248c9c43a1f40ab59641a76d668463bd274d3b9e30a044ad892f09d0de781951"
+    },
+    {
+     "from": "2000-09-22",
+     "units": 152,
+     "source_url": "https://web.archive.org/web/20030307230918id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "248c9c43a1f40ab59641a76d668463bd274d3b9e30a044ad892f09d0de781951"
+    },
+    {
+     "from": "2001-03-21",
+     "units": 153,
+     "source_url": "https://web.archive.org/web/20030307230918id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "248c9c43a1f40ab59641a76d668463bd274d3b9e30a044ad892f09d0de781951"
+    },
+    {
+     "from": "2001-08-15",
+     "units": 154,
+     "source_url": "https://web.archive.org/web/20030307230918id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "248c9c43a1f40ab59641a76d668463bd274d3b9e30a044ad892f09d0de781951"
+    },
+    {
+     "from": "2002-11-13",
+     "units": 155,
+     "source_url": "https://web.archive.org/web/20030307230918id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "248c9c43a1f40ab59641a76d668463bd274d3b9e30a044ad892f09d0de781951"
+    },
+    {
+     "from": "2003-09-30",
+     "units": 155,
+     "source_url": "https://web.archive.org/web/20031205140939id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "a7341cb164c0bfc52ec21242968c56940337270f4adb5cee7045f9df0feebca9"
+    },
+    {
+     "from": "2003-10-30",
+     "units": 155,
+     "source_url": "https://web.archive.org/web/20031205140939id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "a7341cb164c0bfc52ec21242968c56940337270f4adb5cee7045f9df0feebca9"
+    },
+    {
+     "from": "2004-01-01",
+     "units": 156,
+     "source_url": "https://web.archive.org/web/20030307230918id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "248c9c43a1f40ab59641a76d668463bd274d3b9e30a044ad892f09d0de781951"
+    },
+    {
+     "from": "2004-04-06",
+     "units": 157,
+     "source_url": "https://web.archive.org/web/20040609165951id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "8f1cafc2e4a0db2495489e7f80f76756667f28c60b63e86903bae3169283f759"
+    },
+    {
+     "from": "2004-07-23",
+     "units": 158,
+     "source_url": "https://web.archive.org/web/20040803214611id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "9e957484f26323f2218bb40540db52d4658e56c5a53e0532322e60cf0b0c9caa"
+    },
+    {
+     "from": "2004-07-31",
+     "units": 159,
+     "source_url": "https://web.archive.org/web/20040803214611id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "9e957484f26323f2218bb40540db52d4658e56c5a53e0532322e60cf0b0c9caa"
+    },
+    {
+     "from": "2004-08-03",
+     "units": 160,
+     "source_url": "https://web.archive.org/web/20040803214611id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "9e957484f26323f2218bb40540db52d4658e56c5a53e0532322e60cf0b0c9caa"
+    },
+    {
+     "from": "2004-09-28",
+     "units": 161,
+     "source_url": "https://web.archive.org/web/20050612175716id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "a4c488cd76f6c88a4656e83609ae143227ca60fce0cf83cb31e2f31181826f6b"
+    },
+    {
+     "from": "2005-06-21",
+     "units": 162,
+     "source_url": "https://web.archive.org/web/20050914183013id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "2ebb6e6a36f60691ccb6eba565bc8f9d6c55c5fe6c86267b32525fe579d6bc7a"
+    },
+    {
+     "from": "2005-11-29",
+     "units": 163,
+     "source_url": "https://web.archive.org/web/20051202011703id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "8c5e7f389f71294236c56669becbb89a36faf38f09eca1239260a25d74702e8f"
+    },
+    {
+     "from": "2005-12-09",
+     "units": 164,
+     "source_url": "https://web.archive.org/web/20060323060340id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "3ef2330ed4f61bc93e2c67b14019d03da4a70baf0d491f7410e01a5653f77a3b"
+    },
+    {
+     "from": "2005-12-10",
+     "units": 165,
+     "source_url": "https://web.archive.org/web/20060323060340id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "3ef2330ed4f61bc93e2c67b14019d03da4a70baf0d491f7410e01a5653f77a3b"
+    },
+    {
+     "from": "2006-03-12",
+     "units": 166,
+     "source_url": "https://web.archive.org/web/20060323060340id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
+     "sha256": "3ef2330ed4f61bc93e2c67b14019d03da4a70baf0d491f7410e01a5653f77a3b"
+    },
+    {
      "from": "2006-04-08",
      "units": 167,
-     "source_url": "https://web.archive.org/web/20060813201302id_/http://www.diputados.gob.mx:80/LeyesBiblio/pdf/1.pdf",
+     "source_url": "https://web.archive.org/web/20060411174242id_/http://www.cddhcu.gob.mx:80/leyinfo/pdf/1.pdf",
      "sha256": "cd847b40652e16505c163565f65db8dce11b08268c9e74b70a417a81f2d3973d"
     },
     {

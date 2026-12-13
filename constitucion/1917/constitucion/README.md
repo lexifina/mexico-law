@@ -1,13 +1,13 @@
 # Constitución Política de los Estados Unidos Mexicanos
 
-CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf>
+CPEUM · 137 versions, from 2000-03-22 (latest in force: 2026-10-08) · <https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Artículo 1o. | [art-001.md](art-001.md) | 2 | 2011-06-11 |
-| Artículo 2o. | [art-002.md](art-002.md) | 6 | 2024-10-01 |
-| Artículo 3o. | [art-003.md](art-003.md) | 7 | 2024-12-21 |
-| Artículo 4o. | [art-004.md](art-004.md) | 14 | 2025-03-18 |
+| Artículo 1o. | [art-001.md](art-001.md) | 3 | 2011-06-11 |
+| Artículo 2o. | [art-002.md](art-002.md) | 7 | 2024-10-01 |
+| Artículo 3o. | [art-003.md](art-003.md) | 8 | 2024-12-21 |
+| Artículo 4o. | [art-004.md](art-004.md) | 17 | 2025-03-18 |
 | Artículo 5o. | [art-005.md](art-005.md) | 3 | 2025-01-18 |
 | Artículo 6o. | [art-006.md](art-006.md) | 6 | 2024-12-21 |
 | Artículo 7o. | [art-007.md](art-007.md) | 2 | 2013-06-12 |
@@ -17,24 +17,24 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Artículo 11 | [art-011.md](art-011.md) | 3 | 2016-08-16 |
 | Artículo 12 | [art-012.md](art-012.md) | 0 |  |
 | Artículo 13 | [art-013.md](art-013.md) | 1 | 2024-10-01 |
-| Artículo 14 | [art-014.md](art-014.md) | 0 |  |
+| Artículo 14 | [art-014.md](art-014.md) | 1 | 2005-12-10 |
 | Artículo 15 | [art-015.md](art-015.md) | 1 | 2011-06-11 |
 | Artículo 16 | [art-016.md](art-016.md) | 6 | 2024-10-01 |
 | Artículo 17 | [art-017.md](art-017.md) | 5 | 2024-09-16 |
-| Artículo 18 | [art-018.md](art-018.md) | 4 | 2016-01-30 |
+| Artículo 18 | [art-018.md](art-018.md) | 6 | 2016-01-30 |
 | Artículo 19 | [art-019.md](art-019.md) | 5 | 2025-04-02 |
-| Artículo 20 | [art-020.md](art-020.md) | 3 | 2024-09-16 |
-| Artículo 21 | [art-021.md](art-021.md) | 6 | 2025-01-01 |
-| Artículo 22 | [art-022.md](art-022.md) | 3 | 2019-03-15 |
+| Artículo 20 | [art-020.md](art-020.md) | 4 | 2024-09-16 |
+| Artículo 21 | [art-021.md](art-021.md) | 7 | 2025-01-01 |
+| Artículo 22 | [art-022.md](art-022.md) | 4 | 2019-03-15 |
 | Artículo 23 | [art-023.md](art-023.md) | 0 |  |
 | Artículo 24 | [art-024.md](art-024.md) | 1 | 2013-07-20 |
 | Artículo 25 | [art-025.md](art-025.md) | 6 | 2025-04-16 |
-| Artículo 26 | [art-026.md](art-026.md) | 4 | 2024-12-21 |
+| Artículo 26 | [art-026.md](art-026.md) | 5 | 2024-12-21 |
 | Artículo 27 | [art-027.md](art-027.md) | 11 | 2025-03-18 |
 | Artículo 28 | [art-028.md](art-028.md) | 11 | 2024-12-21 |
 | Artículo 29 | [art-029.md](art-029.md) | 4 | 2014-02-11 |
 | Artículo 30 | [art-030.md](art-030.md) | 2 | 2021-05-18 |
-| Artículo 31 | [art-031.md](art-031.md) | 5 | 2019-05-16 |
+| Artículo 31 | [art-031.md](art-031.md) | 6 | 2019-05-16 |
 | Artículo 32 | [art-032.md](art-032.md) | 2 | 2024-10-01 |
 | Artículo 33 | [art-033.md](art-033.md) | 1 | 2011-06-11 |
 | Artículo 34 | [art-034.md](art-034.md) | 0 |  |
@@ -49,7 +49,7 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Artículo 43 | [art-043.md](art-043.md) | 3 | 2021-05-17 |
 | Artículo 44 | [art-044.md](art-044.md) | 1 | 2016-01-30 |
 | Artículo 45 | [art-045.md](art-045.md) | 0 |  |
-| Artículo 46 | [art-046.md](art-046.md) | 1 | 2012-10-16 |
+| Artículo 46 | [art-046.md](art-046.md) | 2 | 2012-10-16 |
 | Artículo 47 | [art-047.md](art-047.md) | 2 | 2013-07-19 |
 | Artículo 48 | [art-048.md](art-048.md) | 0 |  |
 | Artículo 49 | [art-049.md](art-049.md) | 1 | 2008-06-18 |
@@ -66,9 +66,9 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Artículo 60 | [art-060.md](art-060.md) | 0 |  |
 | Artículo 61 | [art-061.md](art-061.md) | 0 |  |
 | Artículo 62 | [art-062.md](art-062.md) | 2 | 2016-01-30 |
-| Artículo 63 | [art-063.md](art-063.md) | 1 | 2008-06-18 |
+| Artículo 63 | [art-063.md](art-063.md) | 2 | 2008-06-18 |
 | Artículo 64 | [art-064.md](art-064.md) | 0 |  |
-| Artículo 65 | [art-065.md](art-065.md) | 3 | 2024-01-24 |
+| Artículo 65 | [art-065.md](art-065.md) | 4 | 2024-01-24 |
 | Artículo 66 | [art-066.md](art-066.md) | 1 | 2008-06-18 |
 | Artículo 67 | [art-067.md](art-067.md) | 0 |  |
 | Artículo 68 | [art-068.md](art-068.md) | 0 |  |
@@ -76,11 +76,11 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Artículo 70 | [art-070.md](art-070.md) | 1 | 2008-06-18 |
 | Artículo 71 | [art-071.md](art-071.md) | 4 | 2016-01-30 |
 | Artículo 72 | [art-072.md](art-072.md) | 3 | 2013-07-19 |
-| Artículo 73 | [art-073.md](art-073.md) | 33 | 2026-05-07 |
-| Artículo 74 | [art-074.md](art-074.md) | 8 | 2021-05-18 |
+| Artículo 73 | [art-073.md](art-073.md) | 40 | 2026-05-07 |
+| Artículo 74 | [art-074.md](art-074.md) | 9 | 2021-05-18 |
 | Artículo 75 | [art-075.md](art-075.md) | 1 | 2009-08-25 |
-| Artículo 76 | [art-076.md](art-076.md) | 13 | 2025-10-16 |
-| Artículo 77 | [art-077.md](art-077.md) | 1 | 2008-06-18 |
+| Artículo 76 | [art-076.md](art-076.md) | 14 | 2025-10-16 |
+| Artículo 77 | [art-077.md](art-077.md) | 2 | 2008-06-18 |
 | Artículo 78 | [art-078.md](art-078.md) | 8 | 2025-10-16 |
 | Artículo 79 | [art-079.md](art-079.md) | 3 | 2016-01-30 |
 | Artículo 80 | [art-080.md](art-080.md) | 0 |  |
@@ -92,7 +92,7 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Artículo 86 | [art-086.md](art-086.md) | 0 |  |
 | Artículo 87 | [art-087.md](art-087.md) | 1 | 2012-08-10 |
 | Artículo 88 | [art-088.md](art-088.md) | 1 | 2008-08-30 |
-| Artículo 89 | [art-089.md](art-089.md) | 10 | 2024-12-21 |
+| Artículo 89 | [art-089.md](art-089.md) | 11 | 2024-12-21 |
 | Artículo 90 | [art-090.md](art-090.md) | 4 | 2014-02-11 |
 | Artículo 91 | [art-091.md](art-091.md) | 2 | 2023-06-07 |
 | Artículo 92 | [art-092.md](art-092.md) | 2 | 2008-06-18 |
@@ -108,7 +108,7 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Artículo 102 | [art-102.md](art-102.md) | 5 | 2023-05-30 |
 | Artículo 103 | [art-103.md](art-103.md) | 2 | 2016-01-30 |
 | Artículo 104 | [art-104.md](art-104.md) | 4 | 2016-01-30 |
-| Artículo 105 | [art-105.md](art-105.md) | 12 | 2024-12-21 |
+| Artículo 105 | [art-105.md](art-105.md) | 13 | 2024-12-21 |
 | Artículo 106 | [art-106.md](art-106.md) | 1 | 2016-01-30 |
 | Artículo 107 | [art-107.md](art-107.md) | 10 | 2024-11-01 |
 | Artículo 108 | [art-108.md](art-108.md) | 6 | 2021-02-20 |
@@ -116,9 +116,9 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Artículo 110 | [art-110.md](art-110.md) | 6 | 2024-09-16 |
 | Artículo 111 | [art-111.md](art-111.md) | 8 | 2024-09-16 |
 | Artículo 112 | [art-112.md](art-112.md) | 0 |  |
-| Artículo 113 | [art-113.md](art-113.md) | 3 | 2024-12-21 |
+| Artículo 113 | [art-113.md](art-113.md) | 4 | 2024-12-21 |
 | Artículo 114 | [art-114.md](art-114.md) | 2 | 2015-05-28 |
-| Artículo 115 | [art-115.md](art-115.md) | 10 | 2026-04-24 |
+| Artículo 115 | [art-115.md](art-115.md) | 11 | 2026-04-24 |
 | Artículo 116 | [art-116.md](art-116.md) | 22 | 2026-10-08 |
 | Artículo 117 | [art-117.md](art-117.md) | 4 | 2016-01-30 |
 | Artículo 118 | [art-118.md](art-118.md) | 0 |  |
@@ -159,7 +159,7 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Transitorios, reforma 134 (DOF 02-03-1995) | [transitorios-1995-03-02-134.md](transitorios-1995-03-02-134.md) | 1 | 2020-05-08 |
 | Transitorios, reforma 135 (DOF 03-07-1996) | [transitorios-1996-07-03-135.md](transitorios-1996-07-03-135.md) | 1 | 2020-05-08 |
 | Transitorios, reforma 136 (DOF 22-08-1996) | [transitorios-1996-08-22-136.md](transitorios-1996-08-22-136.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 137 (DOF 20-03-1997) | [transitorios-1997-03-20-137.md](transitorios-1997-03-20-137.md) | 1 | 2020-05-08 |
+| Transitorios, reforma 137 (DOF 20-03-1997) | [transitorios-1997-03-20-137.md](transitorios-1997-03-20-137.md) | 2 | 2020-05-08 |
 | Transitorios, reforma 138 (DOF 26-02-1999) | [transitorios-1999-02-26-138.md](transitorios-1999-02-26-138.md) | 1 | 2020-05-08 |
 | Transitorios, reforma 139 (DOF 08-03-1999) | [transitorios-1999-03-08-139.md](transitorios-1999-03-08-139.md) | 1 | 2020-05-08 |
 | Transitorios, reforma 140 (DOF 11-06-1999) | [transitorios-1999-06-11-140.md](transitorios-1999-06-11-140.md) | 1 | 2020-05-08 |
@@ -170,25 +170,25 @@ CPEUM · 117 versions, from 2006-04-08 (latest in force: 2026-10-08) · <https:/
 | Transitorios, reforma 145 (DOF 30-07-1999) | [transitorios-1999-07-30-145.md](transitorios-1999-07-30-145.md) | 1 | 2020-05-08 |
 | Transitorios, reforma 146 (DOF 13-09-1999) | [transitorios-1999-09-13-146.md](transitorios-1999-09-13-146.md) | 1 | 2020-05-08 |
 | Transitorios, reforma 147 (DOF 23-12-1999) | [transitorios-1999-12-23-147.md](transitorios-1999-12-23-147.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 148 (DOF 07-04-2000) | [transitorios-2000-04-07-148.md](transitorios-2000-04-07-148.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 149 (DOF 21-09-2000) | [transitorios-2000-09-21-149.md](transitorios-2000-09-21-149.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 150 (DOF 21-09-2000) | [transitorios-2000-09-21-150.md](transitorios-2000-09-21-150.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 151 (DOF 14-08-2001) | [transitorios-2001-08-14-151.md](transitorios-2001-08-14-151.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 152 (DOF 14-06-2002) | [transitorios-2002-06-14-152.md](transitorios-2002-06-14-152.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 153 (DOF 12-11-2002) | [transitorios-2002-11-12-153.md](transitorios-2002-11-12-153.md) | 1 | 2020-05-08 |
+| Transitorios, reforma 148 (DOF 07-04-2000) | [transitorios-2000-04-07-148.md](transitorios-2000-04-07-148.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 149 (DOF 21-09-2000) | [transitorios-2000-09-21-149.md](transitorios-2000-09-21-149.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 150 (DOF 21-09-2000) | [transitorios-2000-09-21-150.md](transitorios-2000-09-21-150.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 151 (DOF 14-08-2001) | [transitorios-2001-08-14-151.md](transitorios-2001-08-14-151.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 152 (DOF 14-06-2002) | [transitorios-2002-06-14-152.md](transitorios-2002-06-14-152.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 153 (DOF 12-11-2002) | [transitorios-2002-11-12-153.md](transitorios-2002-11-12-153.md) | 2 | 2020-05-08 |
 | Transitorios, reforma 154 (DOF 29-09-2003) | [transitorios-2003-09-29-154.md](transitorios-2003-09-29-154.md) | 1 | 2020-05-08 |
 | Transitorios, reforma 155 (DOF 29-10-2003) | [transitorios-2003-10-29-155.md](transitorios-2003-10-29-155.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 156 (DOF 05-04-2004) | [transitorios-2004-04-05-156.md](transitorios-2004-04-05-156.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 157 (DOF 22-07-2004) | [transitorios-2004-07-22-157.md](transitorios-2004-07-22-157.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 158 (DOF 30-07-2004) | [transitorios-2004-07-30-158.md](transitorios-2004-07-30-158.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 159 (DOF 02-08-2004) | [transitorios-2004-08-02-159.md](transitorios-2004-08-02-159.md) | 1 | 2020-05-08 |
-| Transitorios, reforma 160 (DOF 27-09-2004) | [transitorios-2004-09-27-160.md](transitorios-2004-09-27-160.md) | 0 |  |
-| Transitorios, reforma 161 (DOF 20-06-2005) | [transitorios-2005-06-20-161.md](transitorios-2005-06-20-161.md) | 0 |  |
-| Transitorios, reforma 162 (DOF 28-11-2005) | [transitorios-2005-11-28-162.md](transitorios-2005-11-28-162.md) | 0 |  |
-| Transitorios, reforma 163 (DOF 08-12-2005) | [transitorios-2005-12-08-163.md](transitorios-2005-12-08-163.md) | 0 |  |
-| Transitorios, reforma 164 (DOF 09-12-2005) | [transitorios-2005-12-09-164.md](transitorios-2005-12-09-164.md) | 0 |  |
-| Transitorios, reforma 165 (DOF 12-12-2005) | [transitorios-2005-12-12-165.md](transitorios-2005-12-12-165.md) | 1 | 2009-08-15 |
-| Transitorios, reforma 166 (DOF 07-04-2006) | [transitorios-2006-04-07-166.md](transitorios-2006-04-07-166.md) | 0 |  |
+| Transitorios, reforma 156 (DOF 05-04-2004) | [transitorios-2004-04-05-156.md](transitorios-2004-04-05-156.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 157 (DOF 22-07-2004) | [transitorios-2004-07-22-157.md](transitorios-2004-07-22-157.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 158 (DOF 30-07-2004) | [transitorios-2004-07-30-158.md](transitorios-2004-07-30-158.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 159 (DOF 02-08-2004) | [transitorios-2004-08-02-159.md](transitorios-2004-08-02-159.md) | 2 | 2020-05-08 |
+| Transitorios, reforma 160 (DOF 27-09-2004) | [transitorios-2004-09-27-160.md](transitorios-2004-09-27-160.md) | 1 | 2004-09-28 |
+| Transitorios, reforma 161 (DOF 20-06-2005) | [transitorios-2005-06-20-161.md](transitorios-2005-06-20-161.md) | 1 | 2005-06-21 |
+| Transitorios, reforma 162 (DOF 28-11-2005) | [transitorios-2005-11-28-162.md](transitorios-2005-11-28-162.md) | 1 | 2005-11-29 |
+| Transitorios, reforma 163 (DOF 08-12-2005) | [transitorios-2005-12-08-163.md](transitorios-2005-12-08-163.md) | 1 | 2005-12-09 |
+| Transitorios, reforma 164 (DOF 09-12-2005) | [transitorios-2005-12-09-164.md](transitorios-2005-12-09-164.md) | 1 | 2005-12-10 |
+| Transitorios, reforma 165 (DOF 12-12-2005) | [transitorios-2005-12-12-165.md](transitorios-2005-12-12-165.md) | 2 | 2009-08-15 |
+| Transitorios, reforma 166 (DOF 07-04-2006) | [transitorios-2006-04-07-166.md](transitorios-2006-04-07-166.md) | 1 | 2006-04-08 |
 | Transitorios, reforma 167 (DOF 14-09-2006) | [transitorios-2006-09-14-167.md](transitorios-2006-09-14-167.md) | 1 | 2006-09-15 |
 | Transitorios, reforma 168 (DOF 04-12-2006) | [transitorios-2006-12-04-168.md](transitorios-2006-12-04-168.md) | 1 | 2006-12-05 |
 | Transitorios, reforma 169 (DOF 04-12-2006) | [transitorios-2006-12-04-169.md](transitorios-2006-12-04-169.md) | 1 | 2006-12-05 |
