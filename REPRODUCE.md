@@ -1299,7 +1299,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 
 | Act | Title | Versions | Span |
 | --- | --- | ---: | --- |
-| `constitucion` | Constitución Política de los Estados Unidos Mexicanos | 117 | 2006-04-08 to 2026-10-08 |
+| `constitucion` | Constitución Política de los Estados Unidos Mexicanos | 137 | 2000-03-22 to 2026-10-08 |
 | `ley-general-de-educacion-superior` | Ley General de Educación Superior | 1 | 2021-04-21 to 2021-04-21 |
 | `ley-general-de-movilidad-y-seguridad-vial` | Ley General de Movilidad y Seguridad Vial | 3 | 2022-05-18 to 2023-12-30 |
 | `ley-general-de-turismo` | Ley General de Turismo | 14 | 2009-06-18 to 2025-11-15 |
@@ -4197,3 +4197,37 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - An AI model wrote Lexifina's code. No model output is used as legal text, dates or credits: all come from the official copies by deterministic code.
+
+## 13 December 2026: the Constitution from March 2000, and each act's own copy of a decree
+
+Two changes, made by rewriting `main` once in the order the changes took effect (lexifina/mexico-law#3; the `main`
+it replaced is kept at `refs/backup/pre-rebuild-2026-12-13`):
+
+1. **The Constitution from 22 March 2000.** The Cámara de Diputados' old address (www.cddhcu.gob.mx/leyinfo/pdf/1.pdf)
+   has 19 archived consolidated copies from 15 August 2000 to 11 April 2006. They were read with the parser that reads
+   the later copies (its PDF reading moved from PyMuPDF to pypdfium2; on the copy the record's old first version came
+   from, it gives the same 139 files byte for byte). Article headings and the labels of fractions are written as the
+   2006 copy writes them ("Artículo 3o.", "III."), which is typography only. The history is:
+   - the copy of 15 August 2000 (last reform DOF 23-12-1999, decree 147, in force from 22 March 2000) as the first
+     version, by the publisher;
+   - one commit per decree from 148 to 166, on the day each took effect (read from its first transitorio; decree 149
+     six months, decree 152 on 1 January 2004 and decree 165 three months after publication), changing the
+     provisions the Cámara's index by article (ref/cpeum_art.htm) says it changed, and adding its transitorios;
+   - the erratum to decree 148 (DOF 12-04-2000), in force three days later as the erratum of 2009 is.
+   Each change is the difference between the copies before and after the decree. Where a copy corrected its own text
+   without a decree (spelling, punctuation, a fraction left out of the copy of 2000), the corrected text is used from
+   the start, so a commit shows what its decree changed and nothing else; every change between two copies falls on a
+   provision a decree between them changed. Artículo 4o. between decree 148 and decree 151, which no copy shows, is
+   the text before with decree 148's three paragraphs (from the decree in the Diario Oficial). The transitorios of 1917
+   and of the decrees are as the 2006 consolidation prints them (the copies of 2000-2003 do not print them all); the
+   second transitorio of decree 137 is the 1997 text until decree 157 rewrote it in July 2004. After decree 166 the
+   Constitution is file for file the old first version of 8 April 2006, which this history replaces; every later
+   commit is unchanged.
+2. **Each act's own copy of a decree.** A decree that changes several acts is filed by the Cámara under each of them.
+   231 commits named one copy only, often another act's; their `Source:` lines now name each act's own copy
+   (the row of the decree's DOF date on the act's page ref/<act>.htm, a file whose name carries that date), in the
+   order of the acts in the commit. Where an act's page has no copy of the decree, the commit keeps the link it had.
+   Nothing else in those commits changed.
+
+Every other commit keeps its tree, message, author and dates; every tag on `main` points at the rewritten commit.
+Before 22 March 2000 the Constitution is still not in the record: its earlier texts survive as scanned decrees only.
