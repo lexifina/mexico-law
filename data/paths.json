@@ -2,6 +2,16 @@
 "layout": "<kind>/<year>/<number>",
 "since": "2026-11-11",
 "note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. The 56 closed acts the rule did not place (no year in the data) moved on 2026-12-17 to ley/<id>/ and codigo/<id>/.",
+"place": [
+[
+"(?:oaj|scjn|tdj)-acuerdo-\\D*?(?:\\d{1,2}-)?(1[6-9]\\d\\d|20[0-2]\\d)(?:-.*)?",
+"acuerdo/\\1/\\g<0>"
+],
+[
+"(ley|codigo|reglamento|estatuto)-.+-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\2/\\g<0>"
+]
+],
 "paths": {
 "codigo-civil-federal": "codigo/1928/codigo-civil-federal",
 "codigo-de-comercio": "codigo/1889/codigo-de-comercio",
