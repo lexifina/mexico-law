@@ -16,6 +16,7 @@
  "in_force_trailer": "In-force",
  "citation": {
   "file": "(?:[a-z]+/(?:[0-9]{4}/)?)?([^/]+)/art-0*([0-9]+)\\.md",
-  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+  "cites": "(^|[^a-z])(art(í|i|Í)culos?|arts?\\.) ?{n}([^0-9]|$)",
+  "not_followed_by": "(?:(?<=[ -])[ -]*(?:bis|ter|qu[aá]ter|quinquies|quintus|sexies|sexties|septies|septimus|octies|nonies|novies|[a-z]*decies|(?-i:[A-Z]))|(?<=[.oº°])[.º°]?(?:[ -]*(?:bis|ter|qu[aá]ter|quinquies|quintus|sexies|sexties|septies|septimus|octies|nonies|novies|[a-z]*decies)|-(?-i:[A-Z]))|(?<=[ oº°])[.]? *(?:constitucional|de +las? +(?:ley|leyes|constituci[oó]n)|del +(?:c[oó]digo|reglamento)))(?![a-zà-ÿ])"
  }
 }
